@@ -1,21 +1,49 @@
-Question of the project plan:
-● What is the aim of your project? What question(s) do you want to answer with your
-research?
-- understand role of uncultiated plankton lineages in "dead zones"
+* Overview
+  * Goals
+  * Type of sample
+  * Type of data
+* Analyses + Software
+* Time frame
+  * Checkpoints
+  * Plan for long running time
+* Data Management Plan
+
+
+## Overview
+
+**Goals**
+
+_What is the aim of your project? What question(s) do you want to answer with your research?_
+- understand role of uncultivated plankton lineages in "dead zones"
 - evaluate metabolism in absence/in low levels of oxidation
 - phylogeny of found species
 
-● What type of analyses will you perform in order to answer these questions? And in
-which order? Which softwares will you use? Are there any time bottlenecks? If so,
-can you identify any analyses that will require longer times?
+**Type of sample**
+
+- samples collected at six different stations in the Gulf of Mexico (DO concentrations: 4 hypoxic, 2 oxic) 
+- each sample contained 10 litres sea water
+- samples were filtered, concentrated and DNA/RNA extracted
+
+**Type of data**
+
+_What types of data will you be handling? How much space do you need in order to store those data? (You might not know that in advance, but pay attention to this as you work and manage your available space!)_
+- Illumina HiSeq 2000 sequencing of DNA and RNA samples
+- generated 100 bp, paired-end reads (180 bp insert size)
+
+## Analyses + Software
+
+What type of analyses will you perform in order to answer these questions? And in which order? Which softwares will you use? 
 - Reads Quality Control
 
-● What is the time frame for your project? Can you define some time checkpoints for
-when you should have finished certain analyses? When do you need to have finished
-running all the softwares so you can start to analyze the data?
+## Time frame
 
-● What types of data will you be handling? How much space do you need in order to
-store those data? (You might not know that in advance, but pay attention to this as
-you work and manage your available space!)
+**Checkpoints**
 
-● How will you organize your data? (see “Project Organization”)
+_What is the time frame for your project? Can you define some time checkpoints for when you should have finished certain analyses? When do you need to have finished running all the softwares so you can start to analyze the data?_
+_Are there any time bottlenecks? If so, can you identify any analyses that will require longer times?_
+
+**Plan for long running time**
+
+## Data Management Plan
+
+_How will you organize your data?_
