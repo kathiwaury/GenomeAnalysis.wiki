@@ -1,8 +1,12 @@
 Welcome to the GenomeAnalysis4 wiki!
 
-Paper: Thrash et al.: Metabolic Roles of Uncultivated Bacterioplankton Lineages in the Northern Gulf of Mexico “Dead Zone” (2017); https://doi.org/10.1128/mBio.01017-17
+## Paper
 
-Outline of GenomeAnalysis4 wiki:
+Thrash et al.: Metabolic Roles of Uncultivated Bacterioplankton Lineages in the Northern Gulf of Mexico “Dead Zone” (2017)
+Link: https://doi.org/10.1128/mBio.01017-17
+
+## Outline
+
 1. Project Plan
 * Overview
   * Goals
