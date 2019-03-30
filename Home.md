@@ -5,10 +5,13 @@ Paper: Thrash et al.: Metabolic Roles of Uncultivated Bacterioplankton Lineages 
 Outline of GenomeAnalysis4 wiki:
 1. Project Plan
 * Overview
-* * Goals
-* * Type of sample
-* * Type of data
-Analyses + Software
-Time frame
+  * Goals
+  * Type of sample
+  * Type of data
+* Analyses + Software
+* Time frame
+  * Checkpoints
+  * Plan for long running time
+* Data Management Plan
 2. Methods
 3. Interpretation
