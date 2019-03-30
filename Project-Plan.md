@@ -1,14 +1,3 @@
-* Overview
-  * Goals
-  * Type of sample
-  * Type of data
-* Analyses + Software
-* Time frame
-  * Checkpoints
-  * Plan for long running time
-* Data Management Plan
-
-
 ## Overview
 
 **Goals**
@@ -32,8 +21,16 @@ _What types of data will you be handling? How much space do you need in order to
 
 ## Analyses + Software
 
-What type of analyses will you perform in order to answer these questions? And in which order? Which softwares will you use? 
-- Reads Quality Control
+_What type of analyses will you perform in order to answer these questions? And in which order? Which softwares will you use? _
+- Reads Quality Control (Software: FastQC)
+- DNA assembly (Software: Megahit)
+- Binning (Software: Metabat)
+- Assembly evaluation (Software: CheckM/Quast) --> Bin evalution?
+- (Functional) Annotation (Software: Prokka)
+- Phylogenetic placement (Software: PhyloPhlan)
+- Aligner (Software: BWA = Alignment viewer)
+- Analyses of activity (no software usable)
+ 
 
 ## Time frame
 
@@ -42,8 +39,29 @@ What type of analyses will you perform in order to answer these questions? And i
 _What is the time frame for your project? Can you define some time checkpoints for when you should have finished certain analyses? When do you need to have finished running all the softwares so you can start to analyze the data?_
 _Are there any time bottlenecks? If so, can you identify any analyses that will require longer times?_
 
+
+
 **Plan for long running time**
 
 ## Data Management Plan
 
 _How will you organize your data?_
+
+Proposed file organization (accoring to Data Managment presentation):
+* Data
+  * Meta
+  * Raw (**no editing**)
+  * Primary
+* Documents
+  * Manuals
+  * Related papers
+* Intermediate (can be deleted)
+* Logs
+* Notebooks
+* Results
+  * Figures
+  * Reports
+  * Tables
+* Scratch (can be deleted)
+
+**“Your primary collaborator is yourself six months from now, and your past self doesn’t answer e-mails.”**
