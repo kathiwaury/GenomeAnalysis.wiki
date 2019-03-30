@@ -39,6 +39,22 @@ _What type of analyses will you perform in order to answer these questions? And 
 _What is the time frame for your project? Can you define some time checkpoints for when you should have finished certain analyses? When do you need to have finished running all the softwares so you can start to analyze the data?_
 _Are there any time bottlenecks? If so, can you identify any analyses that will require longer times?_
 
+Day    Hours   Deadline for                          Expected running time
+29/3   2       Project Plan
+4/4    4       
+5/4    4       Reads Quality Control                 ~ 15 min
+11/4   4       Assembly                              ~ 6 h (2 cores)
+12/4   4       Binning                               < 30 min (2 cores)
+24/4   4 
+25/4   4       Bin quality assessment + annotation   ~ 2 h (2 cores) + ~ 1 h (2 cores)
+2/5    4       RNA Mapping                           ~ 4-6 h (2 cores)
+7/5    4       Phylogeny                             ~ 6 h (2 cores)
+13/5   4
+16/5   4
+17/5   4
+23/5   4
+24/5   4
+
 **Plan for long running time**
 
 ## Data Management Plan
