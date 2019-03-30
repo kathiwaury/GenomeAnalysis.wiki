@@ -21,7 +21,7 @@ _What types of data will you be handling? How much space do you need in order to
 
 ## Analyses + Software
 
-_What type of analyses will you perform in order to answer these questions? And in which order? Which softwares will you use? _
+_What type of analyses will you perform in order to answer these questions? And in which order? Which softwares will you use?_
 - Reads Quality Control (Software: FastQC)
 - DNA assembly (Software: Megahit)
 - Binning (Software: Metabat)
@@ -38,8 +38,6 @@ _What type of analyses will you perform in order to answer these questions? And 
 
 _What is the time frame for your project? Can you define some time checkpoints for when you should have finished certain analyses? When do you need to have finished running all the softwares so you can start to analyze the data?_
 _Are there any time bottlenecks? If so, can you identify any analyses that will require longer times?_
-
-
 
 **Plan for long running time**
 
