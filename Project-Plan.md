@@ -10,8 +10,8 @@ _What is the aim of your project? What question(s) do you want to answer with yo
 **Type of sample**
 
 - samples collected at six different stations in the Gulf of Mexico (DO concentrations: 4 hypoxic, 2 oxic) 
-- each sample contained 10 litres sea water
-- samples were filtered, concentrated and DNA/RNA extracted
+- each sample contained 10 liters of sea water
+- samples were filtered, concentrated and DNA/RNA extracted, purified
 
 **Type of data**
 
@@ -39,23 +39,45 @@ _What type of analyses will you perform in order to answer these questions? And 
 _What is the time frame for your project? Can you define some time checkpoints for when you should have finished certain analyses? When do you need to have finished running all the softwares so you can start to analyze the data?_
 _Are there any time bottlenecks? If so, can you identify any analyses that will require longer times?_
 
-Day    Hours   Deadline for                          Expected running time
-29/3   2       Project Plan
-4/4    4       
-5/4    4       Reads Quality Control                 ~ 15 min
-11/4   4       Assembly                              ~ 6 h (2 cores)
-12/4   4       Binning                               < 30 min (2 cores)
-24/4   4 
-25/4   4       Bin quality assessment + annotation   ~ 2 h (2 cores) + ~ 1 h (2 cores)
-2/5    4       RNA Mapping                           ~ 4-6 h (2 cores)
-7/5    4       Phylogeny                             ~ 6 h (2 cores)
-13/5   4
-16/5   4
-17/5   4
-23/5   4
-24/5   4
+- Reads Quality Control + Trimming of RNA
+  Program: FastQC / Trimmomatic
+  Expected running time: ~ 15 min / unknown
+  Deadline: **05/04/19**
+
+- Metagenome Assembly
+  Program: Megahit
+  Expected running time: ~ 6 h (2 cores)
+  Deadline: **12/04/19**
+
+- Binning
+  Program: Metabat
+  Expected running time: < 30 min (2 cores)
+  Deadline: **24/04/19**
+
+- Quality check of assembly and bins
+  Program: Quast / CheckM
+  Expected running time: ~ 45 min (2 cores) / ~ 2 h (2 cores)
+  Deadline: **02/05/19**
+
+- Functional annotation
+  Program: Prokka
+  Expected running time: ~ 1 h (2 cores)
+  Deadline: **02/05/19**
+
+- Analyses of activity of different bins by RNA Mapping
+  Program: BWA
+  Expected running time: ~ 4-6 h (2 cores)
+  Deadline: **07/05/19**
+
+- Basic phylogenetic placement of bins
+  Program: PhyloPhlan
+  Expected running time: ~ 6 h (2 cores)
+  Deadline: **13/05/19**
+
 
 **Plan for long running time**
+
+Analyses with longest expected running time: Metagenome assembly, RNA Mapping and Phylogenetic placement
 
 ## Data Management Plan
 
