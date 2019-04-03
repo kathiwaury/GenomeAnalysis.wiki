@@ -23,12 +23,13 @@ _What types of data will you be handling? How much space do you need in order to
 
 _What type of analyses will you perform in order to answer these questions? And in which order? Which softwares will you use?_
 - Reads Quality Control (Software: FastQC)
+- Trimming of RNA (Software: Trimmomatic)
 - DNA assembly (Software: Megahit)
 - Binning (Software: Metabat)
-- Assembly evaluation (Software: CheckM/Quast) --> Bin evalution?
+- Assembly evaluation (Software: CheckM/Quast)
 - (Functional) Annotation (Software: Prokka)
 - Phylogenetic placement (Software: PhyloPhlan)
-- Aligner (Software: BWA = Alignment viewer)
+- RNA Mapping (Software: BWA = Alignment viewer)
 - Analyses of activity (no software usable)
  
 
@@ -39,40 +40,40 @@ _What type of analyses will you perform in order to answer these questions? And 
 _What is the time frame for your project? Can you define some time checkpoints for when you should have finished certain analyses? When do you need to have finished running all the softwares so you can start to analyze the data?_
 _Are there any time bottlenecks? If so, can you identify any analyses that will require longer times?_
 
-- Reads Quality Control + Trimming of RNA
-  Program: FastQC / Trimmomatic
-  Expected running time: ~ 15 min / unknown
-  Deadline: **05/04/19**
+* Reads Quality Control + Trimming of RNA
+  * Program: FastQC / Trimmomatic
+  * Expected running time: ~ 15 min / unknown
+  * Deadline: **05/04/19**
 
-- Metagenome Assembly
-  Program: Megahit
-  Expected running time: ~ 6 h (2 cores)
-  Deadline: **12/04/19**
+* Metagenome Assembly
+  * Program: Megahit
+  * Expected running time: ~ 6 h (2 cores)
+  * Deadline: **12/04/19**
 
-- Binning
-  Program: Metabat
-  Expected running time: < 30 min (2 cores)
-  Deadline: **24/04/19**
+* Binning
+  * Program: Metabat
+  * Expected running time: < 30 min (2 cores)
+  * Deadline: **24/04/19**
 
-- Quality check of assembly and bins
-  Program: Quast / CheckM
-  Expected running time: ~ 45 min (2 cores) / ~ 2 h (2 cores)
-  Deadline: **02/05/19**
+* Quality check of assembly and bins
+  * Program: Quast / CheckM
+  * Expected running time: ~ 45 min (2 cores) / ~ 2 h (2 cores)
+  * Deadline: **02/05/19**
 
-- Functional annotation
-  Program: Prokka
-  Expected running time: ~ 1 h (2 cores)
-  Deadline: **02/05/19**
+* Functional annotation
+  * Program: Prokka
+  * Expected running time: ~ 1 h (2 cores)
+  * Deadline: **02/05/19**
 
-- Analyses of activity of different bins by RNA Mapping
-  Program: BWA
-  Expected running time: ~ 4-6 h (2 cores)
-  Deadline: **07/05/19**
+* Analyses of activity of different bins by RNA Mapping
+  * Program: BWA
+  * Expected running time: ~ 4-6 h (2 cores)
+  * Deadline: **07/05/19**
 
-- Basic phylogenetic placement of bins
-  Program: PhyloPhlan
-  Expected running time: ~ 6 h (2 cores)
-  Deadline: **13/05/19**
+* Basic phylogenetic placement of bins
+  * Program: PhyloPhlan
+  * Expected running time: ~ 6 h (2 cores)
+  * Deadline: **13/05/19**
 
 
 **Plan for long running time**
