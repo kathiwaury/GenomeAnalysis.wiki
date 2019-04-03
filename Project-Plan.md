@@ -83,7 +83,7 @@ Analyses with longest expected running time: Metagenome assembly, RNA Mapping an
 
 _How will you organize your data?_
 
-Proposed file organization (accoring to Data Managment presentation):
+Proposed file organization (accoring to Data Management presentation):
 * Data
   * Meta
   * Raw (**no editing**)
