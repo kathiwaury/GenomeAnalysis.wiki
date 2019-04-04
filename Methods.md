@@ -1,3 +1,16 @@
+## Reads Quality Control
+- Date: 04/04/19
+- Program: FastQC
+- Run on: UPPMAX
+- Modules: bioinfo-tools, FastQC
+
+
+fastqc -t 4 -o ~/results/FastQC/FastQC_DNA_trimmed SRR4342129_1.paired.trimmed.fastq.gz SRR4342129_2.paired.trimmed.fastq.gz SRR4342133_1.paired.trimmed.fastq.gz SRR4342133_2.paired.trimmed.fastq.gz 
+
+fastqc -t 4 -o ~/results/FastQC/FastQC_RNA_untrimmed/ SRR4342137.fastq.gz SRR4342139.fastq.gz 
+
+
+
 **Basic analyses:**
 * Metagenome assembly
 * Binning
