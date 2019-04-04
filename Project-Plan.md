@@ -84,7 +84,7 @@ Analyses with longest expected running time: Metagenome assembly, RNA Mapping an
 
 _How will you organize your data?_
 
-Proposed file organization (accoring to Data Management presentation):
+Proposed file organization in Uppmax directory:
 * Data
   * Meta
   * Raw (**no editing**)
@@ -93,8 +93,6 @@ Proposed file organization (accoring to Data Management presentation):
   * Manuals
   * Related papers
 * Intermediate (can be deleted)
-* Logs
-* Notebooks
 * Results
   * Figures
   * Reports
