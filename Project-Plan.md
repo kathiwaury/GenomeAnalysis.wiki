@@ -42,7 +42,7 @@ _Are there any time bottlenecks? If so, can you identify any analyses that will 
 
 * Reads Quality Control + Trimming of RNA
   * Program: FastQC / Trimmomatic
-  * Expected running time: ~ 15 min / unknown
+  * Expected running time: ~ 15 min / < 30 min
   * Deadline: **05/04/19**
 
 * Metagenome Assembly
