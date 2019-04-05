@@ -11,6 +11,6 @@
 - reads quality control of trimmed RNA
 - assessment of quality control results
 - batch script (megahit_sbatch.sh) for genome assembly
-- submitted batch script (megahit_sbatch.sh) to Uppmax (11:30AM), retry (11:45), retry (11:55), retry (19:20)
+- submitted batch script (megahit_sbatch.sh) to Uppmax (11:30AM), retry (11:45), retry (11:55), retry (19:20), retry (19:25)
 
  
