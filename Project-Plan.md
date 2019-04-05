@@ -88,15 +88,14 @@ Proposed file organization in Uppmax directory:
 * Data
   * Meta
   * Raw (**no editing**)
-  * Primary
+* Code
 * Documents
   * Manuals
   * Related papers
-* Intermediate (can be deleted)
 * Results
-  * Figures
-  * Reports
-  * Tables
+  * FastQC
+  * megahit
+  * trimmomatic
 * Scratch (can be deleted)
 
 **“Your primary collaborator is yourself six months from now, and your past self doesn’t answer e-mails.”**
