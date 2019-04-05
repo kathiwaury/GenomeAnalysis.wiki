@@ -2,6 +2,7 @@
 - add repository to Google sheet
 - metadata sheet for DNA
 - set up local repository for github
+- upload manuals to UPPMAX
 
 ## Batch jobs
 **05/04/19**
