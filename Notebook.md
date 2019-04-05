@@ -15,16 +15,16 @@
 - batch scripts work only written in Kate (not Notepad); sbatch: error: Batch script contains DOS line breaks (\r\n), instead of expected UNIX line breaks (\n).
 
 ## Linux help
-mkdir: create new directory
-mv: move files or rename files
-cd: change directory
-ln -s: create soft link
+- mkdir: create new directory
+- mv: move files or rename files
+- cd: change directory
+- ln -s: create soft link
 
-rsync -r kwaury@rackham.UPPMAX.uu.se:~/path/on/uppmax /path/on/computer
+- rsync -r kwaury@rackham.UPPMAX.uu.se:~/path/on/uppmax /path/on/computer
 
 ## Links
 **UPPMAX:**
-https://www.uppmax.uu.se/support/user-guides/slurm-user-guide/#tocjump_4772382060142797_1
-Megahit: 
-https://github.com/voutcn/megahit/wiki 
-http://www.metagenomics.wiki/tools/assembly/megahit
+- https://www.uppmax.uu.se/support/user-guides/slurm-user-guide/#tocjump_4772382060142797_1
+**Megahit:** 
+- https://github.com/voutcn/megahit/wiki 
+- http://www.metagenomics.wiki/tools/assembly/megahit
