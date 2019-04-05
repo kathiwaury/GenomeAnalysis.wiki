@@ -7,7 +7,7 @@
 **05/04/19**
 - Submitted batch job: 190405_megahit_KW 8429826 --> Exit code 2 (option -k not recognized)
 - Submitted batch job: 190405_megahit_KW 8430079 --> Exit code 2 (Output directory /home/kwaury/results/megahit/ already exists, please change the parameter -o to another value to avoid overwriting.)
-- Submitted batch job 8430184
+- Submitted batch job: 190405_megahit_KW 8430184
 
 
 ## Problems
