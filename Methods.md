@@ -39,13 +39,15 @@ java -jar $TRIMMOMATIC_HOME/trimmomatic.jar PE -threads 2 -trimlog ~/results/tri
 
 script: megahit_script.sh
 
+
+
 **Basic analyses:**
+* Reads preprocessing: trimming + quality check (before and after) ✓
 * Metagenome assembly
 * Binning
 * Quality check of assembly and bins
 * Functional annotation
 * Basic phylogenetic placement of bins (Taxonomic ID)
-* Reads preprocessing: trimming + quality check (before and after)
 * Analyses of activity (expression level) of different bins
 
 **Extra analyses:**
