@@ -1,5 +1,5 @@
 ## Reads Quality Control
-- Date: 04/04/19
+- Date: 04/04/19 
 - Program: FastQC
 - Run on: UPPMAX
 - Modules: bioinfo-tools, FastQC
@@ -7,9 +7,29 @@
 
 fastqc -t 4 -o ~/results/FastQC/FastQC_DNA_trimmed SRR4342129_1.paired.trimmed.fastq.gz SRR4342129_2.paired.trimmed.fastq.gz SRR4342133_1.paired.trimmed.fastq.gz SRR4342133_2.paired.trimmed.fastq.gz 
 
-fastqc -t 4 -o ~/results/FastQC/FastQC_RNA_untrimmed/ SRR4342137.fastq.gz SRR4342139.fastq.gz 
+[fastqc -t 4 -o ~/results/FastQC/FastQC_RNA_untrimmed/ SRR4342137.fastq.gz SRR4342139.fastq.gz] 
+
+- Date: 05/04/19 
+- Program: FastQC
+- Run on: UPPMAX
+- Modules: bioinfo-tools, FastQC
+
+fastqc -t 4 -o ~/results/FastQC/FastQC_RNA_untrimmed/ SRR4342137.1.fastq.gz SRR4342137.2.fastq.gz SRR4342139.1.fastq.gz SRR4342139.2.fastq.gz 
+
+fastqc -t 4 -o ~/results/FastQC/FastQC_RNA_trimmed/ SRR4342137_trimmed_1P.fq.gz SRR4342137_trimmed_2P.fq.gz SRR4342137_trimmed_1U.fq.gz SRR4342137_trimmed_2U.fq.gz
+
+fastqc -t 4 -o ~/results/FastQC/FastQC_RNA_trimmed/ SRR4342139_trimmed_1P.fq.gz SRR4342139_trimmed_2P.fq.gz SRR4342139_trimmed_1U.fq.gz SRR4342139_trimmed_2U.fq.gz
 
 
+## Trimming of RNA
+- Date: 05/04/2019
+- Program: Trimmomatic
+- Run on: UPPMAX
+- Modules: bioinfo-tools, trimmomatic
+
+java -jar $TRIMMOMATIC_HOME/trimmomatic.jar PE -threads 2 -trimlog ~/results/trimmomatic/RNA_trim_log_SRR4342137.txt -basein SRR4342137.1.fastq.gz -baseout ~/results/trimmomatic/SRR4342137_trimmed.fq.gz LEADING:3 TRAILING:3 SLIDINGWINDOW:4:15 
+
+java -jar $TRIMMOMATIC_HOME/trimmomatic.jar PE -threads 2 -trimlog ~/results/trimmomatic/RNA_trim_log_SRR4342139.txt -basein SRR4342139.1.fastq.gz -baseout ~/results/trimmomatic/SRR4342139_trimmed.fq.gz LEADING:3 TRAILING:3 SLIDINGWINDOW:4:15
 
 **Basic analyses:**
 * Metagenome assembly
