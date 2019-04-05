@@ -1,5 +1,4 @@
 ## To Do
-- add repository to Google sheet
 - metadata sheet for DNA
 - set up local repository for github
 - upload manuals to UPPMAX
