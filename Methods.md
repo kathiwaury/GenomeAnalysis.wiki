@@ -1,4 +1,4 @@
-## Overview of methods
+## Overview
 **Basic analyses:**
 * Reads preprocessing: trimming + quality check (before and after) ✓
 * Metagenome assembly
