@@ -4,7 +4,10 @@
 - set up local repository for github
 
 ## Batch jobs
-Submitted batch job: 190405_megahit_KW 8429826
+- 05/04/19
+Submitted batch job: 190405_megahit_KW 8429826 --> Exit code 2 
+Submitted batch job: 190405_megahit_KW 8430079
+
 
 ## Problems
 - trimmomatic needs two input files for paired end reads, zip of RNA data contains forward and reverse read combined, trimmomatic not able to read it as two files
@@ -18,4 +21,8 @@ ln -s: create soft link
 rsync -r kwaury@rackham.UPPMAX.uu.se:~/path/on/uppmax /path/on/computer
 
 ## Links
-Megahit: https://github.com/voutcn/megahit/wiki
+- UPPMAX:
+https://www.uppmax.uu.se/support/user-guides/slurm-user-guide/#tocjump_4772382060142797_1
+- Megahit: 
+https://github.com/voutcn/megahit/wiki 
+http://www.metagenomics.wiki/tools/assembly/megahit
