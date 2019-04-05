@@ -19,3 +19,5 @@ Link: https://doi.org/10.1128/mBio.01017-17
 * Data Management Plan
 2. Methods
 3. Interpretation
+4. Work log
+5. Notebook
