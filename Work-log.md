@@ -11,6 +11,6 @@
 - reads quality control of trimmed RNA
 - assessment of quality control results
 - batch script for genome assembly
-- submitted batch script to Uppmax (11:30AM)
+- submitted batch script to Uppmax (11:30AM), retry (11:45), retry (11:55)
 
  
