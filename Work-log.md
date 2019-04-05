@@ -1,3 +1,16 @@
 ## 190404
 - get familiar with directory structure on Uppmax
 - create soft links for the project data to my home directory ("kwaury")
+- Reads quality control for trimmed DNA + untrimmed RNA
+- assembly of metadata spreadsheet
+
+## 190405
+- create new soft link for changed raw data (split untrimmed RNA sequences)
+- reads quality control for changed raw data (split untrimmed RNA sequences)
+- trimming of RNA
+- reads quality control of trimmed RNA
+- assessment of quality control results
+- batch script for genome assembly
+- submitted batch script to Uppmax (11:30AM)
+
+ 
