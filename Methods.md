@@ -31,6 +31,14 @@ java -jar $TRIMMOMATIC_HOME/trimmomatic.jar PE -threads 2 -trimlog ~/results/tri
 
 java -jar $TRIMMOMATIC_HOME/trimmomatic.jar PE -threads 2 -trimlog ~/results/trimmomatic/RNA_trim_log_SRR4342139.txt -basein SRR4342139.1.fastq.gz -baseout ~/results/trimmomatic/SRR4342139_trimmed.fq.gz LEADING:3 TRAILING:3 SLIDINGWINDOW:4:15
 
+## Metagenome assembly
+- Date: 05/04/2019
+- Program: Megahit
+- Run on: UPPMAX
+- Modules: bioinfo-tools, megahit
+
+script: megahit_script.sh
+
 **Basic analyses:**
 * Metagenome assembly
 * Binning
