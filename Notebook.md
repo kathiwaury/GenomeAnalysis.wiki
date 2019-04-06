@@ -9,12 +9,17 @@
 - Submitted batch job: 190405_megahit_KW 8430079 --> Exit code 2 (Output directory /home/kwaury/results/megahit/ already exists, please change the parameter -o to another value to avoid overwriting.)
 - Submitted batch job: 190405_megahit_KW 8430184 --> Exit code 0 (Time out)
 - Submitted batch job: 190405_megahit_KW 8443443 --> Exit code 2 (Output directory /home/kwaury/results/megahit/ already exists, please change the parameter -o to another value to avoid overwriting.)
-- Submitted batch job: 190405_megahit_KW 8443501
+- Submitted batch job: 190405_megahit_KW 8443501 --> Exit code 0 (Time out)
+
+**06/04/19**
+- Submitted batch job: 190406_megahit_KW_SRR4342129 8449613 
+- Submitted batch job: 190406_megahit_KW_SRR4342133 8449617
 
 
 ## Problems
 - trimmomatic needs two input files for paired end reads, zip of RNA data contains forward and reverse read combined, trimmomatic not able to read it as two files
 - batch scripts work only written in Kate (not Notepad); sbatch: error: Batch script contains DOS line breaks (\r\n), instead of expected UNIX line breaks (\n).
+- genome assembly takes a lot longer than expected (>15 hours)
 
 ## Linux help
 - mkdir: create new directory
