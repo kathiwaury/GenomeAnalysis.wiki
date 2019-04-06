@@ -58,6 +58,13 @@ java -jar $TRIMMOMATIC_HOME/trimmomatic.jar PE -threads 2 -trimlog ~/results/tri
 
 script: megahit_script.sh
 
+- Date: 06/04/2019
+- Program: Megahit
+- Run on: UPPMAX
+- Modules: bioinfo-tools, megahit
+
+script: megahit_script_SRR4342129.sh, megahit_script_SRR4342133.sh
+
 
 
 
