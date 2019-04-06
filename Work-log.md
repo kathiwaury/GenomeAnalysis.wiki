@@ -13,4 +13,6 @@
 - batch script (megahit_sbatch.sh) for genome assembly
 - submitted batch script (megahit_sbatch.sh) to Uppmax (11:30AM), retry (11:45), retry (11:55), retry (19:20), retry (19:25)
 
- 
+ ## 06/04/2019
+- edit batch script (megahit_sbatch.sh) for genome assembly
+- submitted batch script (megahit_script_SRR4342129.sh, megahit_script_SRR4342133.sh) to Uppmax
