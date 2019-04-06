@@ -16,3 +16,4 @@
  ## 06/04/2019
 - edit batch script (megahit_sbatch.sh) for genome assembly
 - submitted batch script (megahit_script_SRR4342129.sh, megahit_script_SRR4342133.sh) to Uppmax (18:55, 19:00)
+- created local github repository on solander computer
