@@ -15,11 +15,15 @@
 - Submitted batch job: 190406_megahit_KW_SRR4342129 8449613 
 - Submitted batch job: 190406_megahit_KW_SRR4342133 8449617
 
+**07/04/19**
+- Submitted batch job: 190407_megahit_KW_SRR4342133 8450136
+
 
 ## Problems
 - trimmomatic needs two input files for paired end reads, zip of RNA data contains forward and reverse read combined, trimmomatic not able to read it as two files
 - batch scripts work only written in Kate (not Notepad); sbatch: error: Batch script contains DOS line breaks (\r\n), instead of expected UNIX line breaks (\n).
 - genome assembly takes a lot longer than expected (>15 hours)
+- disk usage is full if wrong assemblies are not deleted before starting new one
 
 ## Linux help
 - mkdir: create new directory
@@ -28,6 +32,8 @@
 - ln -s: create soft link
 
 - rsync -r kwaury@rackham.UPPMAX.uu.se:~/path/on/uppmax /path/on/computer
+- du -m --max-depth 1 | sort -rn [show disk usage sorted by file]
+- uquota [show allowed and used disk storage on Uppmax]  
 
 ## Links
 **UPPMAX:**
