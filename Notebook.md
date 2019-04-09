@@ -16,7 +16,8 @@
 - Submitted batch job: 190406_megahit_KW_SRR4342133 8449617
 
 **07/04/19**
-- Submitted batch job: 190407_megahit_KW_SRR4342133 8450136
+- Submitted batch job: 190407_megahit_KW_SRR4342133 8450136 --> Run time 04:02:27, COMPLETED, ExitCode 0
+- Submitted batch job: 190407_megahit_KW_SRR4342129 8450420 --> Run time 02:45:23, COMPLETED, ExitCode 0
 
 
 ## Problems
@@ -33,6 +34,7 @@
 
 - rsync -r kwaury@rackham.UPPMAX.uu.se:~/path/on/uppmax /path/on/computer
 - du -m --max-depth 1 | sort -rn [show disk usage sorted by file]
+- ls -lsh [show file size]
 - uquota [show allowed and used disk storage on Uppmax]  
 
 ## Links
