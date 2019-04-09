@@ -20,4 +20,4 @@
 
  ## 07/04/2019
 - edit batch script (megahit_script_SRR4342133.sh) for genome assembly
-- submitted batch script (megahit_script_SRR4342133.sh) to Uppmax (11:10)
+- submitted batch script (megahit_script_SRR4342133.sh, megahit_script_SRR4342129.sh) to Uppmax (11:10, 15:25)
