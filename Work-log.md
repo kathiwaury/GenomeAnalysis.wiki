@@ -21,3 +21,7 @@
  ## 07/04/2019
 - edit batch script (megahit_script_SRR4342133.sh) for genome assembly
 - submitted batch script (megahit_script_SRR4342133.sh, megahit_script_SRR4342129.sh) to Uppmax (11:10, 15:25)
+
+ ## 11/04/2019
+- evaluation of genome assembly using metaquast, crashed twice (skipped for now)
+- binning of DNA assemblies using MetaBat
