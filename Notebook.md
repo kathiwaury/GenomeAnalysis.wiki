@@ -26,6 +26,7 @@
 - batch scripts work only written in Kate (not Notepad); sbatch: error: Batch script contains DOS line breaks (\r\n), instead of expected UNIX line breaks (\n).
 - genome assembly takes a lot longer than expected (>15 hours)
 - disk usage is full if wrong assemblies are not deleted before starting new one
+- metaquast is not working, internet connection is lost and programme is terminated
 
 ## Linux help
 - mkdir: create new directory
