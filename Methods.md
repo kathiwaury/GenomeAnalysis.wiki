@@ -80,7 +80,10 @@ metaquast.py ~/results/megahit_SRR4342129/final.contigs.fa -o ~/results/metaquas
 - Modules: bioinfo-tools, metabat
 
 metabat -i ~/results/megahit_SRR4342129/final.contigs.fa -o ~/results/metabat_SRR4342129/bin_SRR4342129 -t 2
+11 bins
 
 metabat -i ~/results/megahit_SRR4342133/final.contigs.fa -o ~/results/metabat_SRR4342133/bin_SRR4342133 -t 2
+--> MetaBAT 2 (v2.12.1) using minContig 2500, minCV 1.0, minCVSum 1.0, maxP 95%, minS 60, and maxEdges 200. 
+21 bins (42106649 bases in total) formed.
 
 
