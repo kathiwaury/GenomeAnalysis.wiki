@@ -2,7 +2,7 @@
 **Basic analyses:**
 * Reads preprocessing: trimming + quality check (before and after) ✓
 * Metagenome assembly ✓
-* Binning
+* Binning ✓
 * Quality check of assembly and bins
 * Functional annotation
 * Basic phylogenetic placement of bins (Taxonomic ID)
@@ -65,12 +65,22 @@ script: megahit_script.sh
 
 script: megahit_script_SRR4342129.sh, megahit_script_SRR4342133.sh
 
-## Metagenome assembly evaluation
+## Metagenome assembly evaluation (UNSUCCESSFUL)
 - Date: 11/04/2019
 - Program: Metaquast
 - Run on: UPPMAX
 - Modules: bioinfo-tools, quast
 
 metaquast.py ~/results/megahit_SRR4342129/final.contigs.fa -o ~/results/metaquast_SRR4342129 -t 2 -1 ~/data/raw/DNA_trimmed/SRR4342129_1.paired.trimmed.fastq.gz -2 ~/data/raw/DNA_trimmed/SRR4342129_2.paired.trimmed.fastq.gz
+
+## Binning
+- Date: 11/04/2019
+- Program: MetaBat
+- Run on: UPPMAX
+- Modules: bioinfo-tools, metabat
+
+metabat -i ~/results/megahit_SRR4342129/final.contigs.fa -o ~/results/metabat_SRR4342129/bin_SRR4342129 -t 2
+
+metabat -i ~/results/megahit_SRR4342133/final.contigs.fa -o ~/results/metabat_SRR4342133/bin_SRR4342133 -t 2
 
 
