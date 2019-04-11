@@ -1,6 +1,4 @@
 ## To Do
-- genome assembly evaluation
-- binning
 - metadata sheet for DNA
 - upload manuals to UPPMAX
 
