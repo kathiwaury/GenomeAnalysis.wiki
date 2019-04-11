@@ -1,6 +1,7 @@
 ## To Do
+- genome assembly evaluation
+- binning
 - metadata sheet for DNA
-- set up local repository for github
 - upload manuals to UPPMAX
 
 ## Batch jobs
@@ -44,3 +45,6 @@
 **Megahit:** 
 - https://github.com/voutcn/megahit/wiki 
 - http://www.metagenomics.wiki/tools/assembly/megahit
+
+**Quast:**
+- http://quast.sourceforge.net/
