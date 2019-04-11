@@ -1,7 +1,7 @@
 ## Overview
 **Basic analyses:**
 * Reads preprocessing: trimming + quality check (before and after) ✓
-* Metagenome assembly
+* Metagenome assembly ✓
 * Binning
 * Quality check of assembly and bins
 * Functional annotation
@@ -58,13 +58,19 @@ java -jar $TRIMMOMATIC_HOME/trimmomatic.jar PE -threads 2 -trimlog ~/results/tri
 
 script: megahit_script.sh
 
-- Date: 06/04/2019
+- Date: 06/04/2019, 07/04/2019
 - Program: Megahit
 - Run on: UPPMAX
 - Modules: bioinfo-tools, megahit
 
 script: megahit_script_SRR4342129.sh, megahit_script_SRR4342133.sh
 
+## Metagenome assembly evaluation
+- Date: 11/04/2019
+- Program: Metaquast
+- Run on: UPPMAX
+- Modules: bioinfo-tools, quast
 
+metaquast.py ~/results/megahit_SRR4342129/final.contigs.fa -o ~/results/metaquast_SRR4342129 -t 2 -1 ~/data/raw/DNA_trimmed/SRR4342129_1.paired.trimmed.fastq.gz -2 ~/data/raw/DNA_trimmed/SRR4342129_2.paired.trimmed.fastq.gz
 
 
