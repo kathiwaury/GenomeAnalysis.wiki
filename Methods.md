@@ -3,7 +3,7 @@
 * Reads preprocessing: trimming + quality check (before and after) ✓
 * Metagenome assembly ✓
 * Binning ✓
-* Quality check of assembly and bins ✓* * 
+* Quality check of assembly and bins ✓
 * Functional annotation
 * Basic phylogenetic placement of bins (Taxonomic ID)
 * Analyses of activity (expression level) of different bins
