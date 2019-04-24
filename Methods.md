@@ -73,7 +73,7 @@ Submitted batch job: 190405_megahit_KW 8443501 --> Exit code 0 (Time out)
 - Run on: UPPMAX
 - Modules: bioinfo-tools, megahit
 
-script: megahit_script_SRR4342129.sh, megahit_script_SRR4342133.sh
+script: megahit_sbatch_SRR4342129.sh, megahit_sbatch_SRR4342133.sh
 
 Submitted batch job: 190406_megahit_KW_SRR4342129 8449613 
 
@@ -91,6 +91,17 @@ Submitted batch job: 190407_megahit_KW_SRR4342129 8450420 --> Run time 02:45:23,
 
 metaquast.py ~/results/megahit_SRR4342129/final.contigs.fa -o ~/results/metaquast_SRR4342129 -t 2 -1 ~/data/raw/DNA_trimmed/SRR4342129_1.paired.trimmed.fastq.gz -2 ~/data/raw/DNA_trimmed/SRR4342129_2.paired.trimmed.fastq.gz
 
+- Date: 24/04/2019
+- Program: Metaquast
+- Run on: UPPMAX
+- Modules: bioinfo-tools, quast
+
+script: metaquast_sbatch_SRR4342129.sh, metaquast_sbatch_SRR4342133.sh
+
+Submitted batch job 8604087
+
+Submitted batch job 8605343
+
 ## Binning
 - Date: 11/04/2019
 - Program: MetaBat
@@ -103,5 +114,23 @@ metabat -i ~/results/megahit_SRR4342129/final.contigs.fa -o ~/results/metabat_SR
 metabat -i ~/results/megahit_SRR4342133/final.contigs.fa -o ~/results/metabat_SRR4342133/bin_SRR4342133 -t 2
 --> MetaBAT 2 (v2.12.1) using minContig 2500, minCV 1.0, minCVSum 1.0, maxP 95%, minS 60, and maxEdges 200. 
 21 bins (42106649 bases in total) formed.
+
+## Binning evaluation
+- Date: 24/04/2019
+- Program: CheckM
+- Run on: UPPMAX
+- Modules: bioinfo-tools, checkm
+
+script: checkm_sbatch_SRR4342129.sh, checkm_sbatch_SRR4342133.sh
+
+Submitted batch job 8604681
+
+Submitted batch job 8604726
+
+Submitted batch job 8604756
+
+Submitted batch job 8604824
+
+Submitted batch job 8604870
 
 
