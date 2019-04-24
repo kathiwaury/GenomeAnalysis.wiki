@@ -3,7 +3,7 @@
 * Reads preprocessing: trimming + quality check (before and after) ✓
 * Metagenome assembly ✓
 * Binning ✓
-* Quality check of assembly and bins
+* Quality check of assembly and bins ✓* * 
 * Functional annotation
 * Basic phylogenetic placement of bins (Taxonomic ID)
 * Analyses of activity (expression level) of different bins
@@ -83,13 +83,14 @@ Submitted batch job: 190407_megahit_KW_SRR4342133 8450136 --> Run time 04:02:27,
 
 Submitted batch job: 190407_megahit_KW_SRR4342129 8450420 --> Run time 02:45:23, COMPLETED, ExitCode 0
 
-## Metagenome assembly evaluation (UNSUCCESSFUL)
+## Metagenome assembly evaluation 
 - Date: 11/04/2019
 - Program: Metaquast
 - Run on: UPPMAX
 - Modules: bioinfo-tools, quast
 
 metaquast.py ~/results/megahit_SRR4342129/final.contigs.fa -o ~/results/metaquast_SRR4342129 -t 2 -1 ~/data/raw/DNA_trimmed/SRR4342129_1.paired.trimmed.fastq.gz -2 ~/data/raw/DNA_trimmed/SRR4342129_2.paired.trimmed.fastq.gz
+--> UNSUCCESSFUL
 
 - Date: 24/04/2019
 - Program: Metaquast
