@@ -19,9 +19,14 @@
 - created local github repository on solander computer
 
  ## 07/04/2019
-- edit batch script (megahit_script_SRR4342133.sh) for genome assembly
-- submitted batch script (megahit_script_SRR4342133.sh, megahit_script_SRR4342129.sh) to Uppmax (11:10, 15:25)
+- edit batch script (megahit_sbatch_SRR4342133.sh) for genome assembly
+- submitted batch script (megahit_sbatch_SRR4342133.sh, megahit_sbatch_SRR4342129.sh) to Uppmax (11:10, 15:25)
 
  ## 11/04/2019
 - evaluation of genome assembly using metaquast, crashed twice (skipped for now)
 - binning of DNA assemblies using MetaBat
+
+ ## 24/04/2019
+- retry metaquast assembly evalution with batch script (metaquast_sbatch_SRR4342129.sh) submitted to Uppmax (9:55)
+- submitted batch script for binning evaluation (checkm_sbatch_SRR4342129.sh) to Uppmax (10:30), retry (10:45), retry (10:50), retry (11:15), retry (12:00)
+- submitted batch script for binning evaluation (checkm_sbatch_SRR4342133.sh) to Uppmax (11:20)
