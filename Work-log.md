@@ -27,6 +27,6 @@
 - binning of DNA assemblies using MetaBat
 
  ## 24/04/2019
-- retry metaquast assembly evalution with batch script (metaquast_sbatch_SRR4342129.sh) submitted to Uppmax (9:55)
+- retry metaquast assembly evalution with batch script (metaquast_sbatch_SRR4342129.sh, metaquast_sbatch_SRR4342133.sh) submitted to Uppmax (9:55, 12:15)
 - submitted batch script for binning evaluation (checkm_sbatch_SRR4342129.sh) to Uppmax (10:30), retry (10:45), retry (10:50), retry (11:15), retry (12:00)
 - submitted batch script for binning evaluation (checkm_sbatch_SRR4342133.sh) to Uppmax (11:20)
