@@ -32,3 +32,6 @@
 
 **Quast:**
 - http://quast.sourceforge.net/
+
+**Prokka:**
+- https://github.com/tseemann/prokka#invoking-prokka
