@@ -146,4 +146,6 @@ scripts: prokka_sbatch_SRR4342129.sh
 
 Submitted batch job: 190427_prokka_KW_SRR4342129 8636224 --> Run time 00:00:08, FAILED, ExitCode 2
 
-Submitted batch job: 190427_prokka_KW_SRR4342129 8636225 -->
+Submitted batch job: 190427_prokka_KW_SRR4342129 8636225 --> Run time 02:23:19, COMPLETED, ExitCode 0
+
+Submitted batch job: 190427_prokka_KW_SRR4342133 8636359 --> 
