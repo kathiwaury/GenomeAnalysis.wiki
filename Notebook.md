@@ -1,8 +1,7 @@
 ## To Do
 - metadata sheet for DNA
 - upload manuals to UPPMAX
-- update batch jobs
-- update btach scripts on github
+- update prokka btach scripts on github
 
 ## Problems
 - trimmomatic needs two input files for paired end reads, zip of RNA data contains forward and reverse read combined, trimmomatic not able to read it as two files
