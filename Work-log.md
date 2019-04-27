@@ -35,3 +35,4 @@
 ## 27/04/2019
 - created batch scripts for metagenome annotation (prokka_sbatch_SRR4342129.sh)
 - submitted batch script for annotation (prokka_sbatch_SRR4342129.sh) to Uppmax (16:55), retry (17:00)
+- submitted batch script for annotation (prokka_sbatch_SRR4342133.sh) to Uppmax (20:00)
