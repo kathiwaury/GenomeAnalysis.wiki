@@ -136,4 +136,14 @@ Submitted batch job: 190424_checkm_KW_SRR4342129 8604824 --> Run time 00:04:39, 
 
 **Submitted batch job: 190424_checkm_KW_SRR4342129 8605119** --> Run time 00:04:36, COMPLETED, ExitCode 0
 
+## Metagenome annotation
+- Date: 27/04/2019
+- Program: Prokka
+- Run on: UPPMAX
+- Modules: bioinfo-tools, prokka
 
+scripts: prokka_sbatch_SRR4342129.sh
+
+Submitted batch job: 190427_prokka_KW_SRR4342129 8636224 --> Run time 00:00:08, FAILED, ExitCode 2
+
+Submitted batch job: 190427_prokka_KW_SRR4342129 8636225 -->
