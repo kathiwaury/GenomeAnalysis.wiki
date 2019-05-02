@@ -33,6 +33,10 @@
 - submitted batch script for binning evaluation (checkm_sbatch_SRR4342133.sh) to Uppmax (11:20)
 
 ## 27/04/2019
-- created batch scripts for metagenome annotation (prokka_sbatch_SRR4342129.sh)
+- created batch scripts for metagenome annotation (prokka_sbatch_SRR4342129.sh, prokka_sbatch_SRR4342133.sh)
 - submitted batch script for annotation (prokka_sbatch_SRR4342129.sh) to Uppmax (16:55), retry (17:00)
 - submitted batch script for annotation (prokka_sbatch_SRR4342133.sh) to Uppmax (20:00)
+
+## 02/05/2019
+- edited batch scripts for metagenome annotation (prokka_sbatch_SRR4342129.sh, prokka_sbatch_SRR4342133.sh)
+- submitted batch script for annotation (prokka_sbatch_SRR4342129.sh, prokka_sbatch_SRR4342133.sh) to Uppmax (15:05, 15:05)
