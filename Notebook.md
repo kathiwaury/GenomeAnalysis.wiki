@@ -21,6 +21,7 @@
 - du -m --max-depth 1 | sort -rn [show disk usage sorted by file]
 - ls -lsh [show file size]
 - uquota [show allowed and used disk storage on Uppmax]  
+- scancel [cancel job]
 
 ## Links
 **UPPMAX:**
