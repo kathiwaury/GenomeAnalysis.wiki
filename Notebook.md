@@ -34,3 +34,6 @@
 
 **Prokka:**
 - https://github.com/tseemann/prokka#invoking-prokka
+
+**BWA:**
+- http://bio-bwa.sourceforge.net/bwa.shtml
