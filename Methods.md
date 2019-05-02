@@ -142,10 +142,15 @@ Submitted batch job: 190424_checkm_KW_SRR4342129 8604824 --> Run time 00:04:39, 
 - Run on: UPPMAX
 - Modules: bioinfo-tools, prokka
 
-scripts: prokka_sbatch_SRR4342129.sh
+scripts: prokka_sbatch_SRR4342129.sh, prokka_sbatch_SRR4342133.sh
 
 Submitted batch job: 190427_prokka_KW_SRR4342129 8636224 --> Run time 00:00:08, FAILED, ExitCode 2
 
 Submitted batch job: 190427_prokka_KW_SRR4342129 8636225 --> Run time 02:23:19, COMPLETED, ExitCode 0
 
 Submitted batch job: 190427_prokka_KW_SRR4342133 8636359 --> 
+
+Submitted batch job: 190502_prokka_KW_SRR4342129 8670568 --> 
+
+Submitted batch job: 190502_prokka_KW_SRR4342133 8670594 -->
+
