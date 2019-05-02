@@ -9,6 +9,7 @@
 - genome assembly takes a lot longer than expected (>15 hours)
 - disk usage is full if wrong assemblies are not deleted before starting new one
 - metaquast is not working, internet connection is lost and programme is terminated
+- annotation first ran on whole metagenome, repeated on bins
 
 ## Linux help
 - mkdir: create new directory
