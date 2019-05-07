@@ -150,7 +150,18 @@ Submitted batch job: 190427_prokka_KW_SRR4342129 8636225 --> Run time 02:23:19, 
 
 Submitted batch job: 190427_prokka_KW_SRR4342133 8636359 --> 
 
+- Date: 02/05/2019
+- Program: Prokka
+- Run on: UPPMAX
+- Modules: bioinfo-tools, prokka
+
 Submitted batch job: 190502_prokka_KW_SRR4342129 8670568 --> 
 
 Submitted batch job: 190502_prokka_KW_SRR4342133 8670594 -->
+
+## RNA Mapping
+- Date: 07/05/2019
+- Program: BWA
+- Run on: UPPMAX
+- Modules: bioinfo-tools, bwa
 
