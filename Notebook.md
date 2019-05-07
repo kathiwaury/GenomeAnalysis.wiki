@@ -1,7 +1,6 @@
 ## To Do
 - metadata sheet for DNA
 - upload manuals to UPPMAX
-- update prokka btach scripts on github
 
 ## Problems
 - trimmomatic needs two input files for paired end reads, zip of RNA data contains forward and reverse read combined, trimmomatic not able to read it as two files
@@ -10,6 +9,7 @@
 - disk usage is full if wrong assemblies are not deleted before starting new one
 - metaquast is not working, internet connection is lost and programme is terminated
 - annotation first ran on whole metagenome, repeated on bins
+- work with combined genomes or separately? --> comparison of two used samples difficult if we don't do analysis an the same combined genome assembly but two assemblies (RNA mapping etc.)
 
 ## Linux help
 - mkdir: create new directory
