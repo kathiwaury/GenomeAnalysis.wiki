@@ -58,15 +58,15 @@ java -jar $TRIMMOMATIC_HOME/trimmomatic.jar PE -threads 2 -trimlog ~/results/tri
 
 script: megahit_script.sh
 
-Submitted batch job: 190405_megahit_KW 8429826 --> FAILED, Exit code 2
+Submitted batch job 8429826: 190405_megahit_KW --> FAILED, Exit code 2
 
-Submitted batch job: 190405_megahit_KW 8430079 --> FAILED, Exit code 2 
+Submitted batch job 8430079: 190405_megahit_KW --> FAILED, Exit code 2 
 
-Submitted batch job: 190405_megahit_KW 8430184 --> FAILED, Exit code 0 (Time out)
+Submitted batch job 8430184: 190405_megahit_KW --> FAILED, Exit code 0 (Time out)
 
-Submitted batch job: 190405_megahit_KW 8443443 --> FAILED, Exit code 2
+Submitted batch job 8443443: 190405_megahit_KW --> FAILED, Exit code 2
 
-Submitted batch job: 190405_megahit_KW 8443501 --> FAILED, Exit code 0 (Time out)
+Submitted batch job 8443501: 190405_megahit_KW --> FAILED, Exit code 0 (Time out)
 
 - Date: 06/04/2019, 07/04/2019
 - Program: Megahit
@@ -75,13 +75,13 @@ Submitted batch job: 190405_megahit_KW 8443501 --> FAILED, Exit code 0 (Time out
 
 script: megahit_sbatch_SRR4342129.sh, megahit_sbatch_SRR4342133.sh
 
-Submitted batch job: 190406_megahit_KW_SRR4342129 8449613 --> Run time 07:32:01, COMPLETED, ExitCode 0
+Submitted batch job 8449613: 190406_megahit_KW_SRR4342129 --> Run time 07:32:01, COMPLETED, ExitCode 0
 
-Submitted batch job: 190406_megahit_KW_SRR4342133 8449617 --> FAILED, ExitCode 250
+Submitted batch job 8449617: 190406_megahit_KW_SRR4342133 --> FAILED, ExitCode 250
 
-**Submitted batch job: 190407_megahit_KW_SRR4342133 8450136** --> Run time 04:02:27, COMPLETED, ExitCode 0
+**Submitted batch job 8450136: 190407_megahit_KW_SRR4342133** --> Run time 04:02:27, COMPLETED, ExitCode 0
 
-**Submitted batch job: 190407_megahit_KW_SRR4342129 8450420** --> Run time 02:45:23, COMPLETED, ExitCode 0
+**Submitted batch job 8450420: 190407_megahit_KW_SRR4342129** --> Run time 02:45:23, COMPLETED, ExitCode 0
 
 ## Metagenome assembly evaluation 
 - Date: 11/04/2019
@@ -99,9 +99,9 @@ metaquast.py ~/results/megahit_SRR4342129/final.contigs.fa -o ~/results/metaquas
 
 script: metaquast_sbatch_SRR4342129.sh, metaquast_sbatch_SRR4342133.sh
 
-Submitted batch job: 190424_metaquast_KW_SRR4342129 8604087 --> Run time 01:34:37, COMPLETED, ExitCode 0
+Submitted batch job 8604087: 190424_metaquast_KW_SRR4342129 --> Run time 01:34:37, COMPLETED, ExitCode 0
 
-Submitted batch job: 190424_metaquast_KW_SRR4342133 8605343 --> Run time 01:27:11, COMPLETED, ExitCode 0
+Submitted batch job 8605343: 190424_metaquast_KW_SRR4342133 --> Run time 01:27:11, COMPLETED, ExitCode 0
 
 ## Binning
 - Date: 11/04/2019
@@ -124,17 +124,17 @@ metabat -i ~/results/megahit_SRR4342133/final.contigs.fa -o ~/results/metabat_SR
 
 script: checkm_sbatch_SRR4342129.sh, checkm_sbatch_SRR4342133.sh
 
-Submitted batch job: 190424_checkm_KW_SRR4342129 8604681 --> Run time 00:03:06, OUT_OF_MEMORY
+Submitted batch job 8604681: 190424_checkm_KW_SRR4342129 --> Run time 00:03:06, OUT_OF_MEMORY
 
-Submitted batch job: 190424_checkm_KW_SRR4342129 8604726 --> Run time 00:00:12, COMPLETED, ExitCode 0 (FAILED)
+Submitted batch job 8604726: 190424_checkm_KW_SRR4342129 --> Run time 00:00:12, COMPLETED, ExitCode 0 (FAILED)
 
-Submitted batch job: 190424_checkm_KW_SRR4342129 8604756 --> Run time 00:02:06, OUT_OF_MEMORY
+Submitted batch job 8604756: 190424_checkm_KW_SRR4342129 --> Run time 00:02:06, OUT_OF_MEMORY
 
-Submitted batch job: 190424_checkm_KW_SRR4342129 8604824 --> Run time 00:04:39, OUT_OF_MEMORY
+Submitted batch job 8604824: 190424_checkm_KW_SRR4342129 --> Run time 00:04:39, OUT_OF_MEMORY
 
-**Submitted batch job: 190424_checkm_KW_SRR4342133 8604870** --> Run time 00:06:58, COMPLETED, ExitCode 0
+**Submitted batch job 8604870: 190424_checkm_KW_SRR4342133** --> Run time 00:06:58, COMPLETED, ExitCode 0
 
-**Submitted batch job: 190424_checkm_KW_SRR4342129 8605119** --> Run time 00:04:36, COMPLETED, ExitCode 0
+**Submitted batch job 8605119: 190424_checkm_KW_SRR4342129** --> Run time 00:04:36, COMPLETED, ExitCode 0
 
 ## Metagenome annotation
 - Date: 27/04/2019
@@ -144,24 +144,27 @@ Submitted batch job: 190424_checkm_KW_SRR4342129 8604824 --> Run time 00:04:39, 
 
 scripts: prokka_sbatch_SRR4342129.sh, prokka_sbatch_SRR4342133.sh
 
-Submitted batch job: 190427_prokka_KW_SRR4342129 8636224 --> Run time 00:00:08, FAILED, ExitCode 2
+Submitted batch job 8636224: 190427_prokka_KW_SRR4342129 --> Run time 00:00:08, FAILED, ExitCode 2
 
-Submitted batch job: 190427_prokka_KW_SRR4342129 8636225 --> Run time 02:23:19, COMPLETED, ExitCode 0
+Submitted batch job 8636225: 190427_prokka_KW_SRR4342129 --> Run time 02:23:19, COMPLETED, ExitCode 0
 
-Submitted batch job: 190427_prokka_KW_SRR4342133 8636359 --> 
+Submitted batch job 8636359: 190427_prokka_KW_SRR4342133 --> 
 
 - Date: 02/05/2019
 - Program: Prokka
 - Run on: UPPMAX
 - Modules: bioinfo-tools, prokka
 
-Submitted batch job: 190502_prokka_KW_SRR4342129 8670568 --> 
+Submitted batch job 8670568: 190502_prokka_KW_SRR4342129  --> Run time 00:20:34, COMPLETED, ExitCode 0
 
-Submitted batch job: 190502_prokka_KW_SRR4342133 8670594 -->
+Submitted batch job 8670594: 190502_prokka_KW_SRR4342133  --> Run time 00:48:59, COMPLETED, ExitCode 0
 
 ## RNA Mapping
-- Date: 07/05/2019
+- Date: 12/05/2019
 - Program: BWA
 - Run on: UPPMAX
 - Modules: bioinfo-tools, bwa
 
+scripts: bwa_sbatch_SRR4342129_bin1.sh, bwa_sbatch_SRR4342133_bin1.sh
+
+Submitted batch job 8734755: 190512_bwa_KW_SRR4342129_bin1 --> Run time 00:01:02, COMPLETED, ExitCode 0
