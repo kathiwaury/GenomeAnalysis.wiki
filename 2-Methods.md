@@ -168,3 +168,4 @@ Submitted batch job 8670594: 190502_prokka_KW_SRR4342133  --> Run time 00:48:59,
 scripts: bwa_sbatch_SRR4342129_bin1.sh, bwa_sbatch_SRR4342133_bin1.sh
 
 Submitted batch job 8734755: 190512_bwa_KW_SRR4342129_bin1 --> Run time 00:01:02, COMPLETED, ExitCode 0
+Submitted batch job 8735478: 190512_bwa_KW_SRR4342129_bin1
