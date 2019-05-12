@@ -42,9 +42,11 @@
 - submitted batch script for annotation (prokka_sbatch_SRR4342129.sh, prokka_sbatch_SRR4342133.sh) to Uppmax (15:05, 15:05)
 
 ## 07/05/2019
-- edited batch scripts for RNA Mapping (bwa_sbatch_SRR4342129.sh, bwa_sbatch_SRR4342133.sh)
+- created batch scripts for RNA Mapping (bwa_sbatch_SRR4342129.sh, bwa_sbatch_SRR4342133.sh)
 - discussion about further project work (repeat steps starting from metagenome assembly again // continue with two separate assemblies for two DNA samples, see Notebook for further comments)
 
 ## 12/05/2019
 - edited batch scripts for RNA Mapping for only first bin (bwa_sbatch_SRR4342129_bin1.sh, bwa_sbatch_SRR4342133_bin1.sh)
 - submitted batch script for RNA Mapping (bwa_sbatch_SRR4342129_bin1.sh) to Uppmax (14:10)
+- edited batch scripts for RNA Mapping for only first bin with untrimmed RNA instead (bwa_sbatch_SRR4342129_bin1.sh)
+- submitted batch script for RNA Mapping (bwa_sbatch_SRR4342129_bin1.sh) to Uppmax (15:20)
