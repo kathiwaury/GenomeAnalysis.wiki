@@ -39,5 +39,6 @@
 **Prokka:**
 - https://github.com/tseemann/prokka#invoking-prokka
 
-**BWA:**
+**BWA/Samtools:**
 - http://bio-bwa.sourceforge.net/bwa.shtml
+- http://genomeast.igbmc.fr/wiki/doku.php?id=training:dudijon:mapping
