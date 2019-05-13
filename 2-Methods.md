@@ -171,6 +171,32 @@ Submitted batch job 8734755: 190512_bwa_KW_SRR4342129_bin1 --> Run time 00:01:02
 
 Submitted batch job 8735478: 190512_bwa_KW_SRR4342129_bin1 --> 
 
+- Date: 12/05/2019
+- Program: BWA
+- Run on: UPPMAX
+- Modules: bioinfo-tools, bwa
+
 Submitted batch job 8744523: 190513_bwa_KW_SRR4342129_bin2 -->
 
 Submitted batch job 8744639: 190513_bwa_KW_SRR4342129 -->
+
+Submitted batch job 8745788: 190513_bwa_KW_SRR4342129 -->
+
+Submitted batch job 8747009
+
+## Phylogenic Placement
+- Date: 13/05/2019
+- Program: Phylophlan
+- Run on: UPPMAX
+- Modules: bioinfo-tools, python, biopyhton, FastTree, muscle, usearch/5.2.32
+
+wget https://bitbucket.org/nsegata/phylophlan/get/default.tar.gz
+tar -xzvf default.tar.gz
+
+scripts: phylophlan_sbatch_SRR4342129.sh
+
+Submitted batch job 8747011:
+
+Submitted batch job 8747016:
+
+
