@@ -171,4 +171,6 @@ Submitted batch job 8734755: 190512_bwa_KW_SRR4342129_bin1 --> Run time 00:01:02
 
 Submitted batch job 8735478: 190512_bwa_KW_SRR4342129_bin1 --> 
 
-Submitted batch job 8744523: 
+Submitted batch job 8744523: 190513_bwa_KW_SRR4342129_bin2 -->
+
+Submitted batch job 8744639: 190513_bwa_KW_SRR4342129 -->
