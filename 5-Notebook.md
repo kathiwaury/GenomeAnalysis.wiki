@@ -14,6 +14,7 @@
 - problem before staring RNA mapping: work with combined or separate genome assemblies?
     - work with combined genomes assembly? --> repetition of all analyses starting from genome assembly (assembly, evaluation, binning, binning evaluation, annotation)
     - work with separate genomes assembly? --> comparison of two used samples difficult if we don't do analysis an the same combined genome assembly but two assemblies (RNA mapping etc.)
+- phylophlan won't run if not installed in home directory
 
 ## Linux help
 - mkdir: create new directory
