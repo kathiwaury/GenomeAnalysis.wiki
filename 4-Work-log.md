@@ -50,3 +50,8 @@
 - submitted batch script for RNA Mapping (bwa_sbatch_SRR4342129_bin1.sh) to Uppmax (14:10)
 - edited batch scripts for RNA Mapping for only first bin with untrimmed RNA instead (bwa_sbatch_SRR4342129_bin1.sh)
 - submitted batch script for RNA Mapping (bwa_sbatch_SRR4342129_bin1.sh) to Uppmax (15:20)
+
+## 12/05/2019
+- edited batch scripts for RNA Mapping for only second bin
+- submitted batch script for RNA Mapping (bwa_sbatch_SRR4342129_bin2.sh) to Uppmax (15:45)
+- submitted batch script for all RNA Mapping (bwa_sbatch_SRR4342129.sh) to Uppmax (16:05)
