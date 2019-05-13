@@ -57,4 +57,4 @@
 - submitted batch script for all RNA Mapping (bwa_sbatch_SRR4342129.sh, bwa_sbatch_SRR4342133.sh) to Uppmax (16:05, 17:25)
 - created batch scripts for phylogenic placement (phylophlan_sbatch_SRR4342129.sh)
 - copied .fa and .faa files from bins into input file for Phylophlan (only metagenome_29)
-- submitted batch script for phylogenic placement (17:20), retry (17:30)
+- submitted batch script for phylogenic placement (17:20), retry (17:30), retry (17:40), retry (17:55)
