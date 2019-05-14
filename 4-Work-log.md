@@ -47,12 +47,12 @@
 
 ## 12/05/2019
 - edited batch scripts for RNA Mapping for only first bin (bwa_sbatch_SRR4342129_bin1.sh, bwa_sbatch_SRR4342133_bin1.sh)
-- submitted batch script for RNA Mapping (bwa_sbatch_SRR4342129_bin1.sh) to Uppmax (14:10)
+- submitted batch script for RNA Mapping (bwa_sbatch_SRR4342129_bin1.sh) to Uppmax (14:10) with trimmed RNA paired reads
 - edited batch scripts for RNA Mapping for only first bin with untrimmed RNA instead (bwa_sbatch_SRR4342129_bin1.sh)
-- submitted batch script for RNA Mapping (bwa_sbatch_SRR4342129_bin1.sh) to Uppmax (15:20)
+- submitted batch script for RNA Mapping (bwa_sbatch_SRR4342129_bin1.sh) to Uppmax (15:20) with untrimmed RNA
 
 ## 13/05/2019
-- edited batch scripts for RNA Mapping for only second bin
+- edited batch scripts for RNA Mapping for only second bin (back to trimmed RNA)
 - submitted batch script for RNA Mapping (bwa_sbatch_SRR4342129_bin2.sh) to Uppmax (15:45)
 - submitted batch script for all RNA Mapping (bwa_sbatch_SRR4342129.sh, bwa_sbatch_SRR4342133.sh) to Uppmax (16:05, 17:25)
 - created batch scripts for phylogenic placement (phylophlan_sbatch_SRR4342129.sh)
