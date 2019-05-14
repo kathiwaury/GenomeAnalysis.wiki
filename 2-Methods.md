@@ -148,16 +148,16 @@ Submitted batch job 8636224: 190427_prokka_KW_SRR4342129 --> Run time 00:00:08, 
 
 Submitted batch job 8636225: 190427_prokka_KW_SRR4342129 --> Run time 02:23:19, COMPLETED, ExitCode 0
 
-Submitted batch job 8636359: 190427_prokka_KW_SRR4342133 --> 
+Submitted batch job 8636359: 190427_prokka_KW_SRR4342133 --> Run time 03:15:17, COMPLETED, ExitCode 0
 
 - Date: 02/05/2019
 - Program: Prokka
 - Run on: UPPMAX
 - Modules: bioinfo-tools, prokka
 
-Submitted batch job 8670568: 190502_prokka_KW_SRR4342129  --> Run time 00:20:34, COMPLETED, ExitCode 0
+**Submitted batch job 8670568: 190502_prokka_KW_SRR4342129**  --> Run time 00:20:34, COMPLETED, ExitCode 0
 
-Submitted batch job 8670594: 190502_prokka_KW_SRR4342133  --> Run time 00:48:59, COMPLETED, ExitCode 0
+**Submitted batch job 8670594: 190502_prokka_KW_SRR4342133**  --> Run time 00:48:59, COMPLETED, ExitCode 0
 
 ## RNA Mapping
 - Date: 12/05/2019
@@ -169,20 +169,20 @@ scripts: bwa_sbatch_SRR4342129_bin1.sh, bwa_sbatch_SRR4342133_bin1.sh
 
 Submitted batch job 8734755: 190512_bwa_KW_SRR4342129_bin1 --> Run time 00:01:02, COMPLETED, ExitCode 0
 
-Submitted batch job 8735478: 190512_bwa_KW_SRR4342129_bin1 --> 
+Submitted batch job 8735478: 190512_bwa_KW_SRR4342129_bin1 --> Run time 00:01:56, COMPLETED, ExitCode 0
 
 - Date: 13/05/2019
 - Program: BWA
 - Run on: UPPMAX
 - Modules: bioinfo-tools, bwa
 
-Submitted batch job 8744523: 190513_bwa_KW_SRR4342129_bin2 -->
+Submitted batch job 8744523: 190513_bwa_KW_SRR4342129_bin2 --> Run time 00:01:26, COMPLETED, ExitCode 0
 
-Submitted batch job 8744639: 190513_bwa_KW_SRR4342129 -->
+Submitted batch job 8744639: 190513_bwa_KW_SRR4342129 --> Run time 00:09:00, COMPLETED, ExitCode 0 (wrong code)
 
-Submitted batch job 8745788: 190513_bwa_KW_SRR4342129 -->
+**Submitted batch job 8745788: 190513_bwa_KW_SRR4342129** --> Run time 00:13:48, COMPLETED, ExitCode 0
 
-Submitted batch job 8747009:
+**Submitted batch job 8747009: 190508_bwa_KW_SRR4342133** --> Run time 00:22:28, COMPLETED, ExitCode 0
 
 ## Phylogenic Placement
 - Date: 13/05/2019
@@ -195,13 +195,13 @@ tar -xzvf default.tar.gz
 
 scripts: phylophlan_sbatch_SRR4342129.sh
 
-Submitted batch job 8747011:
+Submitted batch job 8747011: 190513_phylophlan_KW_SRR4342129 --> Run time 00:00:13, FAILED, ExitCode 1
 
-Submitted batch job 8747016:
+Submitted batch job 8747016: 190513_phylophlan_KW_SRR4342129 --> Run time 00:00:16, FAILED, ExitCode 127
 
-Submitted batch job 8747177:
+Submitted batch job 8747177: 190513_phylophlan_KW_SRR4342129 --> Run time 00:00:52, FAILED, ExitCode 127
 
-Submitted batch job 8747740:
+Submitted batch job 8747740: 190513_phylophlan_KW_SRR4342129 --> Run time 00:00:16, FAILED, ExitCode 1
 
 
 
