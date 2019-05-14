@@ -1,6 +1,5 @@
 ## To Do
 - copy files for metagenome_33 (phylophlan)
-- update methods (batch submissions)
 - metadata sheet for DNA
 - upload manuals to UPPMAX
 
