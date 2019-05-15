@@ -191,6 +191,7 @@ Submitted batch job 8744639: 190513_bwa_KW_SRR4342129 --> Run time 00:09:00, COM
 - Modules: bioinfo-tools, python, biopyhton, FastTree, muscle, usearch/5.2.32
 
 wget https://bitbucket.org/nsegata/phylophlan/get/default.tar.gz
+
 tar -xzvf default.tar.gz
 
 scripts: phylophlan_sbatch_SRR4342129.sh
@@ -203,6 +204,6 @@ Submitted batch job 8747177: 190513_phylophlan_KW_SRR4342129 --> Run time 00:00:
 
 Submitted batch job 8747740: 190513_phylophlan_KW_SRR4342129 --> Run time 00:00:16, FAILED, ExitCode 1
 
-
+./phylophlan -i -t metagenome_29
 
 
