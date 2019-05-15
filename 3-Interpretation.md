@@ -28,7 +28,7 @@ problems during subsequent analyses?
 
 For understanding the results see: https://dnacore.missouri.edu/PDF/FastQC_Manual.pdf
 
-**Trimmed DNA**
+### Trimmed DNA
 Per base quality of trimmed DNA sample (SRR4342129_1):
 ![Per base quality of trimmed DNA sample (SRR4342129_1) ](https://github.com/kathiwaury/GenomeAnalysis4/blob/master/Results/FastQC/FastQC_DNA_trimmed/SRR4342129_1.paired.trimmed_fastqc/Images/per_base_quality.png)
 
