@@ -28,8 +28,16 @@ problems during subsequent analyses?
 
 For understanding the results see: https://dnacore.missouri.edu/PDF/FastQC_Manual.pdf
 
+**Trimmed DNA**
+Per base quality of trimmed DNA sample (SRR4342129_1):
 ![Per base quality of trimmed DNA sample (SRR4342129_1) ](https://github.com/kathiwaury/GenomeAnalysis4/blob/master/Results/FastQC/FastQC_DNA_trimmed/SRR4342129_1.paired.trimmed_fastqc/Images/per_base_quality.png)
 
+FAIL	Per sequence GC content	SRR4342129_1.paired.trimmed.fastq.gz
+
+WARN	Sequence Length Distribution	SRR4342129_1.paired.trimmed.fastq.gz
+
+Per base quality of trimmed DNA sample (SRR4342129_2):
+![Per base quality of trimmed DNA sample (SRR4342129_2)](https://github.com/kathiwaury/GenomeAnalysis4/blob/master/Results/FastQC/FastQC_DNA_trimmed/SRR4342129_2.paired.trimmed_fastqc/Images/per_base_quality.png)
 ## Metagenome Assembly
 To think about:
 - What information can you get from the plots and reports given by the assembler (if
