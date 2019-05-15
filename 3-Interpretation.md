@@ -26,6 +26,9 @@ identified?
 - What can generate the issues you observe in your data? Can these cause any
 problems during subsequent analyses?
 
+
+![](https://github.com/kathiwaury/GenomeAnalysis4/blob/master/Results/FastQC/FastQC_DNA_trimmed/SRR4342129_1.paired.trimmed_fastqc/Images/per_base_quality.png)
+
 ## Metagenome Assembly
 To think about:
 - What information can you get from the plots and reports given by the assembler (if
