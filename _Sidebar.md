@@ -1,0 +1,5 @@
+* [Home](https://github.com/kathiwaury/GenomeAnalysis4/wiki)
+* [Project Plan](https://github.com/kathiwaury/GenomeAnalysis4/wiki/1-Project-Plan)
+    * [Overview](https://github.com/kathiwaury/GenomeAnalysis4/wiki/1-Project-Plan#overview)
+    * [Analyses + Software](https://github.com/kathiwaury/GenomeAnalysis4/wiki/1-Project-Plan#analyses--software)
+    *[Time frame](https://github.com/kathiwaury/GenomeAnalysis4/wiki/1-Project-Plan#time-frame)
