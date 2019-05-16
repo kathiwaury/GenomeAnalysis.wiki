@@ -68,7 +68,8 @@
 - edited Interpretation wiki page
 
 ## 16/05/2019
-- phylogenetic placement of SRR4342129 bins
-- edited batch scripts for phylogenic placement (phylophlan_sbatch_SRR4342129.sh)
-- submitted batch script for phylogenic placement (phylophlan_sbatch_SRR4342129.sh) to Uppmax (13:20)
-
+- phylogenetic placement of SRR4342129 bins (failed)
+- edited batch scripts for phylogenic placement (phylophlan_sbatch_SRR4342129.sh, phylophlan_sbatch_SRR4342133.sh)
+- submitted batch script for phylogenic placement (phylophlan_sbatch_SRR4342129.sh) to Uppmax (13:20), retry (13:35)
+- copied .fa and .faa files from bins into input file for Phylophlan (only metagenome_33)
+- submitted batch script for phylogenic placement (phylophlan_sbatch_SRR4342133.sh) to Uppmax (13:40)
