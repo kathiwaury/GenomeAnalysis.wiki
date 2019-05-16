@@ -69,7 +69,7 @@ What is this step doing?
 - Can you see any other letter appart from AGTC in your assembly? If so, what are
 those?
 
-## Metagenome Assembly
+## Metagenome Assembly Evaluation
 To think about:
 - What do measures like N50, N90, etc. mean? How can they help you evaluate the
 quality of your assembly? Which measure is the best to summarize the quality of
