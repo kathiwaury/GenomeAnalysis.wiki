@@ -43,9 +43,9 @@ Per base quality of untrimmed RNA sample (SRR4342137_1):
 ![Per base quality of trimmed DNA sample (SRR4342137_1) ](https://github.com/kathiwaury/GenomeAnalysis4/blob/master/Results/FastQC/FastQC_RNA_untrimmed/SRR4342137.1_fastqc/Images/per_base_quality.png)
 
 
-### Trimmed RNA
-
-
+### Trimmed RNA (with trimmomatic)
+Per base quality of trimmed RNA sample (SRR4342137_1):
+![Per base quality of trimmed DNA sample (SRR4342137_1) ](https://github.com/kathiwaury/GenomeAnalysis4/blob/master/Results/FastQC/FastQC_RNA_trimmed/SRR4342137_trimmed_1P_fastqc/Images/per_base_quality.png)
 
 ## Metagenome Assembly
 To think about:
