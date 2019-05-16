@@ -42,8 +42,8 @@ Per base quality of trimmed DNA sample (SRR4342133_2):
 ![Per base quality of trimmed DNA sample (SRR4342133_2)](https://github.com/kathiwaury/GenomeAnalysis4/blob/master/Results/FastQC/FastQC_DNA_trimmed/SRR4342133_2.paired.trimmed_fastqc/Images/per_base_quality.png)
 
 For all samples:
-* FAIL	Per sequence GC content	SRR4342129_1.paired.trimmed.fastq.gz
-* WARN	Sequence Length Distribution	SRR4342129_1.paired.trimmed.fastq.gz
+* FAIL	Per sequence GC content
+* WARN	Sequence Length Distribution
 
 ### Untrimmed RNA
 
