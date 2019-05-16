@@ -65,7 +65,10 @@
 
 ## 15/05/2019
 - phylogenetic placement of SRR4342129 bins (failed)
-- editet Interpretation wiki page
+- edited Interpretation wiki page
 
 ## 16/05/2019
 - phylogenetic placement of SRR4342129 bins
+- edited batch scripts for phylogenic placement (phylophlan_sbatch_SRR4342129.sh)
+- submitted batch script for phylogenic placement (phylophlan_sbatch_SRR4342129.sh) to Uppmax (13:20)
+
