@@ -1,6 +1,6 @@
 ## Overview
 **Basic analyses:**
-* Reads preprocessing: trimming + quality check (before and after)
+* Reads Quality Control
 * Metagenome assembly
 * Binning
 * Quality check of assembly and bins
@@ -32,21 +32,15 @@ For understanding the results see: https://dnacore.missouri.edu/PDF/FastQC_Manua
 Per base quality of trimmed DNA sample (SRR4342129_1):
 ![Per base quality of trimmed DNA sample (SRR4342129_1) ](https://github.com/kathiwaury/GenomeAnalysis4/blob/master/Results/FastQC/FastQC_DNA_trimmed/SRR4342129_1.paired.trimmed_fastqc/Images/per_base_quality.png)
 
-Per base quality of trimmed DNA sample (SRR4342129_2):
-![Per base quality of trimmed DNA sample (SRR4342129_2)](https://github.com/kathiwaury/GenomeAnalysis4/blob/master/Results/FastQC/FastQC_DNA_trimmed/SRR4342129_2.paired.trimmed_fastqc/Images/per_base_quality.png)
-
-Per base quality of trimmed DNA sample (SRR4342133_1):
-![Per base quality of trimmed DNA sample (SRR4342133_1)](https://github.com/kathiwaury/GenomeAnalysis4/blob/master/Results/FastQC/FastQC_DNA_trimmed/SRR4342133_1.paired.trimmed_fastqc/Images/per_base_quality.png)
-
-Per base quality of trimmed DNA sample (SRR4342133_2):
-![Per base quality of trimmed DNA sample (SRR4342133_2)](https://github.com/kathiwaury/GenomeAnalysis4/blob/master/Results/FastQC/FastQC_DNA_trimmed/SRR4342133_2.paired.trimmed_fastqc/Images/per_base_quality.png)
+Other trimmed DNA samples look similar.
 
 For all samples:
 * FAIL	Per sequence GC content
 * WARN	Sequence Length Distribution
 
 ### Untrimmed RNA
-
+Per base quality of untrimmed RNA sample (SRR4342137_1):
+![Per base quality of trimmed DNA sample (SRR4342137_1) ](https://github.com/kathiwaury/GenomeAnalysis4/blob/master/Results/FastQC/FastQC_RNA_untrimmed/SRR4342137.1_fastqc/Images/per_base_quality.png)
 
 
 ### Trimmed RNA
