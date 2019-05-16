@@ -209,6 +209,11 @@ Submitted batch job 8747740: 190513_phylophlan_KW_SRR4342129 --> Run time 00:00:
 - Run on: UPPMAX
 - Modules: bioinfo-tools, python, biopyhton, FastTree, muscle, usearch/5.2.32
 
-./phylophlan -i -t metagenome_29
+[./phylophlan -i -t metagenome_29]
 
+- Date: 15/05/2019
+- Program: Phylophlan
+- Run on: UPPMAX
+- Modules: bioinfo-tools, python, biopyhton, FastTree, muscle, usearch/5.2.32
 
+./phylophlan.py -i -t --nproc 4 metagenome_29
