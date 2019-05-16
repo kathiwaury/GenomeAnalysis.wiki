@@ -24,4 +24,4 @@
     * [Binning evaluation](https://github.com/kathiwaury/GenomeAnalysis4/wiki/3-Interpretation#binning-evaluation)
     * [Metagenome annotation](https://github.com/kathiwaury/GenomeAnalysis4/wiki/3-Interpretation#metagenome-annotation)
     * [RNA Mapping](https://github.com/kathiwaury/GenomeAnalysis4/wiki/3-Interpretation#rna-mapping)
-    * [Phylogenic Placement](https://github.com/kathiwaury/GenomeAnalysis4/wiki/3-Interpretation#phylogenic-placement)
+    * [Phylogenetic Placement](https://github.com/kathiwaury/GenomeAnalysis4/wiki/3-Interpretation#phylogenetic-placement)
