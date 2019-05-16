@@ -100,7 +100,7 @@ contamination of your genomes?
 - How precise are the taxonomic ID’s you initially got?
 - Is it useful to have a rough ID of your assembled genome? Why?
 
-## Binning annotation
+## Metagenome annotation
 To think about:
 - What types of features are detected by the software? Which ones are more reliable
 a priori?
@@ -113,13 +113,7 @@ would you tackle that problem?
 - How comparable are the results obtained from two different structural annotation
 softwares?
 
-## Phylogenetic placement
-To think about:
-- How precise are the taxonomic ID’s you got?
-- How could you improve them?
-- What are the implications of erroneous IDs to the analyses?
-
-## Mapping
+## RNA Mapping
 To think about:
 - What percentage of your reads map back to your contigs? Why do you think that
 is?
@@ -131,6 +125,12 @@ projects?
 relate to the type of sequencing data you are mapping?
 - What do you interpret from your reads coverage differences across the genome?
 - Do you see big differences between replicates?
+
+## Phylogenetic placement
+To think about:
+- How precise are the taxonomic ID’s you got?
+- How could you improve them?
+- What are the implications of erroneous IDs to the analyses?
 
 
 
