@@ -219,3 +219,7 @@ Submitted batch job 8747740: 190513_phylophlan_KW_SRR4342129 --> Run time 00:00:
 [./phylophlan.py -i -t --nproc 4 metagenome_29}]
 
 Submitted batch job 8796509: 190516_phylophlan_KW_SRR4342129
+
+Submitted batch job 8796729: 190516_phylophlan_KW_SRR4342129
+
+Submitted batch job 8796855: 190516_phylophlan_KW_SRR4342133
