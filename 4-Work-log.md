@@ -60,8 +60,12 @@
 - submitted batch script for phylogenic placement (17:20), retry (17:30), retry (17:40), retry (17:55)
 
 ## 14/05/2019
-- edited Interpretation wiki page
-- reinstalled Phylophlan
+- added outline of Interpretation wiki page
+- reinstalled Phylophlan, copied .fa and .faa files from bins into input file for Phylophlan (only metagenome_29)
 
-## 14/05/2019
-- phylogenetic placement 
+## 15/05/2019
+- phylogenetic placement of SRR4342129 bins (failed)
+- editet Interpretation wiki page
+
+## 16/05/2019
+- phylogenetic placement of SRR4342129 bins
