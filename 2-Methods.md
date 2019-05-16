@@ -184,7 +184,7 @@ Submitted batch job 8744639: 190513_bwa_KW_SRR4342129 --> Run time 00:09:00, COM
 
 **Submitted batch job 8747009: 190508_bwa_KW_SRR4342133** --> Run time 00:22:28, COMPLETED, ExitCode 0
 
-## Phylogenic Placement
+## Phylogenetic Placement
 - Date: 13/05/2019
 - Program: Phylophlan
 - Run on: UPPMAX
