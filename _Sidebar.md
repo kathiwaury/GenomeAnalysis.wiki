@@ -14,7 +14,7 @@
     * [Binning evaluation](https://github.com/kathiwaury/GenomeAnalysis4/wiki/2-Methods#binning-evaluation)
     * [Metagenome annotation](https://github.com/kathiwaury/GenomeAnalysis4/wiki/2-Methods#metagenome-annotation)
     * [RNA Mapping](https://github.com/kathiwaury/GenomeAnalysis4/wiki/2-Methods#rna-mapping)
-    * [Phylogenic Placement](https://github.com/kathiwaury/GenomeAnalysis4/wiki/2-Methods#phylogenic-placement)
+    * [Phylogenetic Placement](https://github.com/kathiwaury/GenomeAnalysis4/wiki/2-Methods#phylogenetic-placement)
 * [Interpretation](https://github.com/kathiwaury/GenomeAnalysis4/wiki/3-Interpretation)  
     * [Overview](https://github.com/kathiwaury/GenomeAnalysis4/wiki/3-Interpretation#overview)
     * [Reads Quality Control](https://github.com/kathiwaury/GenomeAnalysis4/wiki/3-Interpretation#reads-quality-control)
