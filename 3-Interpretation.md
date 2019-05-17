@@ -1,9 +1,8 @@
 ## Overview
 **Basic analyses:**
 * Reads Quality Control
-* Metagenome assembly
-* Binning
-* Quality check of assembly and bins
+* Metagenome assembly + evaluation
+* Binning + evaluation
 * Functional annotation
 * Basic phylogenetic placement of bins (Taxonomic ID)
 * Analyses of activity (expression level) of different bins
