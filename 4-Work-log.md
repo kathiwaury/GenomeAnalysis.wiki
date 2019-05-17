@@ -77,4 +77,4 @@
 
 ## 17/05/2019
 - transfer of result files from uppmax to solander account, deletion of files on uppmax (bwa results)
-- submitted batch script for phylogenic placement (phylophlan_sbatch_SRR4342129.sh) to Uppmax (10:45)
+- submitted batch script for phylogenic placement (phylophlan_sbatch_SRR4342129.sh) to Uppmax (10:45), retry (14:20)
