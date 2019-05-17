@@ -1,6 +1,6 @@
 ## Overview
 **Basic analyses:**
-* Reads Quality Control
+* Reads Quality Control ✓
 * Metagenome assembly + evaluation
 * Binning + evaluation
 * Functional annotation
