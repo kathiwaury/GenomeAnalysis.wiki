@@ -223,3 +223,10 @@ Submitted batch job 8796509: 190516_phylophlan_KW_SRR4342129
 Submitted batch job 8796729: 190516_phylophlan_KW_SRR4342129
 
 Submitted batch job 8796855: 190516_phylophlan_KW_SRR4342133
+
+- Date: 17/05/2019
+- Program: Phylophlan
+- Run on: UPPMAX
+- Modules: bioinfo-tools, python, biopyhton, FastTree, muscle, usearch/5.2.32
+
+
