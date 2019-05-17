@@ -74,3 +74,7 @@
 - copied .fa and .faa files from bins into input file for Phylophlan (only metagenome_33)
 - submitted batch script for phylogenic placement (phylophlan_sbatch_SRR4342133.sh) to Uppmax (13:40)
 - added a custom sidebar 
+
+## 17/05/2019
+- transfer of result files from uppmax to solander account, deletion of files on uppmax (bwa results)
+- submitted batch script for phylogenic placement (phylophlan_sbatch_SRR4342129.sh) to Uppmax (10:45)
