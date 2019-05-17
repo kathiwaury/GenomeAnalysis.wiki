@@ -31,22 +31,17 @@ For understanding the results see: https://dnacore.missouri.edu/PDF/FastQC_Manua
 Per base quality of trimmed DNA sample (SRR4342129_1):
 ![Per base quality of trimmed DNA sample (SRR4342129_1) ](https://github.com/kathiwaury/GenomeAnalysis4/blob/master/Results/FastQC/FastQC_DNA_trimmed/SRR4342129_1.paired.trimmed_fastqc/Images/per_base_quality.png)
 
-Other trimmed DNA samples look similar.
-
-For all samples:
-* FAIL	Per sequence GC content
-* WARN	Sequence Length Distribution
-
 ### Untrimmed RNA
 Per base quality of untrimmed RNA sample (SRR4342137_1):
 ![Per base quality of trimmed DNA sample (SRR4342137_1) ](https://github.com/kathiwaury/GenomeAnalysis4/blob/master/Results/FastQC/FastQC_RNA_untrimmed/SRR4342137.1_fastqc/Images/per_base_quality.png)
 
-
 ### Trimmed RNA (with trimmomatic)
-Per base quality of trimmed paired RNA sample (SRR4342137_1P):
+Per base quality of trimmed **paired** RNA sample (SRR4342137_1P):
 ![Per base quality of trimmed DNA sample (SRR4342137_1P) ](https://github.com/kathiwaury/GenomeAnalysis4/blob/master/Results/FastQC/FastQC_RNA_trimmed/SRR4342137_trimmed_1P_fastqc/Images/per_base_quality.png)
-Per base quality of trimmed unpaired RNA sample (SRR4342137_1U):
+Per base quality of trimmed **unpaired** RNA sample (SRR4342137_1U):
 ![Per base quality of trimmed DNA sample (SRR4342137_1U) ](https://github.com/kathiwaury/GenomeAnalysis4/blob/master/Results/FastQC/FastQC_RNA_trimmed/SRR4342137_trimmed_1U_fastqc/Images/per_base_quality.png)
+
+All other DNA/RNA samples look similar to the ones shown.
 
 
 ## Metagenome Assembly
@@ -65,18 +60,27 @@ What is this step doing?
 - Can you see any other letter appart from AGTC in your assembly? If so, what are
 those?
 
+Statistics of Megahit:
+-SRR4342129: 159944 contigs, total 118996402 bp, min 200 bp, max 128464 bp, avg 744 bp, N50 800 bp
+-SRR4342133: 160000 contigs, total 143197521 bp, min 200 bp, max 173476 bp, avg 895 bp, N50 1142 bp
+
+Statistics from paper Thrash et al. (2017):
+- primary assembly utilized all reads and produced 28,080 contigs >=3 kbp totaling 217,715,956 bp
+- 303 contigs were over 50 kbp, 72 were over 100 kbp, and the largest contig was just under 495 kbp
+
 ## Metagenome Assembly Evaluation
 To think about:
 - What do measures like N50, N90, etc. mean? How can they help you evaluate the
 quality of your assembly? Which measure is the best to summarize the quality of
 the assembly (N50, number of ORFs, completeness, total size, longest contig ...)
-- How does your assembly compare with the reference assembly? What can have
-caused the differences?
-- Why do you think your assembly is better/worse than the public one?
 - When running metaQuast for a metagenome, it may happen that very few contigs
 map back to the reference genomes.
 - Is this expected?
 - Does that mean your assembly is bad? Why?
+
+Statistics of Metaquast:
+-SRR4342129: length: 90052867, contigs: 85351, N50: 1078
+
 
 ## Binning
 To think about:
