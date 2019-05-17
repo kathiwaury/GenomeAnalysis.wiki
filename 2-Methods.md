@@ -230,3 +230,5 @@ Submitted batch job 8796855: 190516_phylophlan_KW_SRR4342133
 - Modules: bioinfo-tools, python, biopyhton, FastTree, muscle, usearch/5.2.32
 
 Submitted batch job 8805809: 190517_phylophlan_KW_SRR4342129
+
+Submitted batch job 8817923: 190517_phylophlan_KW_SRR4342129
