@@ -15,16 +15,13 @@
 - phylophlan won't run if not installed in home directory
 
 ## Linux help
-- mkdir: create new directory
-- mv: move files or rename files
-- cd: change directory
-- ln -s: create soft link
+- ln -s [create soft link]
 - rsync -r kwaury@rackham.UPPMAX.uu.se:~/path/on/uppmax /path/on/computer
 - du -m --max-depth 1 | sort -rn [show disk usage sorted by file]
 - ls -lsh [show file size]
 - uquota [show allowed and used disk storage on Uppmax]  
-- scancel [cancel job]
-- less reads.fq.gz [show content of zipped file]
+- scancel "batch number" [cancel job]
+- less "reads.fq.gz" [show content of zipped file]
 
 ## Links
 **UPPMAX:**
