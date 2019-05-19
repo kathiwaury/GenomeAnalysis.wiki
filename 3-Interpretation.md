@@ -17,8 +17,8 @@
 * Ortholog gene clustering of bins
 
 ## Reads Quality Control
-To think about:
 - What is the structure of a FASTQ file?
+![FASTQ file structure](https://www.researchgate.net/profile/Morteza_Hosseini17/publication/309134977/figure/fig2/AS:417452136648711@1476539753452/A-sample-of-the-FASTQ-file.png)
 - How is the quality of the data stored in the FASTQ files? How are paired reads
 identified?
 - How is the quality of your data?
