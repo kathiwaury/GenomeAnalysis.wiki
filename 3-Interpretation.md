@@ -17,10 +17,15 @@
 * Ortholog gene clustering of bins
 
 ## Reads Quality Control
-- What is the structure of a FASTQ file? How is the quality of the data stored in the FASTQ files?
-![FASTQ file structure](https://www.researchgate.net/profile/Morteza_Hosseini17/publication/309134977/figure/fig2/AS:417452136648711@1476539753452/A-sample-of-the-FASTQ-file.png)
--  How are paired reads identified?
-Illumina sequence identifiers contain "/1" or "/2" in their identifier to signal that the FASTQ file is a member of a paired-end read.
+- _What is the structure of a FASTQ file? How is the quality of the data stored in the FASTQ files?_
+
+![FASTQ file structure 1](https://github.com/kathiwaury/GenomeAnalysis4/blob/master/Results/DNA_trimmed_fastq_content_29_1.JPG)
+![FASTQ file structure 2](https://github.com/kathiwaury/GenomeAnalysis4/blob/master/Results/DNA_trimmed_fastq_content_29_2.JPG)
+
+-  _How are paired reads identified?_
+
+Illumina sequence identifiers contain "/1" or "/2" in their identifier to signal that the FASTQ file is a member of a paired-end read (see above).
+
 - How is the quality of your data?
 Only one example for the trimmed DNA and RNA before and after trimming is shown. All other DNA/RNA samples were checked and look similar.
 
