@@ -50,6 +50,10 @@ Per base quality of trimmed **unpaired** RNA sample (SRR4342137_1U):
 - What can generate the issues you observe in your data? Can these cause any
 problems during subsequent analyses?
 
+In Illumina clusters of reads are created before sequencing. During sequencing using fluorescent labels all strands have to be in synchrony for a clear readable signal. The chances of the strands not being in synchrony increases with the read length and number of cycles performed as errors can accumulate .Therefore you can see less quality in the end part of the read compared to the beginning<sup>2</sup>. 
+
+If low quality reads are not trimmed and unreliable sequences will be part of the following analysis. During the assembly it could lead to false k-mers being generated which leads to a higher assembly complexity. The data could be worngly interpretated<sup>3</sup>.
+
 
 ## Metagenome Assembly
 To think about:
@@ -141,7 +145,8 @@ To think about:
 
 
 ## References
-- http://emea.support.illumina.com/bulletins/2016/04/fastq-files-explained.html
-
+1. http://emea.support.illumina.com/bulletins/2016/04/fastq-files-explained.html
+2. Fuller et al. The challenges of sequencing by synthesis (2009). Nature Biotechnology 27(11): 1013-1023. doi:10.1038/nbt.1585.
+3. Del Fabbro et al. An Extensive Evaluation of Read Trimming Effects on Illumina NGS Data Analysis (2013). PLOS ONE 8(12): e85024. https://doi.org/10.1371/journal.pone.0085024.
 
 
