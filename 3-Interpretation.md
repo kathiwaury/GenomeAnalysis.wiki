@@ -22,13 +22,14 @@
 ![FASTQ file structure 1](https://github.com/kathiwaury/GenomeAnalysis4/blob/master/Results/DNA_trimmed_fastq_content_29_1.JPG)
 ![FASTQ file structure 2](https://github.com/kathiwaury/GenomeAnalysis4/blob/master/Results/DNA_trimmed_fastq_content_29_2.JPG)
 
-General structure
+General structure:
 1. '@' + Identifier (contains "/1" or "/2" to signal that the FASTQ file is a member of a paired-end read (see above))
 2. raw sequence letters
 3. '+' + Identifier
-4. quality values for sequence in line 2
+4. quality values for sequence in line 2<sup>1</sup>
 
 - _How is the quality of your data?_
+
 Only one example for the trimmed DNA and RNA before and after trimming is shown. All other DNA/RNA samples were checked and look similar.
 
 ### Trimmed DNA
@@ -139,7 +140,8 @@ To think about:
 - What are the implications of erroneous IDs to the analyses?
 
 
-
+## References
+- http://emea.support.illumina.com/bulletins/2016/04/fastq-files-explained.html
 
 
 
