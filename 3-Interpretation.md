@@ -47,8 +47,8 @@ Per base quality of trimmed **unpaired** RNA sample (SRR4342137_1U):
 ![Per base quality of trimmed DNA sample (SRR4342137_1U) ](https://github.com/kathiwaury/GenomeAnalysis4/blob/master/Results/FastQC/FastQC_RNA_trimmed/SRR4342137_trimmed_1U_fastqc/Images/per_base_quality.png)
 
 
-- What can generate the issues you observe in your data? Can these cause any
-problems during subsequent analyses?
+- _What can generate the issues you observe in your data? Can these cause any_
+_problems during subsequent analyses?_
 
 In Illumina clusters of reads are created before sequencing. During sequencing using fluorescent labels all strands have to be in synchrony for a clear readable signal. The chances of the strands not being in synchrony increases with the read length and number of cycles performed as errors can accumulate .Therefore you can see less quality in the end part of the read compared to the beginning<sup>2</sup>. 
 
