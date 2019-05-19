@@ -218,19 +218,19 @@ Submitted batch job 8747740: 190513_phylophlan_KW_SRR4342129 --> Run time 00:00:
 
 [./phylophlan.py -i -t --nproc 4 metagenome_29}]
 
-Submitted batch job 8796509: 190516_phylophlan_KW_SRR4342129
+Submitted batch job 8796509: 190516_phylophlan_KW_SRR4342129 --> Run time 00:00:11, FAILED, ExitCode 127
 
-Submitted batch job 8796729: 190516_phylophlan_KW_SRR4342129
+Submitted batch job 8796729: 190516_phylophlan_KW_SRR4342129 --> Run time 08:00:12, TIMEOUT, ExitCode 0
 
-Submitted batch job 8796855: 190516_phylophlan_KW_SRR4342133
+Submitted batch job 8796855: 190516_phylophlan_KW_SRR4342133 --> Run time 08:00:38, TIMEOUT, ExitCode 0
 
 - Date: 17/05/2019
 - Program: Phylophlan
 - Run on: UPPMAX
 - Modules: bioinfo-tools, python, biopyhton, FastTree, muscle, usearch/5.2.32
 
-Submitted batch job 8805809: 190517_phylophlan_KW_SRR4342129
+Submitted batch job 8805809: 190517_phylophlan_KW_SRR4342129 --> Run time 02:41:25, FAILED, ExitCode 1
 
-Submitted batch job 8817923: 190517_phylophlan_KW_SRR4342129
+Submitted batch job 8817923: 190517_phylophlan_KW_SRR4342129 --> Run time 02:57:54, FAILED, ExitCode 1
 
-Submitted batch job 8826007: 190517_phylophlan_KW_SRR4342129
+Submitted batch job 8826007: 190517_phylophlan_KW_SRR4342129 --> Run time 02:39:55, FAILED, ExitCode 1
