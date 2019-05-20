@@ -24,20 +24,21 @@
 - Modules: bioinfo-tools, FastQC
 
 
-fastqc -t 4 -o ~/results/FastQC/FastQC_DNA_trimmed SRR4342129_1.paired.trimmed.fastq.gz SRR4342129_2.paired.trimmed.fastq.gz SRR4342133_1.paired.trimmed.fastq.gz SRR4342133_2.paired.trimmed.fastq.gz 
+`fastqc -t 4 -o ~/results/FastQC/FastQC_DNA_trimmed SRR4342129_1.paired.trimmed.fastq.gz SRR4342129_2.paired.trimmed.fastq.gz SRR4342133_1.paired.trimmed.fastq.gz SRR4342133_2.paired.trimmed.fastq.gz `
 
-[fastqc -t 4 -o ~/results/FastQC/FastQC_RNA_untrimmed/ SRR4342137.fastq.gz SRR4342139.fastq.gz] 
+`fastqc -t 4 -o ~/results/FastQC/FastQC_RNA_untrimmed/ SRR4342137.fastq.gz SRR4342139.fastq.gz `
+(not used)
 
 - Date: 05/04/19 
 - Program: FastQC
 - Run on: UPPMAX
 - Modules: bioinfo-tools, FastQC
 
-fastqc -t 4 -o ~/results/FastQC/FastQC_RNA_untrimmed/ SRR4342137.1.fastq.gz SRR4342137.2.fastq.gz SRR4342139.1.fastq.gz SRR4342139.2.fastq.gz 
+`fastqc -t 4 -o ~/results/FastQC/FastQC_RNA_untrimmed/ SRR4342137.1.fastq.gz SRR4342137.2.fastq.gz SRR4342139.1.fastq.gz SRR4342139.2.fastq.gz` 
 
-fastqc -t 4 -o ~/results/FastQC/FastQC_RNA_trimmed/ SRR4342137_trimmed_1P.fq.gz SRR4342137_trimmed_2P.fq.gz SRR4342137_trimmed_1U.fq.gz SRR4342137_trimmed_2U.fq.gz
+`fastqc -t 4 -o ~/results/FastQC/FastQC_RNA_trimmed/ SRR4342137_trimmed_1P.fq.gz SRR4342137_trimmed_2P.fq.gz SRR4342137_trimmed_1U.fq.gz SRR4342137_trimmed_2U.fq.gz`
 
-fastqc -t 4 -o ~/results/FastQC/FastQC_RNA_trimmed/ SRR4342139_trimmed_1P.fq.gz SRR4342139_trimmed_2P.fq.gz SRR4342139_trimmed_1U.fq.gz SRR4342139_trimmed_2U.fq.gz
+`fastqc -t 4 -o ~/results/FastQC/FastQC_RNA_trimmed/ SRR4342139_trimmed_1P.fq.gz SRR4342139_trimmed_2P.fq.gz SRR4342139_trimmed_1U.fq.gz SRR4342139_trimmed_2U.fq.gz`
 
 
 ## Trimming of RNA
@@ -46,9 +47,9 @@ fastqc -t 4 -o ~/results/FastQC/FastQC_RNA_trimmed/ SRR4342139_trimmed_1P.fq.gz 
 - Run on: UPPMAX
 - Modules: bioinfo-tools, trimmomatic
 
-java -jar $TRIMMOMATIC_HOME/trimmomatic.jar PE -threads 2 -trimlog ~/results/trimmomatic/RNA_trim_log_SRR4342137.txt -basein SRR4342137.1.fastq.gz -baseout ~/results/trimmomatic/SRR4342137_trimmed.fq.gz LEADING:3 TRAILING:3 SLIDINGWINDOW:4:15 
+`java -jar $TRIMMOMATIC_HOME/trimmomatic.jar PE -threads 2 -trimlog ~/results/trimmomatic/RNA_trim_log_SRR4342137.txt -basein SRR4342137.1.fastq.gz -baseout ~/results/trimmomatic/SRR4342137_trimmed.fq.gz LEADING:3 TRAILING:3 SLIDINGWINDOW:4:15 `
 
-java -jar $TRIMMOMATIC_HOME/trimmomatic.jar PE -threads 2 -trimlog ~/results/trimmomatic/RNA_trim_log_SRR4342139.txt -basein SRR4342139.1.fastq.gz -baseout ~/results/trimmomatic/SRR4342139_trimmed.fq.gz LEADING:3 TRAILING:3 SLIDINGWINDOW:4:15
+`java -jar $TRIMMOMATIC_HOME/trimmomatic.jar PE -threads 2 -trimlog ~/results/trimmomatic/RNA_trim_log_SRR4342139.txt -basein SRR4342139.1.fastq.gz -baseout ~/results/trimmomatic/SRR4342139_trimmed.fq.gz LEADING:3 TRAILING:3 SLIDINGWINDOW:4:15`
 
 ## Metagenome assembly
 - Date: 05/04/2019
@@ -89,8 +90,8 @@ Submitted batch job 8449617: 190406_megahit_KW_SRR4342133 --> FAILED, ExitCode 2
 - Run on: UPPMAX
 - Modules: bioinfo-tools, quast
 
-metaquast.py ~/results/megahit_SRR4342129/final.contigs.fa -o ~/results/metaquast_SRR4342129 -t 2 -1 ~/data/raw/DNA_trimmed/SRR4342129_1.paired.trimmed.fastq.gz -2 ~/data/raw/DNA_trimmed/SRR4342129_2.paired.trimmed.fastq.gz
---> UNSUCCESSFUL (Internet connection lost during genome download from NCBI)
+`metaquast.py ~/results/megahit_SRR4342129/final.contigs.fa -o ~/results/metaquast_SRR4342129 -t 2 -1 ~/data/raw/DNA_trimmed/SRR4342129_1.paired.trimmed.fastq.gz -2 ~/data/raw/DNA_trimmed/SRR4342129_2.paired.trimmed.fastq.gz`
+(failed, Internet connection lost during genome download from NCBI)
 
 - Date: 24/04/2019
 - Program: Metaquast
@@ -109,10 +110,10 @@ Submitted batch job 8605343: 190424_metaquast_KW_SRR4342133 --> Run time 01:27:1
 - Run on: UPPMAX
 - Modules: bioinfo-tools, metabat
 
-metabat -i ~/results/megahit_SRR4342129/final.contigs.fa -o ~/results/metabat_SRR4342129/bin_SRR4342129 -t 2
-11 bins formed.
+`metabat -i ~/results/megahit_SRR4342129/final.contigs.fa -o ~/results/metabat_SRR4342129/bin_SRR4342129 -t 2`
+--> 11 bins formed.
 
-metabat -i ~/results/megahit_SRR4342133/final.contigs.fa -o ~/results/metabat_SRR4342133/bin_SRR4342133 -t 2
+`metabat -i ~/results/megahit_SRR4342133/final.contigs.fa -o ~/results/metabat_SRR4342133/bin_SRR4342133 -t 2`
 --> MetaBAT 2 (v2.12.1) using minContig 2500, minCV 1.0, minCVSum 1.0, maxP 95%, minS 60, and maxEdges 200. 
 21 bins (42106649 bases in total) formed.
 
@@ -190,9 +191,9 @@ Submitted batch job 8744639: 190513_bwa_KW_SRR4342129 --> Run time 00:09:00, COM
 - Run on: UPPMAX
 - Modules: bioinfo-tools, python, biopyhton, FastTree, muscle, usearch/5.2.32
 
-wget https://bitbucket.org/nsegata/phylophlan/get/default.tar.gz
+`wget https://bitbucket.org/nsegata/phylophlan/get/default.tar.gz`
 
-tar -xzvf default.tar.gz
+`tar -xzvf default.tar.gz`
 
 scripts: phylophlan_sbatch_SRR4342129.sh
 
@@ -209,14 +210,16 @@ Submitted batch job 8747740: 190513_phylophlan_KW_SRR4342129 --> Run time 00:00:
 - Run on: UPPMAX
 - Modules: bioinfo-tools, python, biopyhton, FastTree, muscle, usearch/5.2.32
 
-[./phylophlan -i -t metagenome_29]
+`./phylophlan -i -t metagenome_29`
+(failed)
 
 - Date: 16/05/2019
 - Program: Phylophlan
 - Run on: UPPMAX
 - Modules: bioinfo-tools, python, biopyhton, FastTree, muscle, usearch/5.2.32
 
-[./phylophlan.py -i -t --nproc 4 metagenome_29}]
+`/phylophlan.py -i -t --nproc 4 metagenome_29`
+(failed)
 
 Submitted batch job 8796509: 190516_phylophlan_KW_SRR4342129 --> Run time 00:00:11, FAILED, ExitCode 127
 
