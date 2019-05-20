@@ -58,8 +58,18 @@ If low quality reads are not trimmed and unreliable sequences will be part of th
 ## Metagenome Assembly
 - What intermediate steps generate informative output about the assembly?
 - How many contigs do you expect? How many do you obtain?
-- What is the difference between a ‘contig’ and a ‘unitig’?
-- What is the difference between a ‘contig’ and a ‘scaffold’?
+- _What is the difference between a ‘contig’ and a ‘unitig’? What is the difference between a ‘contig’ and a ‘scaffold’?_
+
+Contig:
+> A maximal set of reads in a layout which in aggregate cover a contiguous interval<sup>4</sup>.
+
+Unitig:
+> A uniquely assembleable subset of overlapping fragments. A unitig is an assembly of fragments for which there are no competing choices in terms of internal overlaps. This means that a unitig is either a correctly assembled portion of a contig or it is an overcompressed assembly of several high-fidelity copies of a repeat<sup>4</sup>.
+
+Scaffold:
+> A maximal set of contigs in a layout that are connected together by mate-links<sup>4</sup>.
+
+- 
 - What are the kmers? What kmer(s) should you use? What are the problems and
 benefits of choosing a small kmer? And a big kmer?
 - Some assemblers can include a read-correction step before doing the assembly.
@@ -145,5 +155,6 @@ To think about:
 1. http://emea.support.illumina.com/bulletins/2016/04/fastq-files-explained.html
 2. Fuller et al. The challenges of sequencing by synthesis (2009). Nature Biotechnology 27(11): 1013-1023. doi:10.1038/nbt.1585.
 3. Del Fabbro et al. An Extensive Evaluation of Read Trimming Effects on Illumina NGS Data Analysis (2013). PLOS ONE 8(12): e85024. https://doi.org/10.1371/journal.pone.0085024.
+4. Pacific Biosciences Hybrid Assembly Practical
 
 
