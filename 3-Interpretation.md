@@ -56,8 +56,8 @@ If low quality reads are not trimmed and unreliable sequences will be part of th
 
 
 ## Metagenome Assembly
-- What intermediate steps generate informative output about the assembly?
-- How many contigs do you expect? How many do you obtain?
+- _What intermediate steps generate informative output about the assembly?_
+- _How many contigs do you expect? How many do you obtain?_
 - _What is the difference between a ‘contig’ and a ‘unitig’? What is the difference between a ‘contig’ and a ‘scaffold’?_
 
 Contig:
@@ -69,9 +69,8 @@ Unitig:
 Scaffold:
 > A maximal set of contigs in a layout that are connected together by mate-links<sup>4</sup>.
 
-- 
-- What are the kmers? What kmer(s) should you use? What are the problems and
-benefits of choosing a small kmer? And a big kmer?
+- _What are the kmers? What kmer(s) should you use? What are the problems and_
+_benefits of choosing a small kmer? And a big kmer?_
 - Some assemblers can include a read-correction step before doing the assembly.
 What is this step doing?
 - How different do different assemblers perform for the same data?
