@@ -135,7 +135,7 @@ Contigs mapped to reference genomes (SRR4342133):
 
 - _Does that mean your assembly is bad? Why?_
 
-Missing mapping of the contigs in the assembly to the downloaded reference genomes of CheckM doesn't mean that the quality of the assembly is bad. Since the samples were taken from a habitat containing many uncultivated bacteria, it is not suprising that matching genomes aren't available on the databases of already sequenced genomes.
+Missing mapping of the contigs in the assembly to the downloaded reference genomes of CheckM doesn't mean that the quality of the assembly is bad. Since the samples were taken from a habitat containing many uncultivated bacteria, it is not suprising that matching genomes aren't available on the databases of already sequenced genomes. Also the genomes weren't selected but choosen by MetaQuast, so the genomes for mapping might not have been the best selection.
 
 Statistics of Metaquast:
 -SRR4342129: length: 90052867, contigs: 85351, N50: 1078
