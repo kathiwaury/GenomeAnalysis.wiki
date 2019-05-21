@@ -123,12 +123,15 @@ The number of ORFs, proxy for number of genes, cannot give too much information 
 
 - _When running metaQuast for a metagenome, it may happen that very few contigs map back to the reference genomes. Is this expected?_
 
+Contigs mapped to reference genomes (SRR4342129):
 ![Contigs reference genomes SRR4342129](https://github.com/kathiwaury/GenomeAnalysis4/blob/master/Results/metaquast/metaquast_SRR4342129/PDF/29.png)
 
-![Contigs reference genomes SRR4342133](https://github.com/kathiwaury/GenomeAnalysis4/blob/master/Results/metaquast/metaquast_SRR4342129/PDF/33.png)
+Contigs mapped to reference genomes (SRR4342133):
+![Contigs reference genomes SRR4342133](https://github.com/kathiwaury/GenomeAnalysis4/blob/master/Results/metaquast/metaquast_SRR4342133/PDF/33.png)
 
 - _Does that mean your assembly is bad? Why?_
 
+Missing mapping of the contigs in the assembly to the downloaded reference genomes of CheckM doesn't mean that the quality of the assembly is bad. Since the samples were taken from habitat containing many uncultivated bacteria, it is not suprising that matching genomes aren't available on the databases of already sequenced genomes.
 
 
 Statistics of Metaquast:
