@@ -114,12 +114,18 @@ The quality of the assembly depends highly on the choosen values for k. The same
 - _What do measures like N50, N90, etc. mean? How can they help you evaluate the quality of your assembly? Which measure is the best to summarize the quality of the assembly (N50, number of ORFs, completeness, total size, longest contig ...)_
 
 The N50 (N90) value is an important evaluation of the assembly. It gives the lowest contig length needed to cover 50% (90%) of the metagenome<sup>7</sup>. For this assembly it means:
-- SRR4342129:  All contigs of length 800 bp or higher cover half the genome.
-- SRR4342133:  All contigs of length 1142 bp bp or higher cover half the genome.
+- SRR4342129:  All contigs of length **800** bp or higher cover half the genome.
+- SRR4342133:  All contigs of length **1142** bp bp or higher cover half the genome.
 
+N50 is a very robust, measure and should be prefered over simply number of contigs or average contig size as these are often misleading because of many small contigs whereas the N50 is more weighted to long contigs<sup>8</sup>.
+
+The number of ORFs, proxy for number of genes, cannot give too much information in a de novo assembly as the expected number is not known and doesn't tell too much about the quality on its own. A missing reference genome also means that completeness of the genome can't be evaluated
 
 - _When running metaQuast for a metagenome, it may happen that very few contigs map back to the reference genomes. Is this expected?_
 
+![Contigs reference genomes SRR4342129](https://github.com/kathiwaury/GenomeAnalysis4/blob/master/Results/metaquast/metaquast_SRR4342129/PDF/29.png)
+
+![Contigs reference genomes SRR4342133](https://github.com/kathiwaury/GenomeAnalysis4/blob/master/Results/metaquast/metaquast_SRR4342129/PDF/33.png)
 
 - _Does that mean your assembly is bad? Why?_
 
