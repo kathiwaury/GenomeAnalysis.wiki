@@ -78,3 +78,10 @@
 ## 17/05/2019
 - transfer of result files from uppmax to solander account, deletion of files on uppmax (bwa results)
 - submitted batch script for phylogenic placement (phylophlan_sbatch_SRR4342129.sh) to Uppmax (10:45), retry (14:20), retry (19:25)
+
+## 19/05/2019
+- uploaded results for interpretation to Github
+- added interpretation for Reads quality control 
+
+## 21/05/2019
+(- added interpretation for metagenome assembly control) 
