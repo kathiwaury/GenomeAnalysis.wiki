@@ -75,8 +75,10 @@ Statistics from paper Thrash et al. (2017):
 > The primary assembly utilized all reads and produced **28,080 contigs** >=3 kbp totaling 217,715,956 bp. Of these, 303 contigs were over 50 kbp, 72 were over 100 kbp, and the largest contig was just under 495 kbp.
 
 Statistics of Megahit:
-- SRR4342129: **159944 contigs**, total 118996402 bp, min 200 bp, max 128464 bp, avg 744 bp, N50 800 bp
-- SRR4342133: **160000 contigs**, total 143197521 bp, min 200 bp, max 173476 bp, avg 895 bp, N50 1142 bp
+
+SRR4342129: **159944 contigs**, total 118996402 bp, min 200 bp, max 128464 bp, avg 744 bp, N50 800 bp
+
+SRR4342133: **160000 contigs**, total 143197521 bp, min 200 bp, max 173476 bp, avg 895 bp, N50 1142 bp
 
 - _What is the difference between a ‘contig’ and a ‘unitig’? What is the difference between a ‘contig’ and a ‘scaffold’?_
 
@@ -117,9 +119,11 @@ The N50 (N90) value is an important evaluation of the assembly. It gives the low
 - SRR4342129:  All contigs of length **800** bp or higher cover half the genome.
 - SRR4342133:  All contigs of length **1142** bp bp or higher cover half the genome.
 
-N50 is a very robust, measure and should be prefered over simply number of contigs or average contig size as these are often misleading because of many small contigs whereas the N50 is more weighted to long contigs<sup>8</sup>.
+N50 is a very robust, measure and should be prefered over simply number of contigs or average contig size as these are often misleading because of many small contigs, whereas the N50 is more weighted to long contigs<sup>8</sup>.
 
-The number of ORFs, proxy for number of genes, cannot give too much information in a de novo assembly as the expected number is not known and doesn't tell too much about the quality on its own. A missing reference genome also means that completeness of the genome can't be evaluated
+The number of ORFs, proxy for number of genes, cannot give too much information in a de novo assembly as the expected number is not known and doesn't tell too much about the quality on its own. A missing reference genome also means that completeness of the genome can't be evaluated.
+
+For our de novo genome assembly the N50 is probably the best measure of quality. One has to keep in mind though that N50 is no measure of accurary. Although an evaluation of assembly contiguity is important, metagenomics also requires that the species diversity is captured in the assembly. There must be a balance between long contiguous sequences and the representation of the community composition<sup>9</sup>. Also, a N50 value might only be high because the assembler discarded parts of the genome (e.g. repetitive sequences) although they have an important functions<sup>10</sup>.
 
 - _When running metaQuast for a metagenome, it may happen that very few contigs map back to the reference genomes. Is this expected?_
 
@@ -131,12 +135,10 @@ Contigs mapped to reference genomes (SRR4342133):
 
 - _Does that mean your assembly is bad? Why?_
 
-Missing mapping of the contigs in the assembly to the downloaded reference genomes of CheckM doesn't mean that the quality of the assembly is bad. Since the samples were taken from habitat containing many uncultivated bacteria, it is not suprising that matching genomes aren't available on the databases of already sequenced genomes.
-
+Missing mapping of the contigs in the assembly to the downloaded reference genomes of CheckM doesn't mean that the quality of the assembly is bad. Since the samples were taken from a habitat containing many uncultivated bacteria, it is not suprising that matching genomes aren't available on the databases of already sequenced genomes.
 
 Statistics of Metaquast:
 -SRR4342129: length: 90052867, contigs: 85351, N50: 1078
-
 
 ## Binning
 To think about:
@@ -197,3 +199,6 @@ To think about:
 5. Pacific Biosciences Hybrid Assembly Practical
 6. Chikhi et al. Informed and automated k-mer size selection for genome assembly (2014). Bioinformatics 30(1):31–37. https://doi.org/10.1093/bioinformatics/btt310.
 7. http://www.metagenomics.wiki/pdf/definition/assembly/n50
+8. Olson et al. Metagenomic assembly through the lens of validation: recent advances in assessing and improving the quality of genomes assembled from metagenomes. Briefings in Bioinformatics, bbx098. https://doi.org/10.1093/bib/bbx098
+9. Ayling et al. New approaches for metagenome assembly with short reads. Briefings in Bioinformatics, bbz020. https://doi.org/10.1093/bib/bbz020
+10. Baker. De novo genome assembly: what every biologist should know (2012). Nature Methods 9:333–337.
