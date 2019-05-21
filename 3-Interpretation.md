@@ -17,6 +17,7 @@
 * Ortholog gene clustering of bins
 
 ## Reads Quality Control
+
 - _What is the structure of a FASTQ file? How is the quality of the data stored in the FASTQ files? How are paired reads identified?_
 
 ![FASTQ file structure 1](https://github.com/kathiwaury/GenomeAnalysis4/blob/master/Results/DNA_trimmed_fastq_content_29_1.JPG)
@@ -54,43 +55,57 @@ In Illumina clusters of reads are created before sequencing. During sequencing u
 
 If low quality reads are not trimmed and unreliable sequences will be part of the following analysis. During the assembly it could lead to false k-mers being generated which leads to a higher assembly complexity. The data could be worngly interpretated<sup>3</sup>.
 
+### Conclusion
+
+The quality of the untrimmed RNA was insufficient for further steps according to the FastQC analysis. After trimming the read quality increased immensely. The quality of the paired reads is better than the quality of the unpaired reads.
 
 ## Metagenome Assembly
+
 - _What intermediate steps generate informative output about the assembly?_
+
+> For files in the folder intermediate_contigs:
+> - kK.contigs.fa contains the contigs assembled from the de Bruijn graph of order-K, they can be converted to a SPAdes-like FASTG file for visualization
+> - kK.addi.fa contains the contigs assembled after iteratively removing local low coverage unitigs in the de Bruijn graph of order-K
+> - kK.local.fa contains the locally assembled contigs for k=K
+> - kK.final.contigs.fa contains the stand-alone contigs for k=K; if local assembly is turned on, the file will be empty<sup>4</sup>
 
 - _How many contigs do you expect? How many do you obtain?_
 
 Statistics from paper Thrash et al. (2017):
 > The primary assembly utilized all reads and produced **28,080 contigs** >=3 kbp totaling 217,715,956 bp. Of these, 303 contigs were over 50 kbp, 72 were over 100 kbp, and the largest contig was just under 495 kbp.
 
-
 Statistics of Megahit:
 - SRR4342129: **159944 contigs**, total 118996402 bp, min 200 bp, max 128464 bp, avg 744 bp, N50 800 bp
 - SRR4342133: **160000 contigs**, total 143197521 bp, min 200 bp, max 173476 bp, avg 895 bp, N50 1142 bp
 
-&#2192
 - _What is the difference between a ‘contig’ and a ‘unitig’? What is the difference between a ‘contig’ and a ‘scaffold’?_
 
 Contig:
-> A maximal set of reads in a layout which in aggregate cover a contiguous interval<sup>4</sup>.
+> A maximal set of reads in a layout which in aggregate cover a contiguous interval<sup>5</sup>.
 
 Unitig:
-> A uniquely assembleable subset of overlapping fragments. A unitig is an assembly of fragments for which there are no competing choices in terms of internal overlaps. This means that a unitig is either a correctly assembled portion of a contig or it is an overcompressed assembly of several high-fidelity copies of a repeat<sup>4</sup>.
+> A uniquely assembleable subset of overlapping fragments. A unitig is an assembly of fragments for which there are no competing choices in terms of internal overlaps. This means that a unitig is either a correctly assembled portion of a contig or it is an overcompressed assembly of several high-fidelity copies of a repeat<sup>5</sup>.
 
 Scaffold:
-> A maximal set of contigs in a layout that are connected together by mate-links<sup>4</sup>.
+> A maximal set of contigs in a layout that are connected together by mate-links<sup>5</sup>.
 
-- _What are the kmers? What kmer(s) should you use? What are the problems and_
-_benefits of choosing a small kmer? And a big kmer?_
-- Some assemblers can include a read-correction step before doing the assembly.
-What is this step doing?
-- How different do different assemblers perform for the same data?
-- Can you see any other letter appart from AGTC in your assembly? If so, what are
-those?
+- _What are the kmers? What kmer(s) should you use? What are the problems and benefits of choosing a small kmer? And a big kmer?_
+
+Settings from paper Thrash et al. (2017):
+> Briefly, quality-filtered reads were assembled [...] using the following settings: -mink 65 -maxk 105 -step 10 -pre_correction -seed_kmer 55.
+
+Settings from Megahit:
+`--kmin-1pass --k-min 65 --k-max 105 --k-step 10`
+K-mers are the substrings into which a read is chopped up. If a k-mer is too short, especially if it is shorter than present repeat sequences in the read, it can break-up contigs and interfere with the assembly. A value too large for k can lead to problems as well. Longer k-mer will with increasing chance have an error in it, thereby decreasing the number of fully matching k-mers. Also the overlap of two reads is harder to achieve which will lead to coverage gaps and break up contigs as well. Therefore when choosing k several effects have to be taken into account<sup>6</sup>. 
 
 
+- _Can you see any other letter appart from AGTC in your assembly? If so, what are_
+_those?_
 
 
+### Conclusion
+
+The metagenome assemblies were succesful but produced more contigs of shorter length than the assembly of Thrash et al. This was expected as only one samples each was used for the assembly instead of all six of them as was done in the paper. An assembly using both provided DNA satasets might have produces longer contigs as more information would have been available in the same assembly. 
 
 ## Metagenome Assembly Evaluation
 To think about:
@@ -161,6 +176,7 @@ To think about:
 1. http://emea.support.illumina.com/bulletins/2016/04/fastq-files-explained.html
 2. Fuller et al. The challenges of sequencing by synthesis (2009). Nature Biotechnology 27(11): 1013-1023. doi:10.1038/nbt.1585.
 3. Del Fabbro et al. An Extensive Evaluation of Read Trimming Effects on Illumina NGS Data Analysis (2013). PLOS ONE 8(12): e85024. https://doi.org/10.1371/journal.pone.0085024.
-4. Pacific Biosciences Hybrid Assembly Practical
-
+4. https://github.com/voutcn/megahit/wiki/contigs-output-by-MEGAHIT
+5. Pacific Biosciences Hybrid Assembly Practical
+6. Chikhi et al. Informed and automated k-mer size selection for genome assembly (2014). Bioinformatics 30(1):31–37. https://doi.org/10.1093/bioinformatics/btt310.
 
