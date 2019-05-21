@@ -92,30 +92,38 @@ Scaffold:
 - _What are the kmers? What kmer(s) should you use? What are the problems and benefits of choosing a small kmer? And a big kmer?_
 
 Settings from paper Thrash et al. (2017):
+
 > Briefly, quality-filtered reads were assembled [...] using the following settings: -mink 65 -maxk 105 -step 10 -pre_correction -seed_kmer 55.
 
 Settings from Megahit:
+
 `--kmin-1pass --k-min 65 --k-max 105 --k-step 10`
+
 K-mers are the substrings into which a read is chopped up. If a k-mer is too short, especially if it is shorter than present repeat sequences in the read, it can break-up contigs and interfere with the assembly. A value too large for k can lead to problems as well. Longer k-mer will with increasing chance have an error in it, thereby decreasing the number of fully matching k-mers. Also the overlap of two reads is harder to achieve which will lead to coverage gaps and break up contigs as well. Therefore when choosing k several effects have to be taken into account<sup>6</sup>. 
 
+- _Can you see any other letter appart from AGTC in your assembly? If so, what are those?_
 
-- _Can you see any other letter appart from AGTC in your assembly? If so, what are_
-_those?_
-
+Only AGTC in the metagenome assembly (confirmed with `grep`).
 
 ### Conclusion
 
-The metagenome assemblies were succesful but produced more contigs of shorter length than the assembly of Thrash et al. This was expected as only one samples each was used for the assembly instead of all six of them as was done in the paper. An assembly using both provided DNA satasets might have produces longer contigs as more information would have been available in the same assembly. 
+The metagenome assemblies were succesful but produced more contigs of shorter length than the assembly of Thrash et al. This was expected as only one samples each was used for the assembly instead of all six of them as was done in the paper. An assembly using both provided DNA datasets might have produces longer contigs as more information would have been available in the same assembly. 
+The quality of the assembly depends highly on the choosen values for k. The same values as Thrash et al. used were applied to our two DNA samples as to guarantee decent results. Lower k- or k-step-values would also have increased the computing time.
 
 ## Metagenome Assembly Evaluation
-To think about:
-- What do measures like N50, N90, etc. mean? How can they help you evaluate the
-quality of your assembly? Which measure is the best to summarize the quality of
-the assembly (N50, number of ORFs, completeness, total size, longest contig ...)
-- When running metaQuast for a metagenome, it may happen that very few contigs
-map back to the reference genomes.
-- Is this expected?
-- Does that mean your assembly is bad? Why?
+- _What do measures like N50, N90, etc. mean? How can they help you evaluate the quality of your assembly? Which measure is the best to summarize the quality of the assembly (N50, number of ORFs, completeness, total size, longest contig ...)_
+
+The N50 (N90) value is an important evaluation of the assembly. It gives the lowest contig length needed to cover 50% (90%) of the metagenome<sup>7</sup>. For this assembly it means:
+- SRR4342129:  All contigs of length 800 bp or higher cover half the genome.
+- SRR4342133:  All contigs of length 1142 bp bp or higher cover half the genome.
+
+
+- _When running metaQuast for a metagenome, it may happen that very few contigs map back to the reference genomes. Is this expected?_
+
+
+- _Does that mean your assembly is bad? Why?_
+
+
 
 Statistics of Metaquast:
 -SRR4342129: length: 90052867, contigs: 85351, N50: 1078
@@ -179,4 +187,4 @@ To think about:
 4. https://github.com/voutcn/megahit/wiki/contigs-output-by-MEGAHIT
 5. Pacific Biosciences Hybrid Assembly Practical
 6. Chikhi et al. Informed and automated k-mer size selection for genome assembly (2014). Bioinformatics 30(1):31–37. https://doi.org/10.1093/bioinformatics/btt310.
-
+7. http://www.metagenomics.wiki/pdf/definition/assembly/n50
