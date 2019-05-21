@@ -57,7 +57,18 @@ If low quality reads are not trimmed and unreliable sequences will be part of th
 
 ## Metagenome Assembly
 - _What intermediate steps generate informative output about the assembly?_
+
 - _How many contigs do you expect? How many do you obtain?_
+
+Statistics from paper Thrash et al. (2017):
+> The primary assembly utilized all reads and produced **28,080 contigs** >=3 kbp totaling 217,715,956 bp. Of these, 303 contigs were over 50 kbp, 72 were over 100 kbp, and the largest contig was just under 495 kbp.
+
+
+Statistics of Megahit:
+- SRR4342129: **159944 contigs**, total 118996402 bp, min 200 bp, max 128464 bp, avg 744 bp, N50 800 bp
+- SRR4342133: **160000 contigs**, total 143197521 bp, min 200 bp, max 173476 bp, avg 895 bp, N50 1142 bp
+
+&#2192
 - _What is the difference between a ‘contig’ and a ‘unitig’? What is the difference between a ‘contig’ and a ‘scaffold’?_
 
 Contig:
@@ -77,13 +88,9 @@ What is this step doing?
 - Can you see any other letter appart from AGTC in your assembly? If so, what are
 those?
 
-Statistics of Megahit:
--SRR4342129: 159944 contigs, total 118996402 bp, min 200 bp, max 128464 bp, avg 744 bp, N50 800 bp
--SRR4342133: 160000 contigs, total 143197521 bp, min 200 bp, max 173476 bp, avg 895 bp, N50 1142 bp
 
-Statistics from paper Thrash et al. (2017):
-- primary assembly utilized all reads and produced 28,080 contigs >=3 kbp totaling 217,715,956 bp
-- 303 contigs were over 50 kbp, 72 were over 100 kbp, and the largest contig was just under 495 kbp
+
+
 
 ## Metagenome Assembly Evaluation
 To think about:
