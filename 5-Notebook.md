@@ -5,6 +5,7 @@
     - phylophlan not working
     - contig coverage = contig abundance?
     - workflow for extra analyses (abundance of organism: mapping of bin to assembly?)
+    - contig numbers in bins okay? (very low)
 
 
 ## Problems
