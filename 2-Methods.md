@@ -117,6 +117,9 @@ Submitted batch job 8605343: 190424_metaquast_KW_SRR4342133 --> Run time 01:27:1
 --> MetaBAT 2 (v2.12.1) using minContig 2500, minCV 1.0, minCVSum 1.0, maxP 95%, minS 60, and maxEdges 200. 
 21 bins (42106649 bases in total) formed.
 
+counting of contigs:
+`grep -c ">" bin_SRR4342129-6.fa `
+
 ## Binning evaluation
 - Date: 24/04/2019
 - Program: CheckM
