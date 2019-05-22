@@ -1,6 +1,11 @@
 ## To Do
 - metadata sheet for DNA
 - upload manuals to UPPMAX
+- for 23/05/19:
+    - phylophlan not working
+    - contig coverage = contig abundance?
+    - workflow for extra analyses (abundance of organism: mapping of bin to assembly?)
+
 
 ## Problems
 - trimmomatic needs two input files for paired end reads, zip of RNA data contains forward and reverse read combined, trimmomatic not able to read it as two files
