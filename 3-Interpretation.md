@@ -127,36 +127,39 @@ For our de novo genome assembly the N50 is probably the best measure of quality.
 
 - _When running metaQuast for a metagenome, it may happen that very few contigs map back to the reference genomes. Is this expected?_
 
-Contigs mapped to reference genomes (SRR4342129):
-![Contigs reference genomes SRR4342129](https://github.com/kathiwaury/GenomeAnalysis4/blob/master/Results/metaquast/metaquast_SRR4342129/PDF/29.png)
+Number of contigs mapped to reference genomes (SRR4342129):
+![Contigs reference genomes SRR4342129](https://github.com/kathiwaury/GenomeAnalysis4/blob/master/Results/metaquast/metaquast_SRR4342129/PDF/largest_contig_29.png)
 
-Contigs mapped to reference genomes (SRR4342133):
-![Contigs reference genomes SRR4342133](https://github.com/kathiwaury/GenomeAnalysis4/blob/master/Results/metaquast/metaquast_SRR4342133/PDF/33.png)
+Largest contigs mapped to reference genomes (SRR4342133):
+![Contigs reference genomes SRR4342133](https://github.com/kathiwaury/GenomeAnalysis4/blob/master/Results/metaquast/metaquast_SRR4342133/PDF/largest_contig_33.png)
+
+Number of alignments mapped to reference genomes (SRR4342129):
+![Contigs reference genomes SRR4342129](https://github.com/kathiwaury/GenomeAnalysis4/blob/master/Results/metaquast/metaquast_SRR4342129/PDF/largest_alignment_29.png)
+
+Number of alignments mapped to reference genomes (SRR4342133):
+![Contigs reference genomes SRR4342133](https://github.com/kathiwaury/GenomeAnalysis4/blob/master/Results/metaquast/metaquast_SRR4342133/PDF/largest_alignment_33.png)
 
 - _Does that mean your assembly is bad? Why?_
 
 Missing mapping of the contigs in the assembly to the downloaded reference genomes of CheckM doesn't mean that the quality of the assembly is bad. Since the samples were taken from a habitat containing many uncultivated bacteria, it is not suprising that matching genomes aren't available on the databases of already sequenced genomes. Also the genomes weren't selected but choosen by MetaQuast, so the genomes for mapping might not have been the best selection.
 
+### Conclusion
+
+
+
 Statistics of Metaquast:
 -SRR4342129: length: 90052867, contigs: 85351, N50: 1078
 
 ## Binning
-To think about:
-- Metabat uses information about the contig coverage and tetranucleotide frequency
-to classify contigs into bins. What are they? Why are they suitable features to use?
-- Check how many contigs you have in your metagenome assembly. And look at
-how many contigs are in your bins.
-- Do the numbers add up? Is this expected? What does it mean?
+- _Metabat uses information about the contig coverage and tetranucleotide frequency to classify contigs into bins. What are they? Why are they suitable features to use?_
+- _Check how many contigs you have in your metagenome assembly. And look at how many contigs are in your bins._
+- _Do the numbers add up? Is this expected? What does it mean?_
 
 ## Bining Evaluation
-To think about:
-- How does CheckM estimate completeness of your genomes? And the
-contamination values? Do you think this reflects the actual completeness and
-contamination of your genomes?
-- What is the difference between the estimates of “contamination” and
-“heterogeneity”?
-- How precise are the taxonomic ID’s you initially got?
-- Is it useful to have a rough ID of your assembled genome? Why?
+- _How does CheckM estimate completeness of your genomes? And the contamination values? Do you think this reflects the actual completeness and contamination of your genomes?_
+- _What is the difference between the estimates of “contamination” and “heterogeneity”?_
+- _How precise are the taxonomic ID’s you initially got?_
+- _Is it useful to have a rough ID of your assembled genome? Why?_
 
 ## Metagenome annotation
 To think about:
