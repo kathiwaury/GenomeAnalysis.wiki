@@ -161,8 +161,38 @@ The evaluation using metaQuast was done using 20 randomly choosen reference geno
 
 ## Binning
 - _Metabat uses information about the contig coverage and tetranucleotide frequency to classify contigs into bins. What are they? Why are they suitable features to use?_
+
+Contig coverage (contig abundance) tells you how many reads were available for each contig. If many reads were available to validate the nucleotide sequence in a contig, the coverage is high. It can give you a good estimation of how much you can trust your contigs and therefore your assembly. A high coverage will mean that must nuceotide positions are supported by many reads.
+
+Tetranucleotide frequency shows how often a certain order of four bases appears in a genome (e.g. AATG, GCGC). The deviance from the expected frequency of those small DNA fragments is often similar in closely related species<sup>11</sup> and offers therefore a way to compare genomes without aligning them<sup>12</sup>.
+
 - _Check how many contigs you have in your metagenome assembly. And look at how many contigs are in your bins._
+
+| Bin           | Contigs |
+|---------------|---------|
+| SRR4342129_1  | 210     |
+| SRR4342129_2  | 57      |
+| SRR432129_3   | 156     |
+| SRR4342129_4  | 203     |
+| SRR4342129_5  | 1253    |
+| SRR4342129_6  | 318     |
+| SRR4342129_7  | 241     |
+| SRR4342129_8  | 367     |
+| SRR4342129_9  | 220     |
+| SRR4342129_10 | 170     |
+| SRR4342129_11 | 487     |
+| total         | 3682    |
+
+
+
+| Sample     | Contigs (Megahit) | Contigs (Metabat) | Bins (Metabat) |
+|------------|-------------------|-------------------|----------------|
+| SRR4342129 | 159944            |                   | 11             |
+| SRR4342133 | 160000            |                   | 21             |
+
 - _Do the numbers add up? Is this expected? What does it mean?_
+
+
 
 ## Bining Evaluation
 - _How does CheckM estimate completeness of your genomes? And the contamination values? Do you think this reflects the actual completeness and contamination of your genomes?_
@@ -214,3 +244,5 @@ To think about:
 8. Olson et al. Metagenomic assembly through the lens of validation: recent advances in assessing and improving the quality of genomes assembled from metagenomes. Briefings in Bioinformatics, bbx098. https://doi.org/10.1093/bib/bbx098
 9. Ayling et al. New approaches for metagenome assembly with short reads. Briefings in Bioinformatics, bbz020. https://doi.org/10.1093/bib/bbz020
 10. Baker. De novo genome assembly: what every biologist should know (2012). Nature Methods 9:333–337.
+11. Pride et al. Evolutionary implications of microbial genome tetranucleotide frequency biases (2003). Genome Res. 13(2):145–158. doi:10.1101/gr.335003.
+12. Mrázek. Phylogenetic Signals in DNA Composition: Limitations and Prospects (2009). Molecular Biology and Evolution. 26(5):1163–1169. https://doi.org/10.1093/molbev/msp032.
