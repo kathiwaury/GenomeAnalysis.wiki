@@ -183,16 +183,41 @@ Tetranucleotide frequency shows how often a certain order of four bases appears 
 | SRR4342129_11 | 487     |
 | total         | 3682    |
 
+| Bin           | Contigs |
+|---------------|---------|
+| SRR4342133_1  | 217     |
+| SRR4342133_2  | 307     |
+| SRR4342133_3  | 57      |
+| SRR4342133_4  | 69      |
+| SRR4342133_5  | 553     |
+| SRR4342133_6  | 333     |
+| SRR4342133_7  | 221     |
+| SRR4342133_8  | 55      |
+| SRR4342133_9  | 624     |
+| SRR4342133_10 | 249     |
+| SRR4342133_11 | 281     |
+| SRR4342133_12 | 343     |
+| SRR4342133_13 | 70      |
+| SRR4342133_14 | 54      |
+| SRR4342133_15 | 609     |
+| SRR4342133_16 | 205     |
+| SRR4342133_17 | 314     |
+| SRR4342133_18 | 236     |
+| SRR4342133_19 | 1289    |
+| SRR4342133_20 | 541     |
+| SRR4342133_21 | 187     |
+| total         | 6814    |
+
 
 
 | Sample     | Contigs (Megahit) | Contigs (Metabat) | Bins (Metabat) |
 |------------|-------------------|-------------------|----------------|
-| SRR4342129 | 159944            |                   | 11             |
-| SRR4342133 | 160000            |                   | 21             |
+| SRR4342129 | 159944            |       3682        | 11             |
+| SRR4342133 | 160000            |       6814        | 21             |
 
 - _Do the numbers add up? Is this expected? What does it mean?_
 
-
+The number of contigs in the bins is a lot lower than the total number in the assembly
 
 ## Bining Evaluation
 - _How does CheckM estimate completeness of your genomes? And the contamination values? Do you think this reflects the actual completeness and contamination of your genomes?_
