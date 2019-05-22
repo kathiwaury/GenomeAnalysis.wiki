@@ -151,26 +151,13 @@ Total alignment to genome (SRR4342129):
 Total alignment to genome (SRR4342133):
 ![Total alignment to genome SRR4342133] (https://github.com/kathiwaury/GenomeAnalysis4/blob/master/Results/metaquast/metaquast_SRR4342133/PDF/total_alignment_33.png)
 
-Solarized dark             |  Solarized Ocean
----------------------------|---------------------------
-![](https://github.com/kathiwaury/GenomeAnalysis4/blob/master/Results/metaquast/metaquast_SRR4342129/PDF/total_alignment_29.png)  |![](https://github.com/kathiwaury/GenomeAnalysis4/blob/master/Results/metaquast/metaquast_SRR4342133/PDF/total_alignment_33.png)
-
-Solarized dark             |  Solarized Ocean
-:-------------------------:|:-------------------------:
-  |  ![](https://...Dark.png)
-
-
 - _Does that mean your assembly is bad? Why?_
 
 Missing mapping of the contigs in the assembly to the downloaded reference genomes of CheckM doesn't mean that the quality of the assembly is bad. Since the samples were taken from a habitat containing many uncultivated bacteria, it is not suprising that matching genomes aren't available on the databases of already sequenced genomes. Also the genomes weren't selected but choosen by MetaQuast, so the genomes for mapping might not have been the best selection.
 
 ### Conclusion
 
-
-
-
-Statistics of Metaquast:
--SRR4342129: length: 90052867, contigs: 85351, N50: 1078
+The evaluation using metaQuast was done using 20 randomly choosen reference genomes. The number of aligned bases or contigs is very low but not suprising given the source of our reference genome. Since the sample was probably containing mainly uncultivated bacteria, low alignment numbers were to reference genomes were expected. The metaQuast results could be improved (i.e. have increased alignments) by choosing the reference genomes by yourself instead.
 
 ## Binning
 - _Metabat uses information about the contig coverage and tetranucleotide frequency to classify contigs into bins. What are they? Why are they suitable features to use?_
