@@ -208,8 +208,6 @@ Tetranucleotide frequency shows how often a certain order of four bases appears 
 | SRR4342133_21 | 187     |
 | total         | 6814    |
 
-
-
 | Sample     | Contigs (Megahit) | Contigs (Metabat) | Bins (Metabat) |
 |------------|-------------------|-------------------|----------------|
 | SRR4342129 | 159944            |       3682        | 11             |
@@ -217,11 +215,14 @@ Tetranucleotide frequency shows how often a certain order of four bases appears 
 
 - _Do the numbers add up? Is this expected? What does it mean?_
 
-The number of contigs in the bins is a lot lower than the total number in the assembly
+The number of contigs in the bins is a lot lower than the total number in the assembly.
 
 ## Bining Evaluation
 - _How does CheckM estimate completeness of your genomes? And the contamination values? Do you think this reflects the actual completeness and contamination of your genomes?_
+
+
 - _What is the difference between the estimates of “contamination” and “heterogeneity”?_
+
 - _How precise are the taxonomic ID’s you initially got?_
 - _Is it useful to have a rough ID of your assembled genome? Why?_
 
