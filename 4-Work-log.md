@@ -84,4 +84,7 @@
 - added interpretation for Reads quality control 
 
 ## 21/05/2019
-(- added interpretation for metagenome assembly control) 
+- added interpretation for metagenome assembly
+
+## 22/05/2019
+- added interpretation for binning
