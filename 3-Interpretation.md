@@ -149,7 +149,7 @@ Total alignment to genome (SRR4342129):
 ![Total alignment to genome SRR4342129](https://github.com/kathiwaury/GenomeAnalysis4/blob/master/Results/metaquast/metaquast_SRR4342129/PDF/total_alignment_29.png)
 
 Total alignment to genome (SRR4342133):
-![Total alignment to genome SRR4342133] (https://github.com/kathiwaury/GenomeAnalysis4/blob/master/Results/metaquast/metaquast_SRR4342133/PDF/total_alignment_33.png)
+![Total alignment to genome SRR4342133](https://github.com/kathiwaury/GenomeAnalysis4/blob/master/Results/metaquast/metaquast_SRR4342133/PDF/total_alignment_33.png)
 
 - _Does that mean your assembly is bad? Why?_
 
@@ -226,12 +226,15 @@ The number of contigs in the bins is a lot lower than the total number in the as
 
 - _What is the difference between the estimates of “contamination” and “heterogeneity”?_
 
-As mentioned, the contamination is estimated by counting the number of multicopy marker genes where a high number signals high contamination. Heterogeneity is calculated in a more conservative way. Only multicopy marker genes which exceed a set amino acid threshold will be counted towards the heterogeneity value. It is assumed that those marker pairs with very similar sequences come from very closely related organism, maybe even specimens of the same species, just a different population<sup>14</sup>. When judging contamination, one should keep the heterogeneity in mind as it can suggest how 
-
-strain heterogeneity: estimated strain heterogeneity as determined from the number of multi-copy marker pairs which exceed a specified amino acid identity threshold (default = 90%). High strain heterogeneity suggests the majority of reported contamination is from one or more closely related organisms (i.e. potentially the same species), while low strain heterogeneity suggests the majority of contamination is from more phylogenetically diverse sources
+As mentioned, the contamination is estimated by counting the number of multicopy marker genes where a high number signals high contamination. Heterogeneity is calculated in a more conservative way. Only multicopy marker genes which exceed a set amino acid threshold will be counted towards the heterogeneity value. It is assumed that those marker pairs with very similar sequences come from very closely related organism, maybe even specimens of the same species, just a different population<sup>14</sup>. When judging contamination, one should keep the heterogeneity in mind as it can suggest how phylogenetically diverse the contamination samples are.
 
 - _How precise are the taxonomic ID’s you initially got?_
+
+The precision of the taxonomic ID's is very different between the bins.
+
 - _Is it useful to have a rough ID of your assembled genome? Why?_
+
+
 
 ## Metagenome annotation
 To think about:
@@ -280,3 +283,4 @@ To think about:
 11. Pride et al. Evolutionary implications of microbial genome tetranucleotide frequency biases (2003). Genome Res. 13(2):145–158. doi:10.1101/gr.335003.
 12. Mrázek. Phylogenetic Signals in DNA Composition: Limitations and Prospects (2009). Molecular Biology and Evolution. 26(5):1163–1169. https://doi.org/10.1093/molbev/msp032.
 13. Parks et al. CheckM: assessing the quality of microbial genomes recovered from isolates, single cells, and metagenomes (2015). Genome Res. 25:1043-1055. doi: 10.1101/gr.186072.114.
+14. https://github.com/Ecogenomics/CheckM/wiki/Reported-Statistics#qa
