@@ -88,3 +88,6 @@
 
 ## 22/05/2019
 - added interpretation for binning
+
+## 23/05/2019
+- edited interpretation for binning
