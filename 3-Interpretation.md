@@ -3,7 +3,7 @@
 * Reads Quality Control ✓
 * Metagenome assembly + evaluation ✓
 * Binning + evaluation ✓
-* Functional annotation
+* Functional annotation ✓
 * Basic phylogenetic placement of bins (Taxonomic ID)
 * Analyses of activity (expression level) of different bins
 
