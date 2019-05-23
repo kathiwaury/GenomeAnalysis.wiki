@@ -418,6 +418,10 @@ As the protein biosynthesis processes in eukaryotes are more complex, more issue
 
 - _What percentage of reads map to genes?_
 
+<table>
+<tr><th>Table 1 Heading 1 </th><th>Table 1 Heading 2</th></tr>
+<tr><td>
+
 | Bin           |  mapped RNA [%]       |
 |---------------|-----------------------|
 | SRR4342129_1  | 282                   |
