@@ -8,6 +8,8 @@
     - contig numbers in bins okay? (very low)
 - number of contigs: table instead of plot
 
+- use .gff from prokka (but remove sequence at the end) and sam files from BWA for HTSeq
+
 ## Problems
 - trimmomatic needs two input files for paired end reads, zip of RNA data contains forward and reverse read combined, trimmomatic not able to read it as two files
 - batch scripts work only written in Kate (not Notepad); sbatch: error: Batch script contains DOS line breaks (\r\n), instead of expected UNIX line breaks (\n).
