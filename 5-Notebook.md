@@ -1,13 +1,9 @@
 ## To Do
 - metadata sheet for DNA
-- upload manuals to UPPMAX
 - for 23/05/19:
-    - phylophlan not working
-    - contig coverage = contig abundance?
-    - workflow for extra analyses (abundance of organism: mapping of bin to assembly?)
     - contig numbers in bins okay? (very low)
-- number of contigs: table instead of plot
-
+- use samtools for analysis of BWA results
+- Phylophlan tree using galaxy or else (see link)
 - use .gff from prokka (but remove sequence at the end) and sam files from BWA for HTSeq
 
 ## Problems
