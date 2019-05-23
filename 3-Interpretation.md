@@ -220,8 +220,15 @@ The number of contigs in the bins is a lot lower than the total number in the as
 ## Bining Evaluation
 - _How does CheckM estimate completeness of your genomes? And the contamination values? Do you think this reflects the actual completeness and contamination of your genomes?_
 
+> Genome completeness is estimated as the number of marker sets present in a genome taking into account that only a portion of a marker set may be identified<sup>13</sup>.
+
+> Genome contamination is estimated from the number of multicopy marker genes identified in each marker set<sup>13</sup>.
 
 - _What is the difference between the estimates of “contamination” and “heterogeneity”?_
+
+As mentioned, the contamination is estimated by counting the number of multicopy marker genes where a high number signals high contamination. Heterogeneity is calculated in a more conservative way. Only multicopy marker genes which exceed a set amino acid threshold will be counted towards the heterogeneity value. It is assumed that those marker pairs with very similar sequences come from very closely related organism, maybe even specimens of the same species, just a different population<sup>14</sup>. When judging contamination, one should keep the heterogeneity in mind as it can suggest how 
+
+strain heterogeneity: estimated strain heterogeneity as determined from the number of multi-copy marker pairs which exceed a specified amino acid identity threshold (default = 90%). High strain heterogeneity suggests the majority of reported contamination is from one or more closely related organisms (i.e. potentially the same species), while low strain heterogeneity suggests the majority of contamination is from more phylogenetically diverse sources
 
 - _How precise are the taxonomic ID’s you initially got?_
 - _Is it useful to have a rough ID of your assembled genome? Why?_
@@ -272,3 +279,4 @@ To think about:
 10. Baker. De novo genome assembly: what every biologist should know (2012). Nature Methods 9:333–337.
 11. Pride et al. Evolutionary implications of microbial genome tetranucleotide frequency biases (2003). Genome Res. 13(2):145–158. doi:10.1101/gr.335003.
 12. Mrázek. Phylogenetic Signals in DNA Composition: Limitations and Prospects (2009). Molecular Biology and Evolution. 26(5):1163–1169. https://doi.org/10.1093/molbev/msp032.
+13. Parks et al. CheckM: assessing the quality of microbial genomes recovered from isolates, single cells, and metagenomes (2015). Genome Res. 25:1043-1055. doi: 10.1101/gr.186072.114.
