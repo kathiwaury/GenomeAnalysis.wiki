@@ -135,7 +135,28 @@ Number of contigs mapped to genome (SRR4342129):
 Number of contigs mapped to genome (SRR4342133):
 ![Number of contigs genome SRR4342133](https://github.com/kathiwaury/GenomeAnalysis4/blob/master/Results/metaquast/metaquast_SRR4342133/PDF/number_contigs_33.png)
 
-**TABLE**
+| Organism                                          | Contigs |
+|---------------------------------------------------|---------|
+| Synechococcus_sp._WH_7803                         | 21      |
+| Formosa_algae                                     | 18      |
+| marine_gamma_proteobacterium_HTCC2080             | 15      |
+| gamma_proteobacterium_SCGC_AB-629-P17             | 14      |
+| Rhodobacteraceae_bacterium_HIMB11                 | 12      |
+| Chromatocurvus_halotolerans                       | 5       |
+| Flavobacterium_subsaxonicum_WB_4.1-42___DSM_21790 | 5       |
+| Dasania_marina_DSM_21967                          | 4       |
+| Vibrio_sinaloensis                                | 4       |
+| endosymbiont_of_Ridgeia_piscesae                  | 3       |
+| Gimesia_maris                                     | 2       |
+| Ilumatobacter_fluminis                            | 2       |
+| Ilumatobacter_nonamiensis_YM16-303                | 2       |
+| Planctomyces_maris_DSM_8797                       | 2       |
+| Syntrophus_aciditrophicus                         | 1       |
+| Dehalogenimonas_lykanthroporepellens_BL-DC-9      | 0       |
+| Ochrobactrum_grignonense                          | 0       |
+| Shewanella_amazonensis_SB2B                       | 0       |
+| Shewanella_woodyi_ATCC_51908                      | 0       |
+| Blastopirellula_marina                            | 0       |
 
 ### Largest contig
 
