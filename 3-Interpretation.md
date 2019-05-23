@@ -129,11 +129,7 @@ For our de novo genome assembly the N50 is probably the best measure of quality.
 
 ### Number of contigs
 
-Number of contigs mapped to genome (SRR4342129):
-![Number of contigs genome SRR4342129](https://github.com/kathiwaury/GenomeAnalysis4/blob/master/Results/metaquast/metaquast_SRR4342129/PDF/number_contigs_29.png)
-
-Number of contigs mapped to genome (SRR4342133):
-![Number of contigs genome SRR4342133](https://github.com/kathiwaury/GenomeAnalysis4/blob/master/Results/metaquast/metaquast_SRR4342133/PDF/number_contigs_33.png)
+Number of contigs mapped to reference genomes (SRR4342129):
 
 | Organism                                          | Contigs |
 |---------------------------------------------------|---------|
@@ -158,6 +154,35 @@ Number of contigs mapped to genome (SRR4342133):
 | Shewanella_woodyi_ATCC_51908                      | 0       |
 | Blastopirellula_marina                            | 0       |
 
+
+
+Number of contigs mapped to genome (SRR4342133):
+
+| Organism                                  | Contigs |
+|-------------------------------------------|---------|
+| Luminiphilus_syltensis_NOR5-1B            | 19      |
+| Ilumatobacter_fluminis                    | 15      |
+| Leisingera_caerulea_DSM_24564             | 13      |
+| Ilumatobacter_coccineus_YM16-304          | 12      |
+| marine_gamma_proteobacterium_HTCC2080     | 12      |
+| Roseovarius_sp._A-2                       | 11      |
+| Marivita_cryptomonadis                    | 9       |
+| Aquimarina_sp._22II-S11-z7                | 8       |
+| Ilumatobacter_nonamiensis_YM16-303        | 7       |
+| Nitrospina_sp._SCGC_AAA288-L16            | 6       |
+| Formosa_sp._LMG_28520                     | 5       |
+| Spongiibacter_tropicus_DSM_19543          | 4       |
+| gamma_proteobacterium_SCGC_AB-629-P17     | 4       |
+| Geobacter_pickeringii                     | 3       |
+| Polaribacter_sp._MED152                   | 2       |
+| Desulfuromonas_acetoxidans_DSM_684        | 1       |
+| Fluviicola_taffensis_DSM_16823            | 1       |
+| Porticoccus_hydrocarbonoclasticus_MCTG13d | 1       |
+| Shewanella_amazonensis_SB2B               | 1       |
+| Bacillus_thuringiensis_BMB171             | 0       |
+| Magnetococcus_marinus_MC-1                | 0       |
+| Syntrophus_aciditrophicus                 | 0       |
+                                                                                                                                               
 ### Largest contig
 
 ![Largest contigs genome SRR4342129](https://github.com/kathiwaury/GenomeAnalysis4/blob/master/Results/metaquast/metaquast_SRR4342129/PDF/largest_contig_29.png)
