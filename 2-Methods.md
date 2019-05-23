@@ -6,7 +6,7 @@
 * Quality check of assembly and bins ✓
 * Functional annotation ✓
 * Basic phylogenetic placement of bins (Taxonomic ID)
-* Analyses of activity (expression level) of different bins
+* Analyses of activity (expression level) of different bins ✓
 
 **Extra analyses:**
 * Abundance of different organisms/ bins
