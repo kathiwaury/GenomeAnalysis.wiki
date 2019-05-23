@@ -91,3 +91,5 @@
 
 ## 23/05/2019
 - edited interpretation for binning
+- edited batch scripts for phylogenic placement (phylophlan_sbatch_SRR4342129.sh)
+- submitted batch script for phylogenic placement (phylophlan_sbatch_SRR4342129.sh) to Uppmax (14:10)
