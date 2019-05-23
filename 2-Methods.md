@@ -249,4 +249,6 @@ Submitted batch job 8826007: 190517_phylophlan_KW_SRR4342129 --> Run time 02:39:
 - Run on: UPPMAX
 - Modules: bioinfo-tools, python, biopyhton, FastTree, muscle, usearch/5.2.32
 
-Submitted batch job 8901113: 190523_phylophlan_KW_SRR4342129 -->
+Submitted batch job 8901113: 190523_phylophlan_KW_SRR4342129 --> Run time 02:54:39, COMPLETED, ExitCode 0
+
+Submitted batch job 8916201: 190523_phylophlan_KW_SRR4342133 --> 
