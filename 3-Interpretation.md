@@ -410,10 +410,62 @@ A comparison to different annotation software is possible if already fully annot
 
 ## RNA Mapping
 - _What percentage of your reads map back to your contigs? Why do you think that is?_
+
+
 - _What potential issues can cause mRNA reads not to map properly to gene in the chromosome? Do you expect this to differ between prokaryotic and eukaryotic projects?_
+
+As the protein biosynthesis processes in eukaryotes are more complex, more issues in RNA mapping are expected for eukaryotic genomes/transcriptomes. In eukaryotes the problem of introns in the genome that are missing in the mature mRNA can prevent correct mapping of the RNA. For both projects sequencing errors in either the DNA or RNA could be an issue.
+
 - _What percentage of reads map to genes?_
+
+| Bin           |  mapped RNA [%]       |
+|---------------|-----------------------|
+| SRR4342129_1  | 282                   |
+| SRR4342129_2  | 644                   |
+| SRR4342129_3  | 228                   |
+| SRR4342129_4  | 378                   |
+| SRR4342129_5  | 2321                  |
+| SRR4342129_6  | 1143                  |
+| SRR4342129_7  | 379                   |
+| SRR4342129_8  | 1003                  |
+| SRR4342129_9  | 429                   |
+| SRR4342129_10 | 231                   |
+| SRR4342129_11 | 1098                  |
+
+</td><td>
+
+| Bin           | mapped RNA [%]        |
+|---------------|-----------------------|
+| SRR4342133_1  | 368                   |
+| SRR4342133_2  | 1274                  |
+| SRR4342133_3  | 824                   |
+| SRR4342133_4  | 108                   |
+| SRR4342133_5  | 1185                  |
+| SRR4342133_6  | 848                   |
+| SRR4342133_7  | 527                   |
+| SRR4342133_8  | 573                   |
+| SRR4342133_9  | 1988                  |
+| SRR4342133_10 | 668                   |
+| SRR4342133_11 | 406                   |
+| SRR4342133_12 | 914                   |
+| SRR4342133_13 | 130                   |
+| SRR4342133_14 | 571                   |
+| SRR4342133_15 | 1623                  |
+| SRR4342133_16 | 320                   |
+| SRR4342133_17 | 881                   |
+| SRR4342133_18 | 325                   |
+| SRR4342133_19 | 2463                  |
+| SRR4342133_20 | 1051                  |
+| SRR4342133_21 | 314                   |
+
+</td></tr> </table>
+
 - _How many reads do not map to genes? What does that mean? How does that relate to the type of sequencing data you are mapping?_
+
+
 - _What do you interpret from your reads coverage differences across the genome?_
+
+
 - _Do you see big differences between replicates?_
 
 ## Phylogenetic placement
