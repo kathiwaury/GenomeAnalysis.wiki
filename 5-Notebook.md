@@ -6,7 +6,7 @@
     - contig coverage = contig abundance?
     - workflow for extra analyses (abundance of organism: mapping of bin to assembly?)
     - contig numbers in bins okay? (very low)
-
+- number of contigs: table instead of plot
 
 ## Problems
 - trimmomatic needs two input files for paired end reads, zip of RNA data contains forward and reverse read combined, trimmomatic not able to read it as two files
