@@ -240,3 +240,10 @@ Submitted batch job 8805809: 190517_phylophlan_KW_SRR4342129 --> Run time 02:41:
 Submitted batch job 8817923: 190517_phylophlan_KW_SRR4342129 --> Run time 02:57:54, FAILED, ExitCode 1
 
 Submitted batch job 8826007: 190517_phylophlan_KW_SRR4342129 --> Run time 02:39:55, FAILED, ExitCode 1
+
+- Date: 23/05/2019
+- Program: Phylophlan
+- Run on: UPPMAX
+- Modules: bioinfo-tools, python, biopyhton, FastTree, muscle, usearch/5.2.32
+
+Submitted batch job 8901113: 190523_phylophlan_KW_SRR4342129 -->
