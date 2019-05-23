@@ -2,7 +2,7 @@
 **Basic analyses:**
 * Reads Quality Control ✓
 * Metagenome assembly + evaluation ✓
-* Binning + evaluation
+* Binning + evaluation ✓
 * Functional annotation
 * Basic phylogenetic placement of bins (Taxonomic ID)
 * Analyses of activity (expression level) of different bins
@@ -396,8 +396,17 @@ A further problem is that eukaryotic genomes contain a huge amount of repetitive
 
 </td></tr> </table>
 
+Prokka compares the genes with large databases containing sequences of known function at the protein level. It uses several databases in a hierarchical manner. If no match is found in any of these steps, the gene (and it's corresponding amino acid sequence) are declared a "hypothetical protein"<sup>16</sup>.
+
+To find the corresponding protein for these genes, one could run other annotation software that uses a different workflow and might be able to match it. Also, Prokka allows the provision of a set of annotated genes by th user. If such a specific dataset exist, it could be used to optimize the annotation. 
+
 - _How can you evaluate the quality of the obtained functional annotation?_
+
+Comparison with other annotation software might be a good way to evaluate the quality of the annotation. In general the number of hypothetical genes compared to actually defined proteins can give an estimate of how successful the software was at providing functional annotation.
+
 - _How comparable are the results obtained from two different structural annotation softwares?_
+
+A comparison to different annotation software is possible if already fully annotated reference is available. Measures to compare include matching start and end of CDSs, the number of tRNA and rRNA<sup>16</sup>. Comparing the results for our metagenome bins without matching reference genomes is more difficult based on the number of detected CDSs, RNAs and hypothetical proteins. The problem here is that there is no way to exclude false positives if that occurs. 
 
 ## RNA Mapping
 - _What percentage of your reads map back to your contigs? Why do you think that is?_
@@ -430,3 +439,4 @@ To think about:
 13. Parks et al. CheckM: assessing the quality of microbial genomes recovered from isolates, single cells, and metagenomes (2015). Genome Res. 25:1043-1055. doi: 10.1101/gr.186072.114.
 14. https://github.com/Ecogenomics/CheckM/wiki/Reported-Statistics#qa
 15. Yandel et al. A beginner's guide to eukaryotic genome annotation (2012). Nature Reviews Genetics 13:329–342. https://doi.org/10.1038/nrg3174.
+16. Seemann. Prokka: rapid prokaryotic genome annotation (2014). Bioinformatics 30(14):2068–2069. https://doi.org/10.1093/bioinformatics/btu153.
