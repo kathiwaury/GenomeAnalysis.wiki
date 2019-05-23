@@ -264,6 +264,9 @@ Tetranucleotide frequency shows how often a certain order of four bases appears 
 The number of contigs in the bins is a lot lower than the total number in the assembly.
 
 ## Bining Evaluation
+
+**TABLE** 
+
 - _How does CheckM estimate completeness of your genomes? And the contamination values? Do you think this reflects the actual completeness and contamination of your genomes?_
 
 > Genome completeness is estimated as the number of marker sets present in a genome taking into account that only a portion of a marker set may be identified<sup>13</sup>.
@@ -276,37 +279,109 @@ As mentioned, the contamination is estimated by counting the number of multicopy
 
 - _How precise are the taxonomic ID’s you initially got?_
 
-The precision of the taxonomic ID's is very different between the bins.
+The precision of the taxonomic ID's is very different between the bins. Both binning created root bins which don't have any further classification (i.e. root (UID1)). Some contain the phylum, class and order (e.g. Gammaproteobacteria (UID4274)).
 
 - _Is it useful to have a rough ID of your assembled genome? Why?_
 
-
+In metagenomics even a rough taxonomic ID can already be very informative about the species composition of our sample. It can be compared to expected species and big differences between the samples (high/low DOC) could be identified. Also it is helpful to compare those findings to the actual phylogenetic placement using Phylophlan later on.
 
 ## Metagenome annotation
-To think about:
-- What types of features are detected by the software? Which ones are more reliable
-a priori?
-- How many features of each kind are detected in your contigs? Do you detect the
-same number of features than the authors? How do they differ?
-- Why is more difficult to do the functional annotation in eukaryotic genomes?
-- How many genes are annotated as ‘hypothetical protein’? Why is that so? How
-would you tackle that problem?
-- How can you evaluate the quality of the obtained functional annotation?
-- How comparable are the results obtained from two different structural annotation
-softwares?
+
+- _What types of features are detected by the software? Which ones are more reliable a priori? How many features of each kind are detected in your bins?_
+
+| Bin                                       | Contigs | Bases    | CDS  | tmRNA | tRNA | rRNA | repeat_region |
+|-------------------------------------------|---------|----------|------|-------|------|------|---------------|
+| SRR4342129_1                              | 210     | 970298   | 920  | 1     | 15   |      |               |
+| SRR4342129_2                              | 57      | 1490072  | 1268 |       | 43   | 1    | 1             |
+| SRR4342129_3                              | 156     | 519134   | 503  |       | 1    |      |               |
+| SRR4342129_4                              | 203     | 830122   | 864  | 1     | 6    |      |               |
+| SRR4342129_5                              | 1253    | 5604008  | 6043 | 3     | 128  | 3    |               |
+| SRR4342129_6                              | 318     | 1864087  | 2188 |       | 37   | 3    |               |
+| SRR4342129_7                              | 241     | 1281674  | 1244 |       | 25   | 2    |               |
+| SRR4342129_8                              | 367     | 2077637  | 1838 |       | 46   | 1    |               |
+| SRR4342129_9                              | 220     | 993108   | 1065 | 1     | 11   |      |               |
+| SRR4342129_10                             | 170     | 623602   | 621  |       | 9    |      |               |
+| SRR4342129_11                             | 487     | 2259522  | 1995 | 1     | 31   | 2    |               |
+
+| Bin           | Contigs | Bases    | CDS  | tmRNA | tRNA | rRNA | repeat_region | 
+|---------------|---------|----------|------|-------|------|------|---------------|
+| SRR4342133_1  | 217     | 825456   | 825  |       |      |      |               |
+| SRR4342133_2  | 307     | 3540619  | 2780 | 1     | 46   | 2    |               |
+| SRR4342133_3  | 57      | 2486698  | 2432 | 1     | 37   | 1    | 1             |
+| SRR4342133_4  | 69      | 224679   | 252  |       | 5    |      |               |
+| SRR4342133_5  | 553     | 3764003  | 3679 | 1     | 52   |      |               |
+| SRR4342133_6  | 333     | 1975951  | 1807 |       | 25   |      |               |
+| SRR4342133_7  | 221     | 1157216  | 995  |       | 26   | 1    |               |
+| SRR4342133_8  | 55      | 1690097  | 1504 | 1     | 39   | 2    |               |
+| SRR4342133_9  | 624     | 3036845  | 3531 |       | 46   | 2    |               |
+| SRR4342133_10 | 249     | 1708421  | 1593 | 1     | 33   | 1    |               |
+| SRR4342133_11 | 281     | 1011544  | 960  |       | 9    |      |               |
+| SRR4342133_12 | 343     | 2568022  | 2344 | 1     | 31   |      | 1             |
+| SRR4342133_13 | 70      | 234538   | 231  |       | 8    |      |               |
+| SRR4342133_14 | 54      | 1322133  | 1105 |       | 38   | 2    | 1             |
+| SRR4342133_15 | 609     | 3265615  | 2870 | 1     | 31   | 1    |               |
+| SRR4342133_16 | 205     | 832233   | 825  |       | 9    |      |               |
+| SRR4342133_17 | 314     | 2102365  | 2036 |       | 44   |      |               |
+| SRR4342133_18 | 236     | 944092   | 873  |       | 7    |      |               |
+| SRR4342133_19 | 1289    | 5949541  | 6291 | 2     | 142  | 3    |               |
+| SRR4342133_20 | 541     | 2264176  | 2353 |       | 32   | 1    |               |
+| SRR4342133_21 | 187     | 1202405  | 1113 | 1     | 20   |      |               |
+
+- _Why is more difficult to do the functional annotation in eukaryotic genomes?_
+
+Eukaryotic protein biosynthesis is a lot more complicated than the procaryotic process. The eukaryotic mRNA is spliced after transcription and for most proteins several alternative splice patterns are possible. That means that the protein can't be predicted from the genome as easily as it contains introns that may or may not be spliced out before translation<sup>15</sup>.
+
+A further problem is that eukaryotic genomes contain a huge amount of repetitive sequences. That makes repeat identification an important and complicated step necessary for a successful annotation.
+
+- _How many genes are annotated as ‘hypothetical protein’? Why is that so? How would you tackle that problem?_
+
+| Bin           | Hypothetical proteins |
+|---------------|-----------------------|
+| SRR4342129_1  | 282                   |
+| SRR4342129_2  | 644                   |
+| SRR4342129_3  | 228                   |
+| SRR4342129_4  | 378                   |
+| SRR4342129_5  | 2321                  |
+| SRR4342129_6  | 1143                  |
+| SRR4342129_7  | 379                   |
+| SRR4342129_8  | 1003                  |
+| SRR4342129_9  | 429                   |
+| SRR4342129_10 | 231                   |
+| SRR4342129_11 | 1098                  |
+
+ Bin           | Contigs |
+|---------------|---------|
+| SRR4342133_1  | 368     |
+| SRR4342133_2  | 1274    |
+| SRR4342133_3  | 824     |
+| SRR4342133_4  | 108     |
+| SRR4342133_5  | 1185    |
+| SRR4342133_6  | 848     |
+| SRR4342133_7  | 527     |
+| SRR4342133_8  | 573     |
+| SRR4342133_9  | 1988    |
+| SRR4342133_10 | 668     |
+| SRR4342133_11 | 406     |
+| SRR4342133_12 | 914     |
+| SRR4342133_13 | 130     |
+| SRR4342133_14 | 571     |
+| SRR4342133_15 | 1623    |
+| SRR4342133_16 | 320     |
+| SRR4342133_17 | 881     |
+| SRR4342133_18 | 325     |
+| SRR4342133_19 | 2463    |
+| SRR4342133_20 | 1051    |
+| SRR4342133_21 | 314     |
+- _How can you evaluate the quality of the obtained functional annotation?_
+- _How comparable are the results obtained from two different structural annotation softwares?_
 
 ## RNA Mapping
-To think about:
-- What percentage of your reads map back to your contigs? Why do you think that
-is?
-- What potential issues can cause mRNA reads not to map properly to gene in the
-chromosome? Do you expect this to differ between prokaryotic and eukaryotic
-projects?
-- What percentage of reads map to genes?
-- How many reads do not map to genes? What does that mean? How does that
-relate to the type of sequencing data you are mapping?
-- What do you interpret from your reads coverage differences across the genome?
-- Do you see big differences between replicates?
+- _What percentage of your reads map back to your contigs? Why do you think that is?_
+- _What potential issues can cause mRNA reads not to map properly to gene in the chromosome? Do you expect this to differ between prokaryotic and eukaryotic projects?_
+- _What percentage of reads map to genes?_
+- _How many reads do not map to genes? What does that mean? How does that relate to the type of sequencing data you are mapping?_
+- _What do you interpret from your reads coverage differences across the genome?_
+- _Do you see big differences between replicates?_
 
 ## Phylogenetic placement
 To think about:
@@ -330,3 +405,4 @@ To think about:
 12. Mrázek. Phylogenetic Signals in DNA Composition: Limitations and Prospects (2009). Molecular Biology and Evolution. 26(5):1163–1169. https://doi.org/10.1093/molbev/msp032.
 13. Parks et al. CheckM: assessing the quality of microbial genomes recovered from isolates, single cells, and metagenomes (2015). Genome Res. 25:1043-1055. doi: 10.1101/gr.186072.114.
 14. https://github.com/Ecogenomics/CheckM/wiki/Reported-Statistics#qa
+15. Yandel et al. A beginner's guide to eukaryotic genome annotation (2012). Nature Reviews Genetics 13:329–342. https://doi.org/10.1038/nrg3174.
