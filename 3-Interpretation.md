@@ -129,6 +129,10 @@ For our de novo genome assembly the N50 is probably the best measure of quality.
 
 ### Number of contigs
 
+<table>
+<tr><th>Table 1 Heading 1 </th><th>Table 1 Heading 2</th></tr>
+<tr><td>
+
 Number of contigs mapped to reference genomes (SRR4342129):
 
 | Organism                                          | Contigs |
@@ -154,7 +158,7 @@ Number of contigs mapped to reference genomes (SRR4342129):
 | Shewanella_woodyi_ATCC_51908                      | 0       |
 | Blastopirellula_marina                            | 0       |
 
-
+</td><td>
 
 Number of contigs mapped to genome (SRR4342133):
 
@@ -182,12 +186,15 @@ Number of contigs mapped to genome (SRR4342133):
 | Bacillus_thuringiensis_BMB171             | 0       |
 | Magnetococcus_marinus_MC-1                | 0       |
 | Syntrophus_aciditrophicus                 | 0       |
+
+</td></tr> </table>
                                                                                                                                                
 ### Largest contig
 
 ![Largest contigs genome SRR4342129](https://github.com/kathiwaury/GenomeAnalysis4/blob/master/Results/metaquast/metaquast_SRR4342129/PDF/largest_contig_29.png)
 
 ![Largest contigs genome SRR4342133](https://github.com/kathiwaury/GenomeAnalysis4/blob/master/Results/metaquast/metaquast_SRR4342133/PDF/largest_contig_33.png)
+
 
 ### Total alignment
 
@@ -214,6 +221,10 @@ Tetranucleotide frequency shows how often a certain order of four bases appears 
 
 - _Check how many contigs you have in your metagenome assembly. And look at how many contigs are in your bins._
 
+<table>
+<tr><th>Table 1 Heading 1 </th><th>Table 1 Heading 2</th></tr>
+<tr><td>
+
 | Bin           | Contigs |
 |---------------|---------|
 | SRR4342129_1  | 210     |
@@ -228,6 +239,8 @@ Tetranucleotide frequency shows how often a certain order of four bases appears 
 | SRR4342129_10 | 170     |
 | SRR4342129_11 | 487     |
 | total         | 3682    |
+
+</td><td>
 
 | Bin           | Contigs |
 |---------------|---------|
@@ -253,6 +266,8 @@ Tetranucleotide frequency shows how often a certain order of four bases appears 
 | SRR4342133_20 | 541     |
 | SRR4342133_21 | 187     |
 | total         | 6814    |
+
+</td></tr> </table>
 
 | Sample     | Contigs (Megahit) | Contigs (Metabat) | Bins (Metabat) |
 |------------|-------------------|-------------------|----------------|
@@ -335,6 +350,10 @@ A further problem is that eukaryotic genomes contain a huge amount of repetitive
 
 - _How many genes are annotated as ‘hypothetical protein’? Why is that so? How would you tackle that problem?_
 
+<table>
+<tr><th>Table 1 Heading 1 </th><th>Table 1 Heading 2</th></tr>
+<tr><td>
+
 | Bin           | Hypothetical proteins |
 |---------------|-----------------------|
 | SRR4342129_1  | 282                   |
@@ -349,29 +368,34 @@ A further problem is that eukaryotic genomes contain a huge amount of repetitive
 | SRR4342129_10 | 231                   |
 | SRR4342129_11 | 1098                  |
 
- Bin           | Contigs |
-|---------------|---------|
-| SRR4342133_1  | 368     |
-| SRR4342133_2  | 1274    |
-| SRR4342133_3  | 824     |
-| SRR4342133_4  | 108     |
-| SRR4342133_5  | 1185    |
-| SRR4342133_6  | 848     |
-| SRR4342133_7  | 527     |
-| SRR4342133_8  | 573     |
-| SRR4342133_9  | 1988    |
-| SRR4342133_10 | 668     |
-| SRR4342133_11 | 406     |
-| SRR4342133_12 | 914     |
-| SRR4342133_13 | 130     |
-| SRR4342133_14 | 571     |
-| SRR4342133_15 | 1623    |
-| SRR4342133_16 | 320     |
-| SRR4342133_17 | 881     |
-| SRR4342133_18 | 325     |
-| SRR4342133_19 | 2463    |
-| SRR4342133_20 | 1051    |
-| SRR4342133_21 | 314     |
+</td><td>
+
+| Bin           | Hypothetical proteins |
+|---------------|-----------------------|
+| SRR4342133_1  | 368                   |
+| SRR4342133_2  | 1274                  |
+| SRR4342133_3  | 824                   |
+| SRR4342133_4  | 108                   |
+| SRR4342133_5  | 1185                  |
+| SRR4342133_6  | 848                   |
+| SRR4342133_7  | 527                   |
+| SRR4342133_8  | 573                   |
+| SRR4342133_9  | 1988                  |
+| SRR4342133_10 | 668                   |
+| SRR4342133_11 | 406                   |
+| SRR4342133_12 | 914                   |
+| SRR4342133_13 | 130                   |
+| SRR4342133_14 | 571                   |
+| SRR4342133_15 | 1623                  |
+| SRR4342133_16 | 320                   |
+| SRR4342133_17 | 881                   |
+| SRR4342133_18 | 325                   |
+| SRR4342133_19 | 2463                  |
+| SRR4342133_20 | 1051                  |
+| SRR4342133_21 | 314                   |
+
+</td></tr> </table>
+
 - _How can you evaluate the quality of the obtained functional annotation?_
 - _How comparable are the results obtained from two different structural annotation softwares?_
 
