@@ -163,6 +163,9 @@ Submitted batch job 8636359: 190427_prokka_KW_SRR4342133 --> Run time 03:15:17, 
 
 **Submitted batch job 8670594: 190502_prokka_KW_SRR4342133**  --> Run time 00:48:59, COMPLETED, ExitCode 0
 
+counting of hypothetical proteins:
+`grep -c "hypothetical protein" prokka_SRR4342129_bin-4/annotation_SRR4342129_bin-4.faa`
+
 ## RNA Mapping
 - Date: 12/05/2019
 - Program: BWA
