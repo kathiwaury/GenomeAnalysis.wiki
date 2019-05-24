@@ -251,4 +251,4 @@ Submitted batch job 8826007: 190517_phylophlan_KW_SRR4342129 --> Run time 02:39:
 
 Submitted batch job 8901113: 190523_phylophlan_KW_SRR4342129 --> Run time 02:54:39, COMPLETED, ExitCode 0
 
-Submitted batch job 8916201: 190523_phylophlan_KW_SRR4342133 --> 
+Submitted batch job 8916201: 190523_phylophlan_KW_SRR4342133 --> Run time 02:27:45, COMPLETED, ExitCode 0
