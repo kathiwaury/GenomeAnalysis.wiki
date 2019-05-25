@@ -97,9 +97,11 @@
 
 ## 24/05/2019
 - visulaized trees on iTOL
-- edited interpretation for phylogenetic placement
+- added interpretation for phylogenetic placement
 
 ## 25/05/2019
 - edited interpretation for phylogenetic placement
 - created/edited batch script for DNA mapping (bwa_DNA_mapping_sbatch_SRR4342129.sh, bwa_DNA_mapping_sbatch_SRR4342133.sh)
 - submitted batch script for DNA mapping (bwa_DNA_mapping_sbatch_SRR4342129.sh) to Uppmax (18:10), retry (21:35)
+
+## 26/05/2019
