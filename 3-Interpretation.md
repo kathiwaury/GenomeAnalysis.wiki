@@ -473,10 +473,56 @@ As the protein biosynthesis processes in eukaryotes are more complex, more issue
 - _Do you see big differences between replicates?_
 
 ## Phylogenetic placement
-To think about:
-- How precise are the taxonomic ID’s you got?
+
+Tree of life used for Phylophlan phylogenetiv placement
+![Tree SRR4342129](https://github.com/kathiwaury/GenomeAnalysis4/blob/master/Results/phylophlan/A0nSAWaUvljnTYwd5pQpUA.png)
+
+- _How precise are the taxonomic ID’s you got?_
+
+Phylophlan coul not be ran with the -t command (for taxonomic analysis) but instead the closest taxonomic IDs can be displayed after inserting the bins into the tree of life (see above). 
+
+| Bin                                          | closest taxonomic ID | Organism                              | Lineage prodiction in CheckM | Match |
+|----------------------------------------------|----------------------|---------------------------------------|------------------------------|-------|
+| SRR4342129_1                                 | 640427112            | Dichelobacter nodosus VCS1703A        | Proteobacteria               | ✓     |
+| SRR4342129_2                                 | 641522631            | Halobacterium salinarum R1            | Euryarchaeota                | ✓     |
+| SRR4342129_3                                 | 637000030            | Bdellovibrio bacteriovorus            | Bacteria                     | ✓     |
+| SRR4342129_4                                 | 639633001            | Acidothermus cellulolyticus 11B       | Actinomycetales              | ✓     |
+| SRR4342129_5                                 | 641228499            | Nitrosopumilus maritimus SCM1         | root                         | ✓     |
+| SRR4342129_6                                 | 641228499            | Nitrosopumilus maritimus SCM1         | Archaea                      | ✓     |
+| SRR4342129_7                                 | 644736322            | Acidimicrobium ferrooxidans DSM 10331 | Bacteria                     | ✓     |
+| SRR4342129_8                                 | 641522631            | Halobacterium salinarum R1            | Archaea                      | ✓     |
+| SRR4342129_9                                 | 639633001            | Acidothermus cellulolyticus 11B       | Actinomycetales              | ✓     |
+| SRR4342129_10                                | 644736322            | Acidimicrobium ferrooxidans DSM 10331 | Bacteria                     | ✓     |
+| SRR4342129_11                                | 638341020            | Blastopirellula marina DSM 3645       | Bacteria                     | ✓     |
+
+| Bin           | closest taxonomic ID  |
+|---------------|-----------------------|
+| SRR4342133_1  | 368                   |
+| SRR4342133_2  | 1274                  |
+| SRR4342133_3  | 824                   |
+| SRR4342133_4  | 108                   |
+| SRR4342133_5  | 1185                  |
+| SRR4342133_6  | 848                   |
+| SRR4342133_7  | 527                   |
+| SRR4342133_8  | 573                   |
+| SRR4342133_9  | 1988                  |
+| SRR4342133_10 | 668                   |
+| SRR4342133_11 | 406                   |
+| SRR4342133_12 | 914                   |
+| SRR4342133_13 | 130                   |
+| SRR4342133_14 | 571                   |
+| SRR4342133_15 | 1623                  |
+| SRR4342133_16 | 320                   |
+| SRR4342133_17 | 881                   |
+| SRR4342133_18 | 325                   |
+| SRR4342133_19 | 2463                  |
+| SRR4342133_20 | 1051                  |
+| SRR4342133_21 | 314                   |
+
+
 - How could you improve them?
 - What are the implications of erroneous IDs to the analyses?
+
 
 
 ## References
