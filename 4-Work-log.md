@@ -91,6 +91,15 @@
 
 ## 23/05/2019
 - edited interpretation for binning
-- edited batch scripts for phylogenic placement (phylophlan_sbatch_SRR4342129.sh, phylophlan_sbatch_SRR4342133.sh)
-- submitted batch script for phylogenic placement (phylophlan_sbatch_SRR4342129.sh) to Uppmax (14:10)
-- submitted batch script for phylogenic placement (phylophlan_sbatch_SRR4342133.sh) to Uppmax (22:20)
+- edited batch scripts for phylogenetic placement (phylophlan_sbatch_SRR4342129.sh, phylophlan_sbatch_SRR4342133.sh)
+- submitted batch script for phylogenetic placement (phylophlan_sbatch_SRR4342129.sh) to Uppmax (14:10)
+- submitted batch script for phylogenetic placement (phylophlan_sbatch_SRR4342133.sh) to Uppmax (22:20)
+
+## 24/05/2019
+- visulaized trees on iTOL
+- edited interpretation for phylogenetic placement
+
+## 25/05/2019
+- edited interpretation for phylogenetic placement
+- created/edited batch script for DNA mapping (bwa_DNA_mapping_sbatch_SRR4342129.sh, bwa_DNA_mapping_sbatch_SRR4342133.sh)
+- submitted batch script for DNA mapping (bwa_DNA_mapping_sbatch_SRR4342129.sh) to Uppmax (18:10), retry (21:35)
