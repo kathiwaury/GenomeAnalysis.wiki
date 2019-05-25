@@ -261,3 +261,5 @@ Submitted batch job 8826007: 190517_phylophlan_KW_SRR4342129 --> Run time 02:39:
 - Modules: bioinfo-tools, bwa
 
 Submitted batch job 8941772: 190525_bwa_DNA_KW_SRR4342129 -->
+
+Submitted batch job 8942305: 190525_bwa_DNA_KW_SRR4342129 -->
