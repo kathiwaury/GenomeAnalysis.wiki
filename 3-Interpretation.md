@@ -411,6 +411,7 @@ A comparison to different annotation software is possible if already fully annot
 ## RNA Mapping
 - _What percentage of your reads map back to your contigs? Why do you think that is?_
 
+only used trimmed paired RNA
 
 - _What potential issues can cause mRNA reads not to map properly to gene in the chromosome? Do you expect this to differ between prokaryotic and eukaryotic projects?_
 
@@ -472,14 +473,16 @@ As the protein biosynthesis processes in eukaryotes are more complex, more issue
 
 - _Do you see big differences between replicates?_
 
+### Conclusion
+
 ## Phylogenetic placement
 
-Tree of life used for Phylophlan phylogenetiv placement
+Tree of life used for Phylophlan phylogenetic placement
 ![Tree SRR4342129](https://github.com/kathiwaury/GenomeAnalysis4/blob/master/Results/phylophlan/A0nSAWaUvljnTYwd5pQpUA.png)
 
 - _How precise are the taxonomic ID’s you got?_
 
-Phylophlan coul not be ran with the -t command (for taxonomic analysis) but instead the closest taxonomic IDs can be displayed after inserting the bins into the tree of life (see above). 
+Phylophlan could not be ran with the -t command (for taxonomic analysis) but instead the closest taxonomic IDs can be displayed after inserting the bins into the tree of life (see above). 
 
 | Bin                                          | closest taxonomic ID | Organism                              | Lineage prodiction in CheckM | Match |
 |----------------------------------------------|----------------------|---------------------------------------|------------------------------|-------|
@@ -495,35 +498,40 @@ Phylophlan coul not be ran with the -t command (for taxonomic analysis) but inst
 | SRR4342129_10                                | 644736322            | Acidimicrobium ferrooxidans DSM 10331 | Bacteria                     | ✓     |
 | SRR4342129_11                                | 638341020            | Blastopirellula marina DSM 3645       | Bacteria                     | ✓     |
 
-| Bin           | closest taxonomic ID  |
-|---------------|-----------------------|
-| SRR4342133_1  | 368                   |
-| SRR4342133_2  | 1274                  |
-| SRR4342133_3  | 824                   |
-| SRR4342133_4  | 108                   |
-| SRR4342133_5  | 1185                  |
-| SRR4342133_6  | 848                   |
-| SRR4342133_7  | 527                   |
-| SRR4342133_8  | 573                   |
-| SRR4342133_9  | 1988                  |
-| SRR4342133_10 | 668                   |
-| SRR4342133_11 | 406                   |
-| SRR4342133_12 | 914                   |
-| SRR4342133_13 | 130                   |
-| SRR4342133_14 | 571                   |
-| SRR4342133_15 | 1623                  |
-| SRR4342133_16 | 320                   |
-| SRR4342133_17 | 881                   |
-| SRR4342133_18 | 325                   |
-| SRR4342133_19 | 2463                  |
-| SRR4342133_20 | 1051                  |
-| SRR4342133_21 | 314                   |
+| Bin           | closest taxonomic ID | Organism                                         | Lineage prodiction in CheckM | Match |
+|---------------|----------------------|--------------------------------------------------|------------------------------|-------|
+| SRR4342133_1  | 647533188            | Nitrosococcus oceani AFC27                       | root                         | ✓     |
+| SRR4342133_2  | 638341020            | Blastopirellula marina DSM 3645                  | Bacteria                     | ✓     |
+| SRR4342133_3  | 641736192            | Candidatus Endoriftia persephone                 | Gammaproteobacteria          | ✓     |
+| SRR4342133_4  | 646311917            | Conexibacter woesei                              | Actinobacteria               | ✓     |
+| SRR4342133_5  | 647533188            | Nitrosococcus oceani AFC27                       | Bacteria                     | ✓     |
+| SRR4342133_6  | 642555123            | Chloroherpeton thalassium ATCC 35110             | Bacteria                     | ✓     |
+| SRR4342133_7  | 637000187            | Natronomonas pharaonis Gabara DSM 2160           | Euryarchaeota                | ✓     |
+| SRR4342133_8  | 642555123            | Chloroherpeton thalassium ATCC 35110             | Bacteria                     | ✓     |
+| SRR4342133_9  | 641228499            | Nitrosopumilus maritimus SCM1                    | Archaea                      | ✓     |
+| SRR4342133_10 | 642555123            | Chloroherpeton thalassium ATCC 35110             | Bacteria                     | ✓     |
+| SRR4342133_11 | 649633030            | Nitrospira defluvii                              | Bacteria                     | ✓     |
+| SRR4342133_12 | 649633030            | Nitrospira defluvii                              | Bacteria                     | ✓     |
+| SRR4342133_13 | 637000187            | Natronomonas pharaonis Gabara DSM 2160           | root                         | ✓     |
+| SRR4342133_14 | 637000187            | Natronomonas pharaonis Gabara DSM 2160           | Euryarchaeota                | ✓     |
+| SRR4342133_15 | 638341020            | Blastopirellula marina DSM 3645                  | Bacteria                     | ✓     |
+| SRR4342133_16 | 639857036            | Marine gamma proteobacterium                     | root                         | ✓     |
+| SRR4342133_17 | 646564557            | Nocardiopsis dassonvillei dassonvillei           | root                         | ✓     |
+| SRR4342133_18 | 649633030            | Nitrospira defluvii                              | root                         | ✓     |
+| SRR4342133_19 | 645951819            | Cardiobacterium hominis ATCC 15826               | root                         | ✓     |
+| SRR4342133_20 | 646564557            | Nocardiopsis dassonvillei dassonvillei           | Actinomycetales              | ✓     |
+| SRR4342133_21 | 645951819            | Cardiobacterium hominis ATCC 15826               | Gammaproteobacteria          | ✓     |
 
 
-- How could you improve them?
-- What are the implications of erroneous IDs to the analyses?
+- _How could you improve them?_
 
+Several databases exist that are especially used for the assignment of taxonomic IDs. A percentage of assigned IDs will be faulty and disagree with each other. Using several databases for the same dataset could be used to get a consensus on taxonomic IDs and therefore make the result more trustworthy<sup>17</sup>.
 
+- _What are the implications of erroneous IDs to the analyses?_
+
+The assignment to a wrong taxt during phylogenetic placement could increase or decrease the predicted abundance of a species in further analysis of the DNA samples making assumptions of the composition of microbes possible wrong. This could then lead to wrong conclusion. As an example for this paper, it could mean that microbes are "found" in the dead zone which would not actually be able to survive there.
+
+### Conclusion
 
 ## References
 1. http://emea.support.illumina.com/bulletins/2016/04/fastq-files-explained.html
@@ -542,3 +550,4 @@ Phylophlan coul not be ran with the -t command (for taxonomic analysis) but inst
 14. https://github.com/Ecogenomics/CheckM/wiki/Reported-Statistics#qa
 15. Yandel et al. A beginner's guide to eukaryotic genome annotation (2012). Nature Reviews Genetics 13:329–342. https://doi.org/10.1038/nrg3174.
 16. Seemann. Prokka: rapid prokaryotic genome annotation (2014). Bioinformatics 30(14):2068–2069. https://doi.org/10.1093/bioinformatics/btu153.
+17. Edgar. Taxonomy annotation and guide tree errors in 16S rRNA databases (2018). PeerJ 6:e5030. doi:10.7717/peerj.5030.
