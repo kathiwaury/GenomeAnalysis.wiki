@@ -105,3 +105,4 @@
 - submitted batch script for DNA mapping (bwa_DNA_mapping_sbatch_SRR4342129.sh) to Uppmax (18:10), retry (21:35)
 
 ## 26/05/2019
+- submitted batch script for DNA mapping (bwa_DNA_mapping_sbatch_SRR4342133.sh) to Uppmax (8:50)
