@@ -267,3 +267,7 @@ Submitted batch job 8942305: 190525_bwa_DNA_KW_SRR4342129 --> Run time 04:14:10,
 Submitted batch job 8943164: 190525_bwa_DNA_KW_SRR4342133 -->
 
 Submitted batch job 8944290: 190525_bwa_DNA_KW_SRR4342133 -->
+
+## Analysis of expression data
+
+Submitted batch job 8944808:
