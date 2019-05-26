@@ -255,11 +255,13 @@ Submitted batch job 8826007: 190517_phylophlan_KW_SRR4342129 --> Run time 02:39:
 
 ## DNA Mapping
 
-- Date: 25/05/2019
+- Date: 25/05/2019, 26/05/2019
 - Program: BWA
 - Run on: UPPMAX
 - Modules: bioinfo-tools, bwa
 
-Submitted batch job 8941772: 190525_bwa_DNA_KW_SRR4342129 -->
+Submitted batch job 8941772: 190525_bwa_DNA_KW_SRR4342129 --> Run time 00:55:36, FAILED, ExitCode 1
 
-Submitted batch job 8942305: 190525_bwa_DNA_KW_SRR4342129 -->
+Submitted batch job 8942305: 190525_bwa_DNA_KW_SRR4342129 --> Run time 04:14:10, COMPLETED, ExitCode 0
+
+Submitted batch job 8943164: 190525_bwa_DNA_KW_SRR4342133 -->
