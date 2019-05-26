@@ -106,3 +106,8 @@
 
 ## 26/05/2019
 - submitted batch script for DNA mapping (bwa_DNA_mapping_sbatch_SRR4342133.sh) to Uppmax (8:50)
+- created batch scripts for sorted BAM file creation (sam_to_bam_sorted.sh)
+- submitted batch script for sorted BAM file creation (sam_to_bam_sorted.sh) to Uppmax (23:50)
+- created batch scripts for expression analysis (htseq_sbatch_SRR4342133.sh, htseq_sbatch_SRR4342133.sh)
+
+## 27/05/2019
