@@ -265,3 +265,5 @@ Submitted batch job 8941772: 190525_bwa_DNA_KW_SRR4342129 --> Run time 00:55:36,
 Submitted batch job 8942305: 190525_bwa_DNA_KW_SRR4342129 --> Run time 04:14:10, COMPLETED, ExitCode 0
 
 Submitted batch job 8943164: 190525_bwa_DNA_KW_SRR4342133 -->
+
+Submitted batch job 8944290: 190525_bwa_DNA_KW_SRR4342133 -->
