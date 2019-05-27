@@ -293,4 +293,6 @@ Editing of .gff prokka files for HTSeq:
 
 scripts: htseq_sbatch_SRR4342129.sh, htseq_sbatch_SRR4342133.sh
 
-Submitted batch job 8947741: 190527_htseq_KW_SRR4342129 -->
+Submitted batch job 8947741: 190527_htseq_KW_SRR4342129 --> Run time 00:10:18, COMPLETED, ExitCode 0
+
+Submitted batch job 8948386: 190527_htseq_KW_SRR4342133 --> Run time 00:20:41, COMPLETED, ExitCode 0
