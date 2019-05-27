@@ -183,6 +183,8 @@ Submitted batch job 8735478: 190512_bwa_KW_SRR4342129_bin1 --> Run time 00:01:56
 - Run on: UPPMAX
 - Modules: bioinfo-tools, bwa
 
+scripts: bwa_sbatch_SRR4342129_bin2.sh, bwa_sbatch_SRR4342129.sh, bwa_sbatch_SRR4342133.sh
+
 Submitted batch job 8744523: 190513_bwa_KW_SRR4342129_bin2 --> Run time 00:01:26, COMPLETED, ExitCode 0
 
 Submitted batch job 8744639: 190513_bwa_KW_SRR4342129 --> Run time 00:09:00, COMPLETED, ExitCode 0 (wrong code)
@@ -201,7 +203,7 @@ Submitted batch job 8744639: 190513_bwa_KW_SRR4342129 --> Run time 00:09:00, COM
 
 `tar -xzvf default.tar.gz`
 
-scripts: phylophlan_sbatch_SRR4342129.sh
+scripts: phylophlan_sbatch_SRR4342129.sh, phylophlan_sbatch_SRR4342133.sh
 
 Submitted batch job 8747011: 190513_phylophlan_KW_SRR4342129 --> Run time 00:00:13, FAILED, ExitCode 1
 
@@ -260,14 +262,34 @@ Submitted batch job 8826007: 190517_phylophlan_KW_SRR4342129 --> Run time 02:39:
 - Run on: UPPMAX
 - Modules: bioinfo-tools, bwa
 
+scripts: bwa_DNA_mapping_sbatch_SRR4342129.sh, bwa_DNA_mapping_sbatch_SRR4342133.sh
+
 Submitted batch job 8941772: 190525_bwa_DNA_KW_SRR4342129 --> Run time 00:55:36, FAILED, ExitCode 1
 
 Submitted batch job 8942305: 190525_bwa_DNA_KW_SRR4342129 --> Run time 04:14:10, COMPLETED, ExitCode 0
 
-Submitted batch job 8943164: 190525_bwa_DNA_KW_SRR4342133 -->
+Submitted batch job 8943164: 190525_bwa_DNA_KW_SRR4342133 --> Run time 12:00:15, TIMEOUT, ExitCode 0
 
-Submitted batch job 8944290: 190525_bwa_DNA_KW_SRR4342133 -->
+Submitted batch job 8944290: 190525_bwa_DNA_KW_SRR4342133 --> Run time 00:48:57, COMPLETED, ExitCode 0
 
 ## Analysis of expression data
 
-Submitted batch job 8944808:
+- Date: 26/05/2019
+- Program: Samtools
+- Run on: UPPMAX
+- Modules: bioinfo-tools, samtools
+
+scripts: sam_to_bam_sorted.sh
+
+Submitted batch job 8944808: 190526_sam_to_bam_KW --> Run time 00:35:36, COMPLETED, ExitCode 0
+
+Editing of .gff prokka files for HTSeq:
+`sed '/##FASTA/Q' prokka_SRR4342133_bin-1/annotation_SRR4342133_bin-1.gff > prokka_SRR4342133_bin-1/annotation_SRR4342133_bin-1_out.gff`
+
+- Date: 27/05/2019
+- Program: HTSeq
+- Run on: UPPMAX
+- Modules: bioinfo-tools, htseq
+
+scripts: htseq_sbatch_SRR4342129.sh, htseq_sbatch_SRR4342133.sh
+
