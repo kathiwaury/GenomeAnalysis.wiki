@@ -293,3 +293,4 @@ Editing of .gff prokka files for HTSeq:
 
 scripts: htseq_sbatch_SRR4342129.sh, htseq_sbatch_SRR4342133.sh
 
+Submitted batch job 8947741: 190527_htseq_KW_SRR4342129 -->
