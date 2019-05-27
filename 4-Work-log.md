@@ -108,6 +108,8 @@
 - submitted batch script for DNA mapping (bwa_DNA_mapping_sbatch_SRR4342133.sh) to Uppmax (8:50)
 - created batch scripts for sorted BAM file creation (sam_to_bam_sorted.sh)
 - submitted batch script for sorted BAM file creation (sam_to_bam_sorted.sh) to Uppmax (23:50)
-- created batch scripts for expression analysis (htseq_sbatch_SRR4342129.sh, htseq_sbatch_SRR4342133.sh)
 
 ## 27/05/2019
+- edited .gff files from Prokka for use with HTSeq
+- created batch scripts for expression analysis (htseq_sbatch_SRR4342129.sh, htseq_sbatch_SRR4342133.sh)
+- submitted batch script for expression analysis (htseq_sbatch_SRR4342129.sh) to Uppmax (11:25)
