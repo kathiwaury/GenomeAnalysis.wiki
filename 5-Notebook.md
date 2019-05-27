@@ -1,10 +1,14 @@
 ## To Do
 - metadata sheet for DNA
-- for 23/05/19:
-    - contig numbers in bins okay? (very low)
-- use samtools for analysis of BWA results
-- Phylophlan tree using galaxy or else (see link)
-- use .gff from prokka (but remove sequence at the end) and sam files from BWA for HTSeq
+- table with CheckM results
+- use samtools for analysis of BWA results --> table
+- analysis of HTSeq results --> table
+- choose best bin for further detailed analysis
+- presentation 
+    - binning
+    - phylogeny
+    - mapping
+    - expression analysis
 
 ## Problems
 - trimmomatic needs two input files for paired end reads, zip of RNA data contains forward and reverse read combined, trimmomatic not able to read it as two files
