@@ -281,7 +281,43 @@ probably many shorter contigs couldn't be used
 
 ## Bining Evaluation
 
-**TABLE** 
+| Bin           | Lineage prodiction in CheckM | Completeness | Contamination | Strain heterogeneity |
+|---------------|------------------------------|--------------|---------------|----------------------|
+| SRR4342129_1  | Proteobacteria               | 46.05        | 4.27          | 55.56                |
+| SRR4342129_2  | Euryarchaeota                | 82.40        | 0.80          | 100.00               |
+| SRR4342129_3  | Bacteria                     | 15.52        | 0.00          | 0.00                 |
+| SRR4342129_4  | Actinomycetales              | 40.58        | 0.44          | 100.00               |
+| SRR4342129_5  | root                         | 100.00       | 372.97        | 3.62                 |
+| SRR4342129_6  | Archaea                      | 89.48        | 69.49         | 29.69                |
+| SRR4342129_7  | Bacteria                     | 63.16        | 1.76          | 0.00                 |
+| SRR4342129_8  | Archaea                      | 84.58        | 56.21         | 64.84                |
+| SRR4342129_9  | Actinomycetales              | 50.40        | 0.26          | 100.00               |
+| SRR4342129_10 | Bacteria                     | 24.15        | 0.85          | 0.00                 |
+| SRR4342129_11 | Bacteria                     | 61.32        | 2.12          | 28.57                |
+
+| Bin           | Lineage prodiction in CheckM | Completeness | Contamination | Strain heterogeneity |
+|---------------|------------------------------|--------------|---------------|----------------------|
+| SRR4342133_1  | root                         | 5.09         | 0.00          | 0.00                 |
+| SRR4342133_2  | Bacteria                     | 96.48        | 0.00          | 0.00                 |
+| SRR4342133_3  | Gammaproteobacteria          | 96.11        | 1.43          | 0.00                 |
+| SRR4342133_4  | Actinobacteria               | 15.65        | 0.00          | 0.00                 |
+| SRR4342133_5  | Bacteria                     | 94.83        | 78.90         | 76.53                |
+| SRR4342133_6  | Bacteria                     | 72.86        | 0.00          | 0.00                 |
+| SRR4342133_7  | Euryarchaeota                | 56.53        | 3.24          | 66.67                |
+| SRR4342133_8  | Bacteria                     | 90.11        | 0.00          | 0.00                 |
+| SRR4342133_9  | Archaea                      | 90.29        | 99.96         | 31.85                |
+| SRR4342133_10 | Bacteria                     | 81.32        | 0.10          | 100.00               |
+| SRR4342133_11 | Bacteria                     | 37.16        | 0.84          | 100.00               |
+| SRR4342133_12 | Bacteria                     | 82.38        | 1.50          | 33.33                |
+| SRR4342133_13 | root                         | 23.61        | 0.00          | 0.00                 |
+| SRR4342133_14 | Euryarchaeota                | 67.60        | 1.60          | 50.00                |
+| SRR4342133_15 | Bacteria                     | 75.91        | 1.53          | 50.00                |
+| SRR4342133_16 | root                         | 12.50        | 0.00          | 0.00                 |
+| SRR4342133_17 | root                         | 95.37        | 0.00          | 0.00                 |
+| SRR4342133_18 | root                         | 33.14        | 4.17          | 0.00                 |
+| SRR4342133_19 | root                         | 100.00       | 324.24        | 4.27                 |
+| SRR4342133_20 | Actinomycetales              | 70.11        | 21.78         | 7.58                 |
+| SRR4342133_21 | Gammaproteobacteria          | 57.09        | 8.94          | 61.90                |
 
 - _How does CheckM estimate completeness of your genomes? And the contamination values? Do you think this reflects the actual completeness and contamination of your genomes?_
 
@@ -424,45 +460,45 @@ As the protein biosynthesis processes in eukaryotes are more complex, more issue
 <tr><th>Table 1 Heading 1 </th><th>Table 1 Heading 2</th></tr>
 <tr><td>
 
-| Bin           |  mapped RNA [%]       |
-|---------------|-----------------------|
-| SRR4342129_1  | 282                   |
-| SRR4342129_2  | 644                   |
-| SRR4342129_3  | 228                   |
-| SRR4342129_4  | 378                   |
-| SRR4342129_5  | 2321                  |
-| SRR4342129_6  | 1143                  |
-| SRR4342129_7  | 379                   |
-| SRR4342129_8  | 1003                  |
-| SRR4342129_9  | 429                   |
-| SRR4342129_10 | 231                   |
-| SRR4342129_11 | 1098                  |
+| Bin           | Mapped reads        | Percentage |
+|---------------|---------------------|------------|
+| SRR4342129_1  | 6910                | 0.27       |
+| SRR4342129_2  | 5108                | 0.20       |
+| SRR4342129_3  | 3933                | 0.16       |
+| SRR4342129_4  | 4098                | 0.16       |
+| SRR4342129_5  | 127186              | 5.05       |
+| SRR4342129_6  | 118314              | 4.70       |
+| SRR4342129_7  | 41638               | 1.65       |
+| SRR4342129_8  | 10255               | 0.41       |
+| SRR4342129_9  | 1120                | 0.04       |
+| SRR4342129_10 | 0                   | 0          |
+| SRR4342129_11 | 9184                | 0.36       |
 
 </td><td>
 
-| Bin           | mapped RNA [%]        |
-|---------------|-----------------------|
-| SRR4342133_1  | 368                   |
-| SRR4342133_2  | 1274                  |
-| SRR4342133_3  | 824                   |
-| SRR4342133_4  | 108                   |
-| SRR4342133_5  | 1185                  |
-| SRR4342133_6  | 848                   |
-| SRR4342133_7  | 527                   |
-| SRR4342133_8  | 573                   |
-| SRR4342133_9  | 1988                  |
-| SRR4342133_10 | 668                   |
-| SRR4342133_11 | 406                   |
-| SRR4342133_12 | 914                   |
-| SRR4342133_13 | 130                   |
-| SRR4342133_14 | 571                   |
-| SRR4342133_15 | 1623                  |
-| SRR4342133_16 | 320                   |
-| SRR4342133_17 | 881                   |
-| SRR4342133_18 | 325                   |
-| SRR4342133_19 | 2463                  |
-| SRR4342133_20 | 1051                  |
-| SRR4342133_21 | 314                   |
+| Bin           | Mapped reads | Percentage |
+|---------------|--------------|------------|
+| SRR4342133_1  | 447          | 0.02       |
+| SRR4342133_2  | 1059         | 0.05       |
+| SRR4342133_3  | 6104         | 0.26       |
+| SRR4342133_4  | 572          | 0.02       |
+| SRR4342133_5  | 11344        | 0.48       |
+| SRR4342133_6  | 1736         | 0.07       |
+| SRR4342133_7  | 4611         | 0.02       |
+| SRR4342133_8  | 7040         | 0.30       |
+| SRR4342133_9  | 184942       | 7.89       |
+| SRR4342133_10 | 9013         | 0.38       |
+| SRR4342133_11 | 5038         | 0.21       |
+| SRR4342133_12 | 13740        | 0.59       |
+| SRR4342133_13 | 55           | 0          |
+| SRR4342133_14 | 6115         | 0.26       |
+| SRR4342133_15 | 2422         | 0.10       |
+| SRR4342133_16 | 751          | 0.03       |
+| SRR4342133_17 | 4766         | 0.20       |
+| SRR4342133_18 | 2947         | 0.13       |
+| SRR4342133_19 | 96945        | 4.13       |
+| SRR4342133_20 | 3112         | 0.13       |
+| SRR4342133_21 | 30196        | 1.29       |
 
 </td></tr> </table>
 
@@ -552,3 +588,4 @@ The assignment to a wrong taxt during phylogenetic placement could increase or d
 15. Yandel et al. A beginner's guide to eukaryotic genome annotation (2012). Nature Reviews Genetics 13:329–342. https://doi.org/10.1038/nrg3174.
 16. Seemann. Prokka: rapid prokaryotic genome annotation (2014). Bioinformatics 30(14):2068–2069. https://doi.org/10.1093/bioinformatics/btu153.
 17. Edgar. Taxonomy annotation and guide tree errors in 16S rRNA databases (2018). PeerJ 6:e5030. doi:10.7717/peerj.5030.
+
