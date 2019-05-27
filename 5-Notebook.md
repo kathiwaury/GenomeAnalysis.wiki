@@ -1,7 +1,7 @@
 ## To Do
 - [ ] metadata sheet for DNA
-- [ ] table with CheckM results
-- [ ] use samtools for analysis of BWA results --> table
+- [x] table with CheckM results
+- [x] use samtools for analysis of BWA results --> table
 - [ ] analysis of HTSeq results --> table
 - [ ] choose best bin for further detailed analysis
 - [ ] presentation 
