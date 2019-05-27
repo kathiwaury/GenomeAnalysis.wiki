@@ -277,6 +277,7 @@ Tetranucleotide frequency shows how often a certain order of four bases appears 
 - _Do the numbers add up? Is this expected? What does it mean?_
 
 The number of contigs in the bins is a lot lower than the total number in the assembly.
+probably many shorter contigs couldn't be used
 
 ## Bining Evaluation
 
