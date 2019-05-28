@@ -3,12 +3,6 @@
 - [x] table with CheckM results
 - [x] use samtools for analysis of BWA results --> table
 - [ ] analysis of HTSeq results --> table
-- [ ] choose best bin for further detailed analysis
-- [ ] presentation 
-    - [ ] binning
-    - [ ] phylogeny
-    - [ ] mapping
-    - [ ] expression analysis
 
 ## Problems
 - trimmomatic needs two input files for paired end reads, zip of RNA data contains forward and reverse read combined, trimmomatic not able to read it as two files
