@@ -15,6 +15,8 @@
     * [Metagenome annotation](https://github.com/kathiwaury/GenomeAnalysis4/wiki/2-Methods#metagenome-annotation)
     * [RNA Mapping](https://github.com/kathiwaury/GenomeAnalysis4/wiki/2-Methods#rna-mapping)
     * [Phylogenetic Placement](https://github.com/kathiwaury/GenomeAnalysis4/wiki/2-Methods#phylogenetic-placement)
+    * [DNA Mapping](https://github.com/kathiwaury/GenomeAnalysis4/wiki/2-Methods#dna-mapping)
+    * [Analysis of expression data](https://github.com/kathiwaury/GenomeAnalysis4/wiki/2-Methods#analysis-of-expression-data)
 * [Interpretation](https://github.com/kathiwaury/GenomeAnalysis4/wiki/3-Interpretation)  
     * [Overview](https://github.com/kathiwaury/GenomeAnalysis4/wiki/3-Interpretation#overview)
     * [Reads Quality Control](https://github.com/kathiwaury/GenomeAnalysis4/wiki/3-Interpretation#reads-quality-control)
