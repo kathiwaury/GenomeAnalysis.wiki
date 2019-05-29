@@ -4,14 +4,16 @@
 
 _What is the aim of your project? What question(s) do you want to answer with your research?_
 - understand role of uncultivated plankton lineages in "dead zones"
-- evaluate metabolism in absence/in low levels of oxidation
-- phylogeny of found species
+- phylogeny of found species in oxic and hypoxic sample
+- differences in their metabolism
 
 **Type of sample**
 
 - samples collected at six different stations in the Gulf of Mexico (DO concentrations: 4 hypoxic, 2 oxic) 
 - each sample contained 10 liters of sea water
 - samples were filtered, concentrated and DNA/RNA extracted, purified
+
+- for the project samples from two different stations used (DO concentrations: 1 hypoxic, 1 oxic)
 
 **Type of data**
 
@@ -88,14 +90,10 @@ Proposed file organization in Uppmax directory:
 * Data
   * Meta
   * Raw (**no editing**)
+  * Intermediate
 * Code
-* Documents
-  * Manuals
-  * Related papers
+  * Slurm
 * Results
-  * FastQC
-  * megahit
-  * trimmomatic
 * Scratch (can be deleted)
 
 **“Your primary collaborator is yourself six months from now, and your past self doesn’t answer e-mails.”**
