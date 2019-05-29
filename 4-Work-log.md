@@ -112,4 +112,10 @@
 ## 27/05/2019
 - edited .gff files from Prokka for use with HTSeq
 - created batch scripts for expression analysis (htseq_sbatch_SRR4342129.sh, htseq_sbatch_SRR4342133.sh)
-- submitted batch script for expression analysis (htseq_sbatch_SRR4342129.sh) to Uppmax (11:25)
+- submitted batch script for expression analysis (htseq_sbatch_SRR4342129.sh) to Uppmax (11:25), retry (12:35)
+- submitted batch script for expression analysis (htseq_sbatch_SRR4342133.sh) to Uppmax (12:05), retry (12:35)
+
+## 29/05/2019
+- edited interpretation
+
+## 30/05/2019
