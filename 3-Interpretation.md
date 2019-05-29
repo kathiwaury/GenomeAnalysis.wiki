@@ -281,9 +281,9 @@ The number of contigs in the bins is a lot lower than the total number in the as
 
 MetaBat is an effective tool for metagenome binning that outperforms other software regarding the number of bins identified<sup>13</sup>. That not more bins could be produced by the software can maybe be explained by the low length of many contigs in our assembly. A better assembly that used all DNA sequence data would probably also have produced more bins, as the average contig lengths and contig coverage would have been higher.
 
-## Bining Evaluation
+## Binning Evaluation
 
-| Bin           | Lineage prodiction in CheckM | Completeness | Contamination | Strain heterogeneity |
+| Bin           | Lineage prodiction           | Completeness | Contamination | Strain heterogeneity |
 |---------------|------------------------------|--------------|---------------|----------------------|
 | SRR4342129_1  | Proteobacteria               | 46.05        | 4.27          | 55.56                |
 | SRR4342129_2  | Euryarchaeota                | 82.40        | 0.80          | 100.00               |
@@ -297,7 +297,7 @@ MetaBat is an effective tool for metagenome binning that outperforms other softw
 | SRR4342129_10 | Bacteria                     | 24.15        | 0.85          | 0.00                 |
 | SRR4342129_11 | Bacteria                     | 61.32        | 2.12          | 28.57                |
 
-| Bin           | Lineage prodiction in CheckM | Completeness | Contamination | Strain heterogeneity |
+| Bin           | Lineage prodiction           | Completeness | Contamination | Strain heterogeneity |
 |---------------|------------------------------|--------------|---------------|----------------------|
 | SRR4342133_1  | root                         | 5.09         | 0.00          | 0.00                 |
 | SRR4342133_2  | Bacteria                     | 96.48        | 0.00          | 0.00                 |
@@ -327,6 +327,8 @@ MetaBat is an effective tool for metagenome binning that outperforms other softw
 
 > Genome contamination is estimated from the number of multicopy marker genes identified in each marker set<sup>14</sup>.
 
+Only using a limited set of genomes and marker genes to evaluate the bins will probably not give the full picture. Especially keeping in mind that many of the microbes haven't been sequenced before, their comparison with the chosen genomes may not be judged correctly by only using the marker genes.
+
 - _What is the difference between the estimates of “contamination” and “heterogeneity”?_
 
 As mentioned, the contamination is estimated by counting the number of multicopy marker genes where a high number signals high contamination. Heterogeneity is calculated in a more conservative way. Only multicopy marker genes which exceed a set amino acid threshold will be counted towards the heterogeneity value. It is assumed that those marker pairs with very similar sequences come from very closely related organism, maybe even specimens of the same species, just a different population<sup>15</sup>. When judging contamination, one should keep the heterogeneity in mind as it can suggest how phylogenetically diverse the contamination samples are.
@@ -337,7 +339,11 @@ The precision of the taxonomic ID's is very different between the bins. Both bin
 
 - _Is it useful to have a rough ID of your assembled genome? Why?_
 
-In metagenomics even a rough taxonomic ID can already be very informative about the species composition of our sample. It can be compared to expected species and big differences between the samples (high/low DOC) could be identified. Also it is helpful to compare those findings to the actual phylogenetic placement using Phylophlan later on.
+In metagenomics even a rough taxonomic ID can already be very informative about the species composition of our sample. It can be compared to expected species and big differences between the samples (high/low DOC) could be identified. Even if only e.g. the family and not the actual species is predicted, information is gained since properties that apply to the entire family can already be known, e.g. all family members are obligate aerobic. Also it is helpful to compare those findings to the actual phylogenetic placement using Phylophlan later on.
+
+### Conclusion
+
+For SRR4342129 four bins with a completeness of >80% were formed. Out of those Bin 2 seems to be the most promising for further analysis because of the low contamination value. The quality of the bins formed from the SRR4342133 assembly seems to be better overall. Nine bins have a >80% completeness with many having low contamination. A judgement of the lineage prediction is not really possible yet because of the generailty of the phylogenetic placements but also nothing suprising has come up. Given more time a comparison with results from a different metagenome binning tool would have been halpful to see if the bin quality could have been improved.
 
 ## Metagenome annotation
 
@@ -383,14 +389,14 @@ In metagenomics even a rough taxonomic ID can already be very informative about 
 
 - _Why is more difficult to do the functional annotation in eukaryotic genomes?_
 
-Eukaryotic protein biosynthesis is a lot more complicated than the procaryotic process. The eukaryotic mRNA is spliced after transcription and for most proteins several alternative splice patterns are possible. That means that the protein can't be predicted from the genome as easily as it contains introns that may or may not be spliced out before translation<sup>16</sup>.
+Eukaryotic protein biosynthesis is a lot more complicated than the procaryotic process. The eukaryotic mRNA is spliced after transcription and for most proteins several alternative splice patterns are possible. That means that the protein can't be predicted from the genome as easily as it contains introns that may or may not be spliced out before translation.
 
-A further problem is that eukaryotic genomes contain a huge amount of repetitive sequences. That makes repeat identification an important and complicated step necessary for a successful annotation.
+A further problem is that eukaryotic genomes contain a huge amount of repetitive sequences. That makes repeat identification an important and complicated step necessary for a successful annotation<sup>16</sup>.
 
 - _How many genes are annotated as ‘hypothetical protein’? Why is that so? How would you tackle that problem?_
 
 <table>
-<tr><th>Table 1 Heading 1 </th><th>Table 1 Heading 2</th></tr>
+<tr><th>SRR4342129 </th><th>SRR4342133</th></tr>
 <tr><td>
 
 | Bin           | Hypothetical proteins |
@@ -437,7 +443,7 @@ A further problem is that eukaryotic genomes contain a huge amount of repetitive
 
 Prokka compares the genes with large databases containing sequences of known function at the protein level. It uses several databases in a hierarchical manner. If no match is found in any of these steps, the gene (and it's corresponding amino acid sequence) are declared a "hypothetical protein"<sup>17</sup>.
 
-To find the corresponding protein for these genes, one could run other annotation software that uses a different workflow and might be able to match it. Also, Prokka allows the provision of a set of annotated genes by th user. If such a specific dataset exist, it could be used to optimize the annotation. 
+To find the corresponding protein for these genes, one could run other annotation software that uses a different workflow (e.g. ab initio methods instead of database search) and might be able to identify it. Also, Prokka allows the provision of a set of annotated genes by the user. If such a specific dataset exists, it could be used to optimize the annotation. 
 
 - _How can you evaluate the quality of the obtained functional annotation?_
 
