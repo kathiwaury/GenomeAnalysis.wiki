@@ -172,7 +172,7 @@ counting of hypothetical proteins:
 - Run on: UPPMAX
 - Modules: bioinfo-tools, bwa
 
-scripts: bwa_sbatch_SRR4342129_bin1.sh, bwa_sbatch_SRR4342133_bin1.sh
+scripts: bwa_sbatch_SRR4342129_bin1.sh
 
 Submitted batch job 8734755: 190512_bwa_KW_SRR4342129_bin1 --> Run time 00:01:02, COMPLETED, ExitCode 0
 
@@ -199,11 +199,11 @@ Submitted batch job 8744639: 190513_bwa_KW_SRR4342129 --> Run time 00:09:00, COM
 - Run on: UPPMAX
 - Modules: bioinfo-tools, python, biopyhton, FastTree, muscle, usearch/5.2.32
 
+Download of Phylophlan:
 `wget https://bitbucket.org/nsegata/phylophlan/get/default.tar.gz`
-
 `tar -xzvf default.tar.gz`
 
-scripts: phylophlan_sbatch_SRR4342129.sh, phylophlan_sbatch_SRR4342133.sh
+scripts: phylophlan_sbatch_SRR4342129.sh
 
 Submitted batch job 8747011: 190513_phylophlan_KW_SRR4342129 --> Run time 00:00:13, FAILED, ExitCode 1
 
@@ -229,6 +229,8 @@ Submitted batch job 8747740: 190513_phylophlan_KW_SRR4342129 --> Run time 00:00:
 `/phylophlan.py -i -t --nproc 4 metagenome_29`
 (failed)
 
+scripts: phylophlan_sbatch_SRR4342129.sh, phylophlan_sbatch_SRR4342133.sh
+
 Submitted batch job 8796509: 190516_phylophlan_KW_SRR4342129 --> Run time 00:00:11, FAILED, ExitCode 127
 
 Submitted batch job 8796729: 190516_phylophlan_KW_SRR4342129 --> Run time 08:00:12, TIMEOUT, ExitCode 0
@@ -240,6 +242,8 @@ Submitted batch job 8796855: 190516_phylophlan_KW_SRR4342133 --> Run time 08:00:
 - Run on: UPPMAX
 - Modules: bioinfo-tools, python, biopyhton, FastTree, muscle, usearch/5.2.32
 
+scripts: phylophlan_sbatch_SRR4342129.sh
+
 Submitted batch job 8805809: 190517_phylophlan_KW_SRR4342129 --> Run time 02:41:25, FAILED, ExitCode 1
 
 Submitted batch job 8817923: 190517_phylophlan_KW_SRR4342129 --> Run time 02:57:54, FAILED, ExitCode 1
@@ -250,6 +254,8 @@ Submitted batch job 8826007: 190517_phylophlan_KW_SRR4342129 --> Run time 02:39:
 - Program: Phylophlan
 - Run on: UPPMAX
 - Modules: bioinfo-tools, python, biopyhton, FastTree, muscle, usearch/5.2.32
+scripts: phylophlan_sbatch_SRR4342129.sh, phylophlan_sbatch_SRR4342133.sh
+
 
 **Submitted batch job 8901113: 190523_phylophlan_KW_SRR4342129** --> Run time 02:54:39, COMPLETED, ExitCode 0
 
@@ -269,8 +275,10 @@ Submitted batch job 8941772: 190525_bwa_DNA_KW_SRR4342129 --> Run time 00:55:36,
 Submitted batch job 8942305: 190525_bwa_DNA_KW_SRR4342129 --> Run time 04:14:10, COMPLETED, ExitCode 0
 
 Submitted batch job 8943164: 190525_bwa_DNA_KW_SRR4342133 --> Run time 12:00:15, TIMEOUT, ExitCode 0
+(ran until bin 19)
 
 Submitted batch job 8944290: 190525_bwa_DNA_KW_SRR4342133 --> Run time 00:48:57, COMPLETED, ExitCode 0
+(bin 20 + 21)
 
 ## Analysis of expression data
 
