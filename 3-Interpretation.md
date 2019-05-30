@@ -443,29 +443,22 @@ A further problem is that eukaryotic genomes contain a huge amount of repetitive
 
 Prokka compares the genes with large databases containing sequences of known function at the protein level. It uses several databases in a hierarchical manner. If no match is found in any of these steps, the gene (and it's corresponding amino acid sequence) are declared a "hypothetical protein"<sup>17</sup>.
 
-To find the corresponding protein for these genes, one could run other annotation software that uses a different workflow (e.g. ab initio methods instead of database search) and might be able to identify it. Also, Prokka allows the provision of a set of annotated genes by the user. If such a specific dataset exists, it could be used to optimize the annotation. 
+To find the corresponding protein for these genes, one could run other annotation software that uses a different workflow and might be able to identify it. Also, Prokka allows the provision of a set of annotated genes by the user. If such a specific dataset exists, it could be used to optimize the annotation. Another idea would be to blast the hypothetical proteins in databases that Prokka hasn't used.
 
 - _How can you evaluate the quality of the obtained functional annotation?_
 
-Comparison with other annotation software might be a good way to evaluate the quality of the annotation. In general the number of hypothetical genes compared to actually defined proteins can give an estimate of how successful the software was at providing functional annotation.
+Comparison with other annotation software might be a good way to evaluate how much one can trust the aquired annotation. If several results are available for the number of identified proteins or other features and the share of hypothetical proteins, you will have an estimate of how successful the software was at providing functional annotation.
+When working with a database searching annotation tool, one should always be aware of the used e-value for significant results. The lower the e-value, the more one can trust the matched protein.
 
 - _How comparable are the results obtained from two different structural annotation softwares?_
 
-A comparison to different annotation software is possible if already fully annotated reference is available. Measures to compare include matching start and end of CDSs, the number of tRNA and rRNA<sup>17</sup>. Comparing the results for our metagenome bins without matching reference genomes is more difficult based on the number of detected CDSs, RNAs and hypothetical proteins. The problem here is that there is no way to exclude false positives if that occurs. 
+A comparison to different annotation software is possible if already fully annotated reference is available. Measures to compare include matching start and end of CDSs, the number of tRNA and rRNA<sup>17</sup>. Comparing the results for our metagenome bins without matching reference genomes is more difficult based on the number of detected CDSs, RNAs and hypothetical proteins. The problem here is that it is harder to evaluate the different results. 
 
 ## RNA Mapping
 - _What percentage of your reads map back to your contigs? Why do you think that is?_
 
-only used trimmed paired RNA
-
-- _What potential issues can cause mRNA reads not to map properly to gene in the chromosome? Do you expect this to differ between prokaryotic and eukaryotic projects?_
-
-As the protein biosynthesis processes in eukaryotes are more complex, more issues in RNA mapping are expected for eukaryotic genomes/transcriptomes. In eukaryotes the problem of introns in the genome that are missing in the mature mRNA can prevent correct mapping of the RNA. For both projects sequencing errors in either the DNA or RNA could be an issue.
-
-- _What percentage of reads map to genes?_
-
 <table>
-<tr><th>Table 1 Heading 1 </th><th>Table 1 Heading 2</th></tr>
+<tr><th>SRR4342129 </th><th>SRR4342133</th></tr>
 <tr><td>
 
 | Bin           | Mapped reads        | Percentage |
@@ -509,6 +502,16 @@ As the protein biosynthesis processes in eukaryotes are more complex, more issue
 | SRR4342133_21 | 30196        | 1.29       |
 
 </td></tr> </table>
+
+only used trimmed paired RNA
+
+- _What potential issues can cause mRNA reads not to map properly to gene in the chromosome? Do you expect this to differ between prokaryotic and eukaryotic projects?_
+
+As the protein biosynthesis processes in eukaryotes are more complex, more issues in RNA mapping are expected for eukaryotic genomes/transcriptomes. In eukaryotes the problem of introns in the genome that are missing in the mature mRNA can prevent correct mapping of the RNA. For both projects sequencing errors in either the DNA or RNA could be an issue.
+
+- _What percentage of reads map to genes?_
+
+
 
 - _How many reads do not map to genes? What does that mean? How does that relate to the type of sequencing data you are mapping?_
 
@@ -570,7 +573,7 @@ Phylophlan could not be ran with the -t command (for taxonomic analysis) but ins
 
 - _How could you improve them?_
 
-Several databases exist that are especially used for the assignment of taxonomic IDs. A percentage of assigned IDs will be faulty and disagree with each other. Using several databases for the same dataset could be used to get a consensus on taxonomic IDs and therefore make the result more trustworthy<sup>18</sup>.
+Several databases exist that are especially used for the assignment of taxonomic IDs. A percentage of assigned IDs will be faulty and disagree with each other. Using several databases for the same dataset could be used to get a consensus on taxonomic IDs and therefore make the result more trustworthy<sup>19</sup>.
 
 - _What are the implications of erroneous IDs to the analyses?_
 
@@ -600,5 +603,6 @@ The assignment to a wrong taxt during phylogenetic placement could increase or d
 15. https://github.com/Ecogenomics/CheckM/wiki/Reported-Statistics#qa
 16. Yandel et al. A beginner's guide to eukaryotic genome annotation (2012). Nature Reviews Genetics 13:329–342. https://doi.org/10.1038/nrg3174.
 17. Seemann. Prokka: rapid prokaryotic genome annotation (2014). Bioinformatics 30(14):2068–2069. https://doi.org/10.1093/bioinformatics/btu153.
-18. Edgar. Taxonomy annotation and guide tree errors in 16S rRNA databases (2018). PeerJ 6:e5030. doi:10.7717/peerj.5030.
+
+19. Edgar. Taxonomy annotation and guide tree errors in 16S rRNA databases (2018). PeerJ 6:e5030. doi:10.7717/peerj.5030.
 
