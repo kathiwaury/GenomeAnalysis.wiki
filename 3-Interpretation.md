@@ -578,6 +578,10 @@ The assignment to a wrong taxt during phylogenetic placement could increase or d
 
 ### Conclusion
 
+## Analyses of expression data
+
+## DNA Mapping
+
 ## References
 1. http://emea.support.illumina.com/bulletins/2016/04/fastq-files-explained.html
 2. Fuller et al. The challenges of sequencing by synthesis (2009). Nature Biotechnology 27(11): 1013-1023. doi:10.1038/nbt.1585.
