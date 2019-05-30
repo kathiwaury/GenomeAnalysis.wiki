@@ -11,9 +11,9 @@
 - disk usage is full if wrong assemblies are not deleted before starting new one
 - metaquast is not working, internet connection is lost and programme is terminated
 - annotation first ran on whole metagenome, repeated on bins
-- problem before staring RNA mapping: work with combined or separate genome assemblies?
+- problem before starting RNA mapping: work with combined or separate genome assemblies?
     - work with combined genomes assembly? --> repetition of all analyses starting from genome assembly (assembly, evaluation, binning, binning evaluation, annotation)
-    - work with separate genomes assembly? --> comparison of two used samples difficult if we don't do analysis an the same combined genome assembly but two assemblies (RNA mapping etc.)
+    - work with separate genomes assembly? --> comparison of two used samples difficult if we don't do analysis on the same combined genome assembly but two assemblies (RNA mapping etc.)
 - phylophlan won't run if not installed in home directory
 
 ## Linux help
