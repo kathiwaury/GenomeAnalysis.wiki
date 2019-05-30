@@ -4,11 +4,11 @@
 * Metagenome assembly + evaluation ✓
 * Binning + evaluation ✓
 * Functional annotation ✓
-* Basic phylogenetic placement of bins (Taxonomic ID)
-* Analyses of activity (expression level) of different bins
+* Basic phylogenetic placement of bins (Taxonomic ID) ✓
+* Analyses of activity (expression level) of different bins ✓
 
 **Extra analyses:**
-* Abundance of different organisms/ bins
+* Abundance of different organisms/ bins ✓
 * Refine taxonomic ID of assembled genomes
 * Metabolic pathway reconstructions for chosen bins
 * Analysis of expression data of chose gene groups (i.e: respiratory genes, genes involved in carbohydrate metabolism, etc).
@@ -649,11 +649,9 @@ DNA Mapping helped clarify which bins had high amount of mapped RNA because of i
 
 ## Analyses of expression data
 
-- What is the distribution of the counts per gene? Are most genes expressed? How
-many counts would indicate that a gene is expressed?
-- In the metagenomics project, the data doesn’t offer enough statistical power for a
-differential expression analysis. Why not? What can you still tell from the data only
-from the read counts?
+- _What is the distribution of the counts per gene? Are most genes expressed? How many counts would indicate that a gene is expressed?_
+
+- _In the metagenomics project, the data doesn’t offer enough statistical power for a differential expression analysis. Why not? What can you still tell from the data only from the read counts?_
 
 
 
