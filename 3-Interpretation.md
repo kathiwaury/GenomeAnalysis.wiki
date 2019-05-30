@@ -454,8 +454,73 @@ When working with a database searching annotation tool, one should always be awa
 
 A comparison to different annotation software is possible if already fully annotated reference is available. Measures to compare include matching start and end of CDSs, the number of tRNA and rRNA<sup>17</sup>. Comparing the results for our metagenome bins without matching reference genomes is more difficult based on the number of detected CDSs, RNAs and hypothetical proteins. The problem here is that it is harder to evaluate the different results. 
 
+### Conclusion
+
+Prokka's analysis resulted in the identification of many coding sequence regions but also other functional annotation, incluing different RNAs and repeat regions. There is a clear correlation between the number of bases and the number of CDS in a bin. Many of the CDS couldn't be matched with a definite protein, therefore a high amount is hypothetical. This is problematic for further analysis of expression levels and should be addressed if time allows. 
+
+## Phylogenetic placement
+
+Tree of life used for Phylophlan phylogenetic placement (SRR4342129):
+![Tree SRR4342129](https://github.com/kathiwaury/GenomeAnalysis4/blob/master/Results/phylophlan/A0nSAWaUvljnTYwd5pQpUA.png)
+
+- _How precise are the taxonomic ID’s you got?_
+
+Phylophlan could not be ran with the -t command (for taxonomic analysis) but instead the closest taxonomic IDs can be displayed after inserting the bins into the tree of life (see above). 
+
+| Bin                                          | closest taxonomic ID | Organism                              | Lineage prodiction in CheckM | Match |
+|----------------------------------------------|----------------------|---------------------------------------|------------------------------|-------|
+| SRR4342129_1                                 | 640427112            | Dichelobacter nodosus VCS1703A        | Proteobacteria               | ✓     |
+| SRR4342129_2                                 | 641522631            | Halobacterium salinarum R1            | Euryarchaeota                | ✓     |
+| SRR4342129_3                                 | 637000030            | Bdellovibrio bacteriovorus            | Bacteria                     | ✓     |
+| SRR4342129_4                                 | 639633001            | Acidothermus cellulolyticus 11B       | Actinomycetales              | ✓     |
+| SRR4342129_5                                 | 641228499            | Nitrosopumilus maritimus SCM1         | root                         | ✓     |
+| SRR4342129_6                                 | 641228499            | Nitrosopumilus maritimus SCM1         | Archaea                      | ✓     |
+| SRR4342129_7                                 | 644736322            | Acidimicrobium ferrooxidans DSM 10331 | Bacteria                     | ✓     |
+| SRR4342129_8                                 | 641522631            | Halobacterium salinarum R1            | Archaea                      | ✓     |
+| SRR4342129_9                                 | 639633001            | Acidothermus cellulolyticus 11B       | Actinomycetales              | ✓     |
+| SRR4342129_10                                | 644736322            | Acidimicrobium ferrooxidans DSM 10331 | Bacteria                     | ✓     |
+| SRR4342129_11                                | 638341020            | Blastopirellula marina DSM 3645       | Bacteria                     | ✓     |
+
+| Bin           | closest taxonomic ID | Organism                                         | Lineage prodiction in CheckM | Match |
+|---------------|----------------------|--------------------------------------------------|------------------------------|-------|
+| SRR4342133_1  | 647533188            | Nitrosococcus oceani AFC27                       | root                         | ✓     |
+| SRR4342133_2  | 638341020            | Blastopirellula marina DSM 3645                  | Bacteria                     | ✓     |
+| SRR4342133_3  | 641736192            | Candidatus Endoriftia persephone                 | Gammaproteobacteria          | ✓     |
+| SRR4342133_4  | 646311917            | Conexibacter woesei                              | Actinobacteria               | ✓     |
+| SRR4342133_5  | 647533188            | Nitrosococcus oceani AFC27                       | Bacteria                     | ✓     |
+| SRR4342133_6  | 642555123            | Chloroherpeton thalassium ATCC 35110             | Bacteria                     | ✓     |
+| SRR4342133_7  | 637000187            | Natronomonas pharaonis Gabara DSM 2160           | Euryarchaeota                | ✓     |
+| SRR4342133_8  | 642555123            | Chloroherpeton thalassium ATCC 35110             | Bacteria                     | ✓     |
+| SRR4342133_9  | 641228499            | Nitrosopumilus maritimus SCM1                    | Archaea                      | ✓     |
+| SRR4342133_10 | 642555123            | Chloroherpeton thalassium ATCC 35110             | Bacteria                     | ✓     |
+| SRR4342133_11 | 649633030            | Nitrospira defluvii                              | Bacteria                     | ✓     |
+| SRR4342133_12 | 649633030            | Nitrospira defluvii                              | Bacteria                     | ✓     |
+| SRR4342133_13 | 637000187            | Natronomonas pharaonis Gabara DSM 2160           | root                         | ✓     |
+| SRR4342133_14 | 637000187            | Natronomonas pharaonis Gabara DSM 2160           | Euryarchaeota                | ✓     |
+| SRR4342133_15 | 638341020            | Blastopirellula marina DSM 3645                  | Bacteria                     | ✓     |
+| SRR4342133_16 | 639857036            | Marine gamma proteobacterium                     | root                         | ✓     |
+| SRR4342133_17 | 646564557            | Nocardiopsis dassonvillei dassonvillei           | root                         | ✓     |
+| SRR4342133_18 | 649633030            | Nitrospira defluvii                              | root                         | ✓     |
+| SRR4342133_19 | 645951819            | Cardiobacterium hominis ATCC 15826               | root                         | ✓     |
+| SRR4342133_20 | 646564557            | Nocardiopsis dassonvillei dassonvillei           | Actinomycetales              | ✓     |
+| SRR4342133_21 | 645951819            | Cardiobacterium hominis ATCC 15826               | Gammaproteobacteria          | ✓     |
+
+Because often bins would for their own clade, the actual closest taxonomic ID was sometimes another bin. Those results are logical, since you would expect closely related species to inhabitat the same ecosystem and therefore be found in the same sample. The table therefore displays the closest taxonomic ID, not necessarily the closest neighbor in the created phylogenetic tree. 
+
+- _How could you improve them?_
+
+Several databases exist that are especially used for the assignment of taxonomic IDs. A percentage of assigned IDs will be faulty and disagree with each other. Using several databases for the same dataset could be used to get a consensus on taxonomic IDs and therefore make the result more trustworthy<sup>18</sup>.
+
+- _What are the implications of erroneous IDs to the analyses?_
+
+The assignment to a wrong taxon during phylogenetic placement could increase or decrease the predicted abundance of a species in further analysis of the DNA samples making assumptions of the composition of microbes possibly wrong. This could then lead to wrong conclusion. As an example for this paper, it could mean that microbes are "found" in the dead zone which would not actually be able to survive there.
+
+### Conclusion
+
+Many of the bin genomes are very closely realted to each other and were integrated in the same clade of the tree of life. Since all predicted lineages from Phylophlan match the prediction of CheckM, the phylogenetic placement seems to be succesful.
+
 ## RNA Mapping
-- _What percentage of your reads map back to your contigs? Why do you think that is?_
+- _What percentage of your reads map back to your bins? Why do you think that is?_
 
 <table>
 <tr><th>SRR4342129 </th><th>SRR4342133</th></tr>
@@ -503,87 +568,94 @@ A comparison to different annotation software is possible if already fully annot
 
 </td></tr> </table>
 
-only used trimmed paired RNA
+The percentages seem all very low but there are several explanations for that.
+The taken RNA samples contain the metatranscriptome which includes only the mRNA that was present at the particular moment when the sample was taken. Not every gene that is part of the metagenome would have been expressed since a part of proteins will not have been required by the microbes at that time (e.g. proteins for a metabolism that is not needed, stress-related proteins). Also all the bins are mapped to one metatranscriptome, so there won't be a huge part of RNA to be mapped to each bin itself. 
+
+SRR4342129_10 showed no mapped reads at all although several proteins were identified during genome annotation. Problematic could be the low completness estimated by CheckM (24.15%) which could be the reason that the mapping was unsuccesful.
 
 - _What potential issues can cause mRNA reads not to map properly to gene in the chromosome? Do you expect this to differ between prokaryotic and eukaryotic projects?_
 
 As the protein biosynthesis processes in eukaryotes are more complex, more issues in RNA mapping are expected for eukaryotic genomes/transcriptomes. In eukaryotes the problem of introns in the genome that are missing in the mature mRNA can prevent correct mapping of the RNA. For both projects sequencing errors in either the DNA or RNA could be an issue.
 
-- _What percentage of reads map to genes?_
+- _What do you interpret from your reads coverage differences across the genome (bins)?_
 
-
-
-- _How many reads do not map to genes? What does that mean? How does that relate to the type of sequencing data you are mapping?_
-
-
-- _What do you interpret from your reads coverage differences across the genome?_
-
-
-- _Do you see big differences between replicates?_
+The variation in the percentages of the bins can either be explained by a difference in transcription activity or the abundance of the bins. Without DNA Mapping in comparison it is not possible to say if the reads coverage difference comes from different DNA or relatively different RNA levels.
 
 ### Conclusion
 
-## Phylogenetic placement
+The RNA Mapping showed generally low percentages of mapped reads but also a very high variation across the bins. Low values are again expected when working with metagenomic and metatranscriptomic data for reasons explained above. Not many conclusions can be drawn here, since DNA Mapping results are necessary to interpret the RNA mapped reads correctly. 
 
-Tree of life used for Phylophlan phylogenetic placement
-![Tree SRR4342129](https://github.com/kathiwaury/GenomeAnalysis4/blob/master/Results/phylophlan/A0nSAWaUvljnTYwd5pQpUA.png)
+## DNA Mapping
 
-- _How precise are the taxonomic ID’s you got?_
+<table>
+<tr><th>SRR4342129 </th><th>SRR4342133</th></tr>
+<tr><td>
 
-Phylophlan could not be ran with the -t command (for taxonomic analysis) but instead the closest taxonomic IDs can be displayed after inserting the bins into the tree of life (see above). 
+| Bin           | Percentage |
+|---------------|------------|
+| SRR4342129_1  | 0.53       |
+| SRR4342129_2  | 0.93       |
+| SRR4342129_3  | 0.32       |
+| SRR4342129_4  | 0.25       |
+| SRR4342129_5  | 5.54       |
+| SRR4342129_6  | 1.88       |
+| SRR4342129_7  | 0.57       |
+| SRR4342129_8  | 1.40       |
+| SRR4342129_9  | 0.48       |
+| SRR4342129_10 | 0.17       |
+| SRR4342129_11 | 1.03       |
 
-| Bin                                          | closest taxonomic ID | Organism                              | Lineage prodiction in CheckM | Match |
-|----------------------------------------------|----------------------|---------------------------------------|------------------------------|-------|
-| SRR4342129_1                                 | 640427112            | Dichelobacter nodosus VCS1703A        | Proteobacteria               | ✓     |
-| SRR4342129_2                                 | 641522631            | Halobacterium salinarum R1            | Euryarchaeota                | ✓     |
-| SRR4342129_3                                 | 637000030            | Bdellovibrio bacteriovorus            | Bacteria                     | ✓     |
-| SRR4342129_4                                 | 639633001            | Acidothermus cellulolyticus 11B       | Actinomycetales              | ✓     |
-| SRR4342129_5                                 | 641228499            | Nitrosopumilus maritimus SCM1         | root                         | ✓     |
-| SRR4342129_6                                 | 641228499            | Nitrosopumilus maritimus SCM1         | Archaea                      | ✓     |
-| SRR4342129_7                                 | 644736322            | Acidimicrobium ferrooxidans DSM 10331 | Bacteria                     | ✓     |
-| SRR4342129_8                                 | 641522631            | Halobacterium salinarum R1            | Archaea                      | ✓     |
-| SRR4342129_9                                 | 639633001            | Acidothermus cellulolyticus 11B       | Actinomycetales              | ✓     |
-| SRR4342129_10                                | 644736322            | Acidimicrobium ferrooxidans DSM 10331 | Bacteria                     | ✓     |
-| SRR4342129_11                                | 638341020            | Blastopirellula marina DSM 3645       | Bacteria                     | ✓     |
+</td><td>
 
-| Bin           | closest taxonomic ID | Organism                                         | Lineage prodiction in CheckM | Match |
-|---------------|----------------------|--------------------------------------------------|------------------------------|-------|
-| SRR4342133_1  | 647533188            | Nitrosococcus oceani AFC27                       | root                         | ✓     |
-| SRR4342133_2  | 638341020            | Blastopirellula marina DSM 3645                  | Bacteria                     | ✓     |
-| SRR4342133_3  | 641736192            | Candidatus Endoriftia persephone                 | Gammaproteobacteria          | ✓     |
-| SRR4342133_4  | 646311917            | Conexibacter woesei                              | Actinobacteria               | ✓     |
-| SRR4342133_5  | 647533188            | Nitrosococcus oceani AFC27                       | Bacteria                     | ✓     |
-| SRR4342133_6  | 642555123            | Chloroherpeton thalassium ATCC 35110             | Bacteria                     | ✓     |
-| SRR4342133_7  | 637000187            | Natronomonas pharaonis Gabara DSM 2160           | Euryarchaeota                | ✓     |
-| SRR4342133_8  | 642555123            | Chloroherpeton thalassium ATCC 35110             | Bacteria                     | ✓     |
-| SRR4342133_9  | 641228499            | Nitrosopumilus maritimus SCM1                    | Archaea                      | ✓     |
-| SRR4342133_10 | 642555123            | Chloroherpeton thalassium ATCC 35110             | Bacteria                     | ✓     |
-| SRR4342133_11 | 649633030            | Nitrospira defluvii                              | Bacteria                     | ✓     |
-| SRR4342133_12 | 649633030            | Nitrospira defluvii                              | Bacteria                     | ✓     |
-| SRR4342133_13 | 637000187            | Natronomonas pharaonis Gabara DSM 2160           | root                         | ✓     |
-| SRR4342133_14 | 637000187            | Natronomonas pharaonis Gabara DSM 2160           | Euryarchaeota                | ✓     |
-| SRR4342133_15 | 638341020            | Blastopirellula marina DSM 3645                  | Bacteria                     | ✓     |
-| SRR4342133_16 | 639857036            | Marine gamma proteobacterium                     | root                         | ✓     |
-| SRR4342133_17 | 646564557            | Nocardiopsis dassonvillei dassonvillei           | root                         | ✓     |
-| SRR4342133_18 | 649633030            | Nitrospira defluvii                              | root                         | ✓     |
-| SRR4342133_19 | 645951819            | Cardiobacterium hominis ATCC 15826               | root                         | ✓     |
-| SRR4342133_20 | 646564557            | Nocardiopsis dassonvillei dassonvillei           | Actinomycetales              | ✓     |
-| SRR4342133_21 | 645951819            | Cardiobacterium hominis ATCC 15826               | Gammaproteobacteria          | ✓     |
+| Bin           | Percentage |
+|---------------|------------|
+| SRR4342133_1  | 0.19       |
+| SRR4342133_2  | 1.66       |
+| SRR4342133_3  | 1.39       |
+| SRR4342133_4  | 0.07       |
+| SRR4342133_5  | 2.08       |
+| SRR4342133_6  | 0.51       |
+| SRR4342133_7  | 0.93       |
+| SRR4342133_8  | 0.68       |
+| SRR4342133_9  | 11.88      |
+| SRR4342133_10 | 1.16       |
+| SRR4342133_11 | 0.61       |
+| SRR4342133_12 | 0.80       |
+| SRR4342133_13 | 0.05       |
+| SRR4342133_14 | 2.29       |
+| SRR4342133_15 | 1.94       |
+| SRR4342133_16 | 0.36       |
+| SRR4342133_17 | 1.14       |
+| SRR4342133_18 | 0.28       |
+| SRR4342133_19 | 5.78       |
+| SRR4342133_20 | 1.48       |
+| SRR4342133_21 | 0.79       |
 
+</td></tr> </table>
 
-- _How could you improve them?_
+Comparison of RNA and DNA Mapping SRR4342129:
+![Mapping SRR4342129](https://github.com/kathiwaury/GenomeAnalysis4/blob/master/Results/Mapping_SRR4342129.JPG)
 
-Several databases exist that are especially used for the assignment of taxonomic IDs. A percentage of assigned IDs will be faulty and disagree with each other. Using several databases for the same dataset could be used to get a consensus on taxonomic IDs and therefore make the result more trustworthy<sup>19</sup>.
+Comparison of RNA and DNA Mapping SRR4342133:
+![Mapping SRR4342133](https://github.com/kathiwaury/GenomeAnalysis4/blob/master/Results/Mapping_SRR4342133.JPG)
 
-- _What are the implications of erroneous IDs to the analyses?_
+The percentages of mapped DNA and RNA to each bin often correlates quite well. Higher values for DNA mapping were expected. A high abundance (high amount of mapped DNA) matches often high transcription of mRNA for the same microbe (high amount of mapped RNA). SRR4342129_5, SRR4342133_9 and SRR4342133_19 have very high values for both mappings, therefore the high RNA amount can be explained by the abundance of the microbes. SRR4342129_6 and SRR4342129_7 seem to have a very active transcription at the time when the sample was taken as the relative mapped RNA was more than double the mapped DNA reads.
 
-The assignment to a wrong taxt during phylogenetic placement could increase or decrease the predicted abundance of a species in further analysis of the DNA samples making assumptions of the composition of microbes possible wrong. This could then lead to wrong conclusion. As an example for this paper, it could mean that microbes are "found" in the dead zone which would not actually be able to survive there.
+Comparing with the binning evaluation results one can see that the highly abundand microbes also have high genome completeness. For both assemblies, there is a high abundance of the root bin with 100% completeness but also high contamination, SRR4342129_5 and SRR4342133_19. 
 
 ### Conclusion
+
+DNA Mapping helped clarify which bins had high amount of mapped RNA because of its bins abundance and which ones actually had a more active transcription. 
 
 ## Analyses of expression data
 
-## DNA Mapping
+- What is the distribution of the counts per gene? Are most genes expressed? How
+many counts would indicate that a gene is expressed?
+- In the metagenomics project, the data doesn’t offer enough statistical power for a
+differential expression analysis. Why not? What can you still tell from the data only
+from the read counts?
+
+
 
 ## References
 1. http://emea.support.illumina.com/bulletins/2016/04/fastq-files-explained.html
@@ -603,6 +675,5 @@ The assignment to a wrong taxt during phylogenetic placement could increase or d
 15. https://github.com/Ecogenomics/CheckM/wiki/Reported-Statistics#qa
 16. Yandel et al. A beginner's guide to eukaryotic genome annotation (2012). Nature Reviews Genetics 13:329–342. https://doi.org/10.1038/nrg3174.
 17. Seemann. Prokka: rapid prokaryotic genome annotation (2014). Bioinformatics 30(14):2068–2069. https://doi.org/10.1093/bioinformatics/btu153.
-
-19. Edgar. Taxonomy annotation and guide tree errors in 16S rRNA databases (2018). PeerJ 6:e5030. doi:10.7717/peerj.5030.
+18. Edgar. Taxonomy annotation and guide tree errors in 16S rRNA databases (2018). PeerJ 6:e5030. doi:10.7717/peerj.5030.
 
