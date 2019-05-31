@@ -662,6 +662,7 @@ Expressed genes: 549 (57,49%)
 - _In the metagenomics project, the data doesn’t offer enough statistical power for a differential expression analysis. Why not? What can you still tell from the data only from the read counts?_
 
 Most expressed genes in SRR4342129 Bin 2:
+
 | Protein                                                                 | Reads |
 |-------------------------------------------------------------------------|-------|
 | Hypothetical protein                                                    | 604   |
@@ -676,6 +677,7 @@ Most expressed genes in SRR4342129 Bin 2:
 | Amicyanin                                                               | 25    |
 
 Most expressed genes in SRR4342129 Bin 8:
+
 | Protein                                   | Reads |
 |-------------------------------------------|-------|
 | Hypothetical protein                      | 100   |
@@ -689,7 +691,9 @@ Most expressed genes in SRR4342129 Bin 8:
 | Hypothetical protein                      | 31    |
 | Hypothetical protein                      | 26    |
 
+### Conclusion
 
+Not many interpretations are possible as the bins can't be compared to each other and because many proteins that are highly expressed aren't identified by Prokka. The identified highly expressed genes are ubiquitous and don't offer conclusions about the difference in matebolism.
 
 ## References
 1. http://emea.support.illumina.com/bulletins/2016/04/fastq-files-explained.html
