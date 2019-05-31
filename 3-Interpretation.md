@@ -651,7 +651,43 @@ DNA Mapping helped clarify which bins had high amount of mapped RNA because of i
 
 - _What is the distribution of the counts per gene? Are most genes expressed? How many counts would indicate that a gene is expressed?_
 
+SRR4342129 Bin 2
+Unexpressed genes: 907
+Expressed genes: 361 (39,80%)
+
+SRR4342133 Bin 8
+Unexpressed genes: 955
+Expressed genes: 549 (57,49%)
+
 - _In the metagenomics project, the data doesn’t offer enough statistical power for a differential expression analysis. Why not? What can you still tell from the data only from the read counts?_
+
+Most expressed genes in SRR4342129 Bin 2:
+| Protein                                                                 | Reads |
+|-------------------------------------------------------------------------|-------|
+| Hypothetical protein                                                    | 604   |
+| Hypothetical protein                                                    | 193   |
+| Chaperone protein DnaK                                                  | 51    |
+| Leucine-, isoleucine-, valine-, threonine-, and alanine-binding protein | 44    |
+| Hypothetical protein                                                    | 44    |
+| Hypothetical protein                                                    | 37    |
+| Hypothetical protein                                                    | 36    |
+| Elongation factor Tu                                                    | 34    |
+| Hypothetical protein                                                    | 26    |
+| Amicyanin                                                               | 25    |
+
+Most expressed genes in SRR4342129 Bin 8:
+| Protein                                   | Reads |
+|-------------------------------------------|-------|
+| Hypothetical protein                      | 100   |
+| Hypothetical protein                      | 48    |
+| Chaperone protein DnaK                    | 47    |
+| Lon protease 2                            | 46    |
+| TonB-dependent receptor SusC              | 39    |
+| Hypothetical protein                      | 36    |
+| DNA-directed RNA polymerase subunit beta' | 34    |
+| Hypothetical protein                      | 33    |
+| Hypothetical protein                      | 31    |
+| Hypothetical protein                      | 26    |
 
 
 
