@@ -1,4 +1,4 @@
-Welcome to the GenomeAnalysis4 wiki!
+Welcome to the GenomeAnalysis wiki!
 
 ## Paper
 
